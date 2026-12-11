@@ -19,7 +19,10 @@ export function scheduleSecretProtectionGapReport({
   /** Development profiles are disposable/isolated and must not trigger OS keychain UI. */
   skipInDevelopment?: boolean
 }): void {
-  if (skipInDevelopment && !options.force) {
+  // On macOS even an availability probe can open a Keychain dialog. A desktop
+  // launch alone is not a request to inspect the user's credential storage.
+  const skipMacDesktopProbe = deferUntilFirstWindow && process.platform === 'darwin'
+  if ((skipInDevelopment || skipMacDesktopProbe) && !options.force) {
     return
   }
 
