@@ -15,6 +15,7 @@ import {
 } from './startup/main-window/main-window-actions'
 import { openMainWindow as openMainWindowController } from './startup/main-window/main-window-controller'
 import { mainProcessState as state } from './startup/main-process-state'
+import { showFirstMacLaunch } from './startup/macos-first-launch'
 import { runMainProcessPreflight } from './startup/main-process-preflight'
 import { runWslHolderUninstallPreflight } from './startup/uninstall/wsl-holder-uninstall-preflight'
 import { runAgentHooksUninstallPreflight } from './startup/uninstall/agent-hooks-uninstall-preflight'
@@ -175,6 +176,7 @@ installWindowsIsolatedSpawner()
 ignoreInheritedWslHostsGateState()
 // Build-time cache generation and uninstaller cleanups run instead of the app, never alongside it.
 const preflightReady =
+  !showFirstMacLaunch() &&
   !runMainCompileCacheGenerationPreflight(__dirname) &&
   !runWslHolderUninstallPreflight() &&
   !runAgentHooksUninstallPreflight() &&
