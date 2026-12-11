@@ -185,7 +185,7 @@ export function OrcaAccountSettingsPane(): React.JSX.Element {
             <p>
               {t(
                 'auto.components.settings.orcaAccount.managed',
-                'Your team manages some Orca settings.'
+                'Your team manages some Matrix settings.'
               )}
             </p>
             {showReporting && (
@@ -247,7 +247,7 @@ export function OrcaAccountSettingsPane(): React.JSX.Element {
                 title={t('auto.components.settings.orcaAccount.artifactsTitle', 'Artifact sharing')}
                 description={t(
                   'auto.components.settings.orcaAccount.artifactsDescription',
-                  'Publish HTML and Markdown files, then manage every shared link from Orca.'
+                  'Publish HTML and Markdown files, then manage every shared link from Matrix.'
                 )}
               />
               <AccountBenefit
@@ -256,7 +256,7 @@ export function OrcaAccountSettingsPane(): React.JSX.Element {
                 title={t('auto.components.settings.orcaAccount.relayTitle', 'Orca Relay')}
                 description={t(
                   'auto.components.settings.orcaAccount.relayDescription',
-                  'Connect Orca Mobile to this desktop across cellular or any Wi-Fi.'
+                  'Connect Matrix Mobile to this desktop across cellular or any Wi-Fi.'
                 )}
               />
             </div>

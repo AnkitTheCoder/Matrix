@@ -87,7 +87,7 @@ export function SkillInstallDialog({
       setError(
         translate(
           'auto.components.skills.install.enterShareLink',
-          'Enter an Orca skill share link.'
+          'Enter a Matrix skill share link.'
         )
       )
       return
@@ -215,7 +215,7 @@ export function SkillInstallDialog({
       setError(
         t(
           'auto.components.skills.install.requestedVersionVerificationFailed',
-          'Installation failed before Orca could verify the requested version.'
+          'Installation failed before Matrix could verify the requested version.'
         )
       )
     } finally {

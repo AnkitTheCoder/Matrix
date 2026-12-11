@@ -339,11 +339,11 @@ export function GeneralRemoteServerUpdates({
     <SearchableSetting
       title={t(
         'auto.components.settings.GeneralRemoteServerUpdates.fdd271abf0',
-        'Remote Orca servers'
+        'Remote Matrix servers'
       )}
       description={t(
         'auto.components.settings.GeneralRemoteServerUpdates.description',
-        'Check and update paired Orca servers from this client.'
+        'Check and update paired Matrix servers from this client.'
       )}
       keywords={['remote server', 'update all', 'paired', 'version']}
       forceVisible={forceVisible}

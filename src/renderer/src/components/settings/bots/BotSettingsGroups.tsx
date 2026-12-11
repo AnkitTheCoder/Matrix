@@ -281,7 +281,7 @@ function ServerGroup({ computer }: { computer: BotSettingsComputer }): React.JSX
         title={host}
         detail={t(
           'settings.bots.group.updateNeeded',
-          'Update Orca on {{host}} to manage its bots here',
+          'Update Matrix on {{host}} to manage its bots here',
           {
             host
           }

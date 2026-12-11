@@ -177,7 +177,7 @@ export function useDiscordWhoCanAsk(
         }),
         detail: t(
           'bots.discord.whoCanAsk.noMatchDetail',
-          'Discord roles and people Orca has seen in {{server}} can be added. Anyone else gets a reply to ask you.',
+          'Discord roles and people Matrix has seen in {{server}} can be added. Anyone else gets a reply to ask you.',
           sv
         )
       }),

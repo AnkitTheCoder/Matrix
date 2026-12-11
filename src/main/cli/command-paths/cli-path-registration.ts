@@ -56,7 +56,7 @@ export class CliPathRegistration extends CliCommandInstallation {
         pathConfigured,
         detail:
           pathProbe.detail ??
-          'The Orca launcher exists, but Orca could not check your Windows user PATH.'
+          'The Matrix launcher exists, but Matrix could not check your Windows user PATH.'
       }
     }
 

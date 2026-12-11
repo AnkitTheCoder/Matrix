@@ -100,7 +100,7 @@ function gitHubStateFace(
             { login: account.login }
           ),
       status: {
-        label: translate('settings.bots.githubStatus.notInstalled', 'Orca not installed'),
+        label: translate('settings.bots.githubStatus.notInstalled', 'Matrix not installed'),
         tone: 'attention'
       },
       ready: false

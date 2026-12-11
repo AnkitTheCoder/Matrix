@@ -177,7 +177,7 @@ export function DiscordAccountSettings(p: {
           {isPairedWebClientWindow()
             ? t(
                 'bots.discord.account.linkFromApp',
-                'Link Discord from Orca on a computer paired to {{host}}.',
+                'Link Discord from Matrix on a computer paired to {{host}}.',
                 { host: hostName ?? '' }
               )
             : t(

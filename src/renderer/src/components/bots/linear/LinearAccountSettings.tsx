@@ -159,7 +159,7 @@ export function LinearAccountSettings({
         {isPairedWebClientWindow()
           ? t(
               'bots.linear.account.linkFromApp',
-              'Link Linear from Orca on a computer paired to {{host}}.',
+              'Link Linear from Matrix on a computer paired to {{host}}.',
               { host: hostName ?? '' }
             )
           : t(

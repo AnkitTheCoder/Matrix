@@ -117,7 +117,7 @@ export function RemoteMobilePairingPane({
               <p className="font-medium text-foreground">
                 {t(
                   'components.settings.mobile.remote.updateRequired',
-                  'Update Orca on {{host}} to pair a phone from here.',
+                  'Update Matrix on {{host}} to pair a phone from here.',
                   h
                 )}
               </p>

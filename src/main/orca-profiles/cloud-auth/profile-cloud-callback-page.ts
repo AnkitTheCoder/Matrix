@@ -133,7 +133,7 @@ export function orcaCallbackSuccessPage(heading: string, line?: string): string 
  */
 export const orcaCallbackReceivedPage = (): string => {
   const translate = callbackTranslate()
-  return `${pageStart('Orca')}${pageMain(
+  return `${pageStart('Matrix')}${pageMain(
     translate('bots.toolApp.finishing', 'Finishing sign-in…'),
     null,
     'waiting',
@@ -186,16 +186,16 @@ export function orcaCloudCallbackOutcome(outcome: OrcaCloudCallbackOutcome): str
       heading: translate('auth.callback.orcaCancelled', 'Orca sign-in was cancelled'),
       line: translate(
         'auth.callback.stoppedWaiting',
-        'Orca stopped waiting for this sign-in. Return to Orca to sign in again.'
+        'Matrix stopped waiting for this sign-in. Return to Matrix to sign in again.'
       )
     })
   }
   return orcaCallbackOutcome({
     ok: false,
-    heading: translate('auth.callback.orcaFailed', 'Orca could not finish signing in'),
+    heading: translate('auth.callback.orcaFailed', 'Matrix could not finish signing in'),
     line: translate(
       'auth.callback.tryAgainWithError',
-      'Return to Orca and try again. ({{error}})',
+      'Return to Matrix and try again. ({{error}})',
       { error: outcome.error }
     )
   })

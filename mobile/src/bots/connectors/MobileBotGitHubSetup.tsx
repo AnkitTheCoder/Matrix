@@ -174,7 +174,7 @@ export function MobileBotGitHubSetup(props: {
                 failed
                   ? undefined
                   : joinSentences([
-                      t('bots.connect.opensOnHost', 'Opens in Orca’s browser on {{host}}.', {
+                      t('bots.connect.opensOnHost', 'Opens in Matrix’s browser on {{host}}.', {
                         host: hostName
                       }),
                       t(

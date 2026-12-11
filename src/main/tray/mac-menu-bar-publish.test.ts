@@ -74,7 +74,7 @@ it('encodes and sends one completed state per change, and nothing for updates he
   const attention = icon('attention')
   tray = new MacMenuBarTray(plain)
   tray.setToolTip('Orca')
-  tray.setMenu([{ id: 'open', label: 'Open Orca' }])
+  tray.setMenu([{ id: 'open', label: 'Open Matrix' }])
   await settle()
   const helper = helpers[0]
   helper.send({ type: 'ready' })

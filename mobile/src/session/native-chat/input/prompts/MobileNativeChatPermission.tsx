@@ -286,7 +286,10 @@ function MobileNativeChatPermissionContext({
       ) : null}
       {newerSubject ? (
         <Text testID="native-chat-approval-needs-newer-orca" style={styles.line}>
-          {t('chat.permission.newerVersionRequired', 'This request needs a newer version of Orca.')}
+          {t(
+            'chat.permission.newerVersionRequired',
+            'This request needs a newer version of Matrix.'
+          )}
         </Text>
       ) : null}
     </View>

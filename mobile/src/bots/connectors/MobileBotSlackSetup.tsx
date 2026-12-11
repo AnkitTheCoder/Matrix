@@ -208,7 +208,7 @@ export function MobileBotSlackSetup(props: {
                   ? step.unsure
                     ? t(
                         'bots.slack.reconnect.whyNeeded',
-                        'Orca has no working Slack token for this workspace.'
+                        'Matrix has no working Slack token for this workspace.'
                       )
                     : t(
                         'bots.slack.reconnect.stopped',

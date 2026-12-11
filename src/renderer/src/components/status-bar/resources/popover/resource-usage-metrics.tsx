@@ -153,11 +153,11 @@ export function AppSection({
                 isCollapsed
                   ? t(
                       'auto.components.status.bar.ResourceUsageStatusSegment.e419d27083',
-                      'Expand Orca'
+                      'Expand Matrix'
                     )
                   : t(
                       'auto.components.status.bar.ResourceUsageStatusSegment.53dd5560ae',
-                      'Collapse Orca'
+                      'Collapse Matrix'
                     )
               }
               aria-expanded={!isCollapsed}

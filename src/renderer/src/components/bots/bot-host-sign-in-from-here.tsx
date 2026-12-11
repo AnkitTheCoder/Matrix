@@ -101,7 +101,7 @@ export function BotHostSignInBlocked({
       <p>
         {t(
           'bots.host.notice.cantSaveNext',
-          'Unlock or set up a keychain on {{host}} and restart Orca there, then sign it in here.',
+          'Unlock or set up a keychain on {{host}} and restart Matrix there, then sign it in here.',
           { host }
         )}
       </p>
@@ -113,7 +113,7 @@ export function BotHostSignInBlocked({
 export function signInUpdateFirst(host: string): string {
   return translate(
     'bots.host.signIn.updateFirst',
-    'Update Orca on {{host}}, then sign it in from here.',
+    'Update Matrix on {{host}}, then sign it in from here.',
     { host }
   )
 }

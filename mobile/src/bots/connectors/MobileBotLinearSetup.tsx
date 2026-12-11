@@ -231,7 +231,7 @@ export function MobileBotLinearSetup(props: {
               footer={
                 step.error
                   ? undefined
-                  : t('bots.connect.opensOnHost', 'Opens in Orca’s browser on {{host}}.', {
+                  : t('bots.connect.opensOnHost', 'Opens in Matrix’s browser on {{host}}.', {
                       host: hostName
                     })
               }

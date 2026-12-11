@@ -198,7 +198,7 @@ export function requireActiveEnvironment(): StoredWebRuntimeEnvironment {
     webRuntimeState.activeEnvironment ?? readStoredWebRuntimeEnvironment()
   if (!webRuntimeState.activeEnvironment) {
     throw new Error(
-      translate('web.runtime.pairServerFirst', 'Pair this web client with an Orca server first.')
+      translate('web.runtime.pairServerFirst', 'Pair this web client with a Matrix server first.')
     )
   }
   return webRuntimeState.activeEnvironment
@@ -210,7 +210,8 @@ export function requireActiveEnvironmentOrNull(): StoredWebRuntimeEnvironment | 
   return webRuntimeState.activeEnvironment
 }
 
-const PAIRING_CHANGED_MESSAGE = 'The paired Orca server changed while the request was in progress.'
+const PAIRING_CHANGED_MESSAGE =
+  'The paired Matrix server changed while the request was in progress.'
 
 export function assertActiveEnvironment(environmentId: string): void {
   if (requireActiveEnvironment().id !== environmentId) {

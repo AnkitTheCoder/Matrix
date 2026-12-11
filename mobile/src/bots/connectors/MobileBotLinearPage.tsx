@@ -190,7 +190,7 @@ export function MobileBotLinearPage(props: {
       : !linked
         ? t('settings.bots.linearStatus.unlinked', 'Not linked')
         : !linked.installed
-          ? t('settings.bots.linearStatus.notInstalled', 'Orca not installed')
+          ? t('settings.bots.linearStatus.notInstalled', 'Matrix not installed')
           : null
   const defaultBot = linked?.defaultBotId
     ? (props.hostBots.find((other) => other.id === linked.defaultBotId)?.name ??

@@ -120,7 +120,7 @@ describe('PushDispatcher', () => {
 
     expect(sent).toHaveLength(1)
     expect(sent[0]).toMatchObject({
-      title: 'Orca',
+      title: 'Matrix',
       body: 'An agent finished. Open Orca to view.'
     })
     expect(sent[0]).not.toHaveProperty('worktreeId')

@@ -224,7 +224,7 @@ function buildMacTerminalHostInfo({ appInfo, usageDescriptions, minimumOs }) {
     ...usageDescriptions,
     CFBundleIdentifier: appInfo.CFBundleIdentifier,
     CFBundleName: MAC_TERMINAL_HOST_NAME,
-    CFBundleDisplayName: MAC_TERMINAL_HOST_NAME,
+    CFBundleDisplayName: 'Matrix Agents',
     CFBundleExecutable: MAC_TERMINAL_HOST_EXECUTABLE,
     CFBundlePackageType: 'APPL',
     CFBundleInfoDictionaryVersion: '6.0',
@@ -241,7 +241,7 @@ function findMacTerminalHostInfoProblems(info, { appId, usageDescriptions, minim
   const problems = []
   for (const [key, expected] of Object.entries({
     CFBundleName: MAC_TERMINAL_HOST_NAME,
-    CFBundleDisplayName: MAC_TERMINAL_HOST_NAME,
+    CFBundleDisplayName: 'Matrix Agents',
     CFBundleExecutable: MAC_TERMINAL_HOST_EXECUTABLE
   })) {
     if (info[key] !== expected) {

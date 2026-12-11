@@ -32,20 +32,24 @@ export function connectorAccountErrorMessage(
     case CONNECT_NOT_ROUTED:
       return t(
         'bots.host.errors.notRouted',
-        '{{service}}’s page has to open in Orca’s browser for {{host}}. Reconnect {{host}}, then start again.',
+        '{{service}}’s page has to open in Matrix’s browser for {{host}}. Reconnect {{host}}, then start again.',
         { service, host: hostName }
       )
     case CONNECT_UPDATE_MOBILE:
       return t(
         'bots.host.errors.updateMobile',
-        'Update Orca Mobile to connect {{service}} from this phone.',
+        'Update Matrix Mobile to connect {{service}} from this phone.',
         { service }
       )
     case CONNECT_ON_HOST:
-      return t('bots.connect.finishOnHost', 'Finish connecting {{service}} in Orca on {{host}}.', {
-        service,
-        host: hostName
-      })
+      return t(
+        'bots.connect.finishOnHost',
+        'Finish connecting {{service}} in Matrix on {{host}}.',
+        {
+          service,
+          host: hostName
+        }
+      )
     case BOT_LINEAR_OFF:
       return t('bots.linear.errors.off', 'Linear is coming soon.')
     case BOT_GITHUB_OFF:

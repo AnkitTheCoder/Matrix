@@ -161,7 +161,7 @@ function SignInWaiting({
                 )
               : t(
                   'bots.host.signIn.waiting',
-                  'Approve in Orca’s browser for {{host}}. Check the page shows {{code}}.',
+                  'Approve in Matrix’s browser for {{host}}. Check the page shows {{code}}.',
                   { host, code }
                 )}
         </span>
@@ -317,7 +317,7 @@ function ServerNotice({
           <p>
             {t(
               'bots.host.notice.updateNeeded',
-              'Update Orca on {{host}} to set up {{name}}’s connectors from here.',
+              'Update Matrix on {{host}} to set up {{name}}’s connectors from here.',
               { host, name }
             )}
           </p>
@@ -345,7 +345,7 @@ function ServerNotice({
             <p>
               {t(
                 'bots.host.notice.cantSaveNext',
-                'Unlock or set up a keychain on {{host}} and restart Orca there, then sign it in here.',
+                'Unlock or set up a keychain on {{host}} and restart Matrix there, then sign it in here.',
                 { host }
               )}
             </p>

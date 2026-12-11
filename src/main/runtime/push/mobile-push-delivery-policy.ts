@@ -60,7 +60,7 @@ export function buildMobilePushNotificationPayload(
       ...(event.notificationId
         ? { notificationId: redactedMobilePushNotificationId(event.notificationId) }
         : {}),
-      title: 'Orca',
+      title: 'Matrix',
       body: redactedMobilePushBody(content)
     }
   }

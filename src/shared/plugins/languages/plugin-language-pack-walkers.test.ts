@@ -27,7 +27,7 @@ const english: Record<string, unknown> = JSON.parse(
   readFileSync(resolve('src/renderer/src/i18n/locales/en.json'), 'utf8')
 )
 const nullPrototype: Record<string, unknown> = Object.assign(Object.create(null), {
-  title: 'Orca'
+  title: 'Matrix'
 })
 
 it.each([

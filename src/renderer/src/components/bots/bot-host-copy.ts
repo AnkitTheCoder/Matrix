@@ -56,15 +56,15 @@ export function hostSetupErrorMessage(
     case CONNECT_NOT_ROUTED:
       return translate(
         'bots.host.errors.notRouted',
-        '{{service}}’s page has to open in Orca’s browser for {{host}}. Reconnect {{host}}, then start again.',
+        '{{service}}’s page has to open in Matrix’s browser for {{host}}. Reconnect {{host}}, then start again.',
         { service, host: hostName ?? '' }
       )
     case CONNECT_NO_BOT:
       return botHostNeedsBotMessage(hostName ?? '')
     case CONNECT_UPDATE_HOST:
       return hostName
-        ? translate('bots.toolApp.updateHostShort', 'Update Orca on {{host}}', { host: hostName })
-        : translate('bots.toolApp.updateServerShort', 'Update Orca on the server')
+        ? translate('bots.toolApp.updateHostShort', 'Update Matrix on {{host}}', { host: hostName })
+        : translate('bots.toolApp.updateServerShort', 'Update Matrix on the server')
     default:
       return null
   }

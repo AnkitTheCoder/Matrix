@@ -46,7 +46,7 @@ export function appUpdateNotice(
       status: `${pct}%`,
       tooltip: t(
         'auto.components.status.bar.UpdateStatusSegment.248ee5d8ef',
-        'Orca v{{value0}} downloading… {{value1}}%',
+        'Matrix v{{value0}} downloading… {{value1}}%',
         { value0: status.version, value1: pct }
       ),
       attention: false,
@@ -76,7 +76,7 @@ export function appUpdateNotice(
       status: t('updates.installBlock.preparingLabel', 'Preparing update'),
       tooltip: t(
         'updates.installBlock.preparingSummary',
-        'Checking running Orca instances before restarting.'
+        'Checking running Matrix instances before restarting.'
       ),
       attention: false,
       count: 1
@@ -96,7 +96,7 @@ export function appUpdateNotice(
       status: t('auto.components.status.bar.UpdateStatusSegment.57a29c3b0e', 'Update ready'),
       tooltip: t(
         'auto.components.status.bar.UpdateStatusSegment.9d13213a56',
-        'Orca v{{value0}} ready to install',
+        'Matrix v{{value0}} ready to install',
         { value0: readyVersion }
       ),
       attention: false,
@@ -149,7 +149,7 @@ export function serverUpdatesNotice(
       ),
       tooltip: t(
         'auto.components.status.bar.RemoteServerUpdateStatusSegment.updatingTooltip',
-        'Remote Orca Server updates are in progress'
+        'Remote Matrix Server updates are in progress'
       ),
       attention: false,
       count: 1
@@ -167,7 +167,7 @@ export function serverUpdatesNotice(
       ),
       tooltip: t(
         'auto.components.status.bar.RemoteServerUpdateStatusSegment.failedTooltip',
-        'Open Remote Orca Server updates to review and retry'
+        'Open Remote Matrix Server updates to review and retry'
       ),
       attention: true,
       count: 1
@@ -184,7 +184,7 @@ export function serverUpdatesNotice(
     ),
     tooltip: t(
       'auto.components.status.bar.RemoteServerUpdateStatusSegment.updatedTooltip',
-      'Remote Orca Server updates completed'
+      'Remote Matrix Server updates completed'
     ),
     attention: false,
     count: 1

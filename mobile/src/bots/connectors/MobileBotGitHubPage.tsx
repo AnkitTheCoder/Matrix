@@ -315,7 +315,7 @@ export function MobileBotGitHubPage(props: {
             title={t('bots.github.connection.finishSetup', 'Finish setup')}
             value={
               account
-                ? t('settings.bots.githubStatus.notInstalled', 'Orca not installed')
+                ? t('settings.bots.githubStatus.notInstalled', 'Matrix not installed')
                 : t('settings.bots.githubStatus.unlinked', 'Not linked')
             }
             navigates

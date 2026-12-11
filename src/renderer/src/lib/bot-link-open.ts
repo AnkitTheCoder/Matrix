@@ -242,7 +242,7 @@ function sayNotOpened(
       return
     case 'update-needed':
       toast.info(
-        translate('bots.deepLink.updateNeeded', 'Update Orca on {{hosts}} to open this bot here.', {
+        translate('bots.deepLink.updateNeeded', 'Update Matrix on {{hosts}} to open this bot.', {
           hosts: hostNames(resolution.hostIds)
         })
       )
@@ -268,7 +268,7 @@ async function openLinkedItem(botId: string, number: number, signal: AbortSignal
     toast.info(
       translate(
         'bots.deepLink.itemNotOwner',
-        "This work is tracked in its owner's Orca. Only the agent's owner can open it."
+        "This work is tracked in its owner's Matrix. Only the agent's owner can open it."
       )
     )
     return

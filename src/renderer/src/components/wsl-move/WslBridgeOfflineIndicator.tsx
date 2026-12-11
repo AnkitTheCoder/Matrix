@@ -55,7 +55,7 @@ export function WslBridgeOfflineIndicator({
     step === 'convert'
       ? t(
           'wslMove.offline.wsl1',
-          '{{distro}} uses WSL 1, which can’t run an Orca host. Convert it with {{command}}, then move this project to its host, or remove it from Orca.',
+          '{{distro}} uses WSL 1, which can’t run a Matrix host. Convert it with {{command}}, then move this project to its host, or remove it from Matrix.',
           { distro, command: wslSetVersion2Command(distro) }
         )
       : why
@@ -114,7 +114,7 @@ export function WslBridgeOfflineIndicator({
           </DropdownMenuItem>
         ) : null}
         <DropdownMenuItem variant="destructive" onSelect={onRemove}>
-          {t('wslMove.offline.remove', 'Remove from Orca…')}
+          {t('wslMove.offline.remove', 'Remove from Matrix…')}
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

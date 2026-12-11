@@ -78,7 +78,7 @@ function NextStep({
       if (plan.removeAppCommand) {
         lead = t(
           'settings.uninstall.next.homebrew',
-          'Orca was installed with Homebrew. Run this to remove the app:'
+          'Matrix was installed with Homebrew. Run this to remove the app:'
         )
         command = plan.removeAppCommand
       }
@@ -92,7 +92,7 @@ function NextStep({
     case 'windows-installer':
       lead = t(
         'settings.uninstall.next.windows',
-        'Finish in the Windows uninstaller. Orca quits when it opens.'
+        'Finish in the Windows uninstaller. Matrix quits when it opens.'
       )
       actions = (
         <Button size="sm" onClick={() => finish('open-windows-uninstaller')}>
@@ -135,7 +135,7 @@ function NextStep({
       <p className={HINT_CLASS}>
         {t(
           'settings.uninstall.agentStatusOff',
-          "Agent status is off. Orca won't add hooks again unless you turn it on in Settings → Agents."
+          "Agent status is off. Matrix won't add hooks again unless you turn it on in Settings → Agents."
         )}
       </p>
     </div>
@@ -157,7 +157,7 @@ export function OrcaUninstallFooter({
     return (
       <div className="flex items-center justify-between gap-3 pt-3 pb-3.5">
         <p className={HINT_CLASS}>
-          {t('settings.uninstall.loadFailed', 'Orca could not check what it installed.')}
+          {t('settings.uninstall.loadFailed', 'Matrix could not check what it installed.')}
         </p>
         <Button variant="outline" size="sm" onClick={model.reload}>
           {t('settings.uninstall.tryAgain', 'Try again')}
@@ -166,7 +166,7 @@ export function OrcaUninstallFooter({
     )
   }
   const running = phase === 'running'
-  let hint = t('settings.uninstall.keeps', 'Projects, worktrees and Orca settings stay.')
+  let hint = t('settings.uninstall.keeps', 'Projects, worktrees and Matrix settings stay.')
   if (plan?.terminalDaemon) {
     hint = joinSentences([
       hint,

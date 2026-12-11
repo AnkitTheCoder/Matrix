@@ -31,7 +31,7 @@ export function botDiscordErrorMessage(code: string, hostName: string | null): s
     case 'not_installed':
       return translate(
         'bots.discord.errors.notInstalled',
-        'Orca isn’t installed in that Discord server.'
+        'Matrix isn’t installed in that Discord server.'
       )
     case 'not_connected':
       return translate(
