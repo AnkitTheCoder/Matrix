@@ -17,6 +17,10 @@ For the browser client, run `pnpm dev:web`. The [mobile development guide](mobil
 
 This fork retains the `orca` CLI, `orca://` pairing links, and Orca service integrations. The [upstream documentation](https://orca.dev/docs) describes those features. Matrix builds use the fork’s release feeds.
 
+## Cursor usage on macOS
+
+Matrix skips the macOS Keychain when checking Cursor usage by default. To let it read Cursor’s stored login, quit Matrix and launch it with `open --env MATRIX_ALLOW_CURSOR_KEYCHAIN=1 -a Matrix`. This setting applies to that launch. macOS may ask for permission. Matrix’s own Safe Storage item has a separate permission.
+
 ## License
 
 Matrix includes Orca under the [MIT License](LICENSE).

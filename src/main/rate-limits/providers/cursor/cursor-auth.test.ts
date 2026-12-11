@@ -49,6 +49,7 @@ beforeEach(() => {
 afterEach(() => {
   rmSync(dir, { recursive: true, force: true })
   resetWindowsSecurityLoadForTests()
+  vi.unstubAllEnvs()
   vi.restoreAllMocks()
 })
 
@@ -210,6 +211,18 @@ it('decrypts cursor-safe-storage:v1: IDE tokens on macOS and Linux (#37785)', as
     stdout: 'mac-safe-storage-secret\n',
     stderr: ''
   })
+  vi.stubEnv('MATRIX_ALLOW_CURSOR_KEYCHAIN', undefined)
+  for (const retryLinuxKeyringError of [false, true]) {
+    expect(
+      await readCursorAuthSession({ ...desktopSessionOptions(), retryLinuxKeyringError })
+    ).toEqual({
+      status: 'missing'
+    })
+  }
+  expect(macKeychain.readKeychainPassword).not.toHaveBeenCalled()
+  expect(macKeychain.execSecurityCommand).not.toHaveBeenCalled()
+
+  vi.stubEnv('MATRIX_ALLOW_CURSOR_KEYCHAIN', '1')
   expect(await readCursorAuthSession(desktopSessionOptions())).toMatchObject({
     status: 'ok',
     session: { source: 'desktop', token: { raw: jwt } }

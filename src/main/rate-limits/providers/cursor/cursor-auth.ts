@@ -3,7 +3,11 @@ import { z } from 'zod'
 import { isDefinitiveAbsence } from '../../../../shared/errors/definitive-filesystem-absence'
 import { readKeychainPassword } from '../../../macos-keychain/generic-password'
 import { readCursorLinuxKeyringSecret } from './cursor-linux-keyring'
-import { decodeCursorIdeToken, readCursorWindowsDpapiSecret } from './cursor-windows-safe-storage'
+import {
+  cursorMacKeychainEnabled,
+  decodeCursorIdeToken,
+  readCursorWindowsDpapiSecret
+} from './cursor-windows-safe-storage'
 import {
   getCursorCliAuthPath,
   getCursorCliConfigPath,
@@ -174,7 +178,7 @@ async function readWindowsDpapiToken(
 }
 
 async function readKeychainToken(): Promise<TokenReadResult> {
-  if (process.platform !== 'darwin') {
+  if (process.platform !== 'darwin' || !cursorMacKeychainEnabled()) {
     return { status: 'missing' }
   }
   try {

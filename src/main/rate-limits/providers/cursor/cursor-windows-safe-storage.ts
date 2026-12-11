@@ -87,6 +87,10 @@ function getLinuxV10PeanutsKey(): Promise<EncryptionKeyResult> {
   return linuxPeanutsKeyPromise
 }
 
+export function cursorMacKeychainEnabled(): boolean {
+  return process.env.MATRIX_ALLOW_CURSOR_KEYCHAIN === '1'
+}
+
 async function readMacCursorSafeStorageKey(): Promise<EncryptionKeyResult | null> {
   try {
     // Omit `-a` so both "Cursor" and "Cursor Key" Keychain account spellings match.
@@ -227,7 +231,7 @@ export async function decodeCursorIdeToken(
   }
 
   if (process.platform === 'darwin') {
-    if (version !== 'v10') {
+    if (version !== 'v10' || !cursorMacKeychainEnabled()) {
       return { status: 'undecryptable' }
     }
     return decryptWithCachedPlatformKey(encrypted, 'darwin', retryKeyError)
