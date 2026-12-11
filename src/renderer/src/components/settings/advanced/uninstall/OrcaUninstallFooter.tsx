@@ -45,7 +45,7 @@ function NextStep({
   const t = useTranslate()
   const quit = (
     <Button size="sm" onClick={() => finish('quit')}>
-      {t('settings.uninstall.quit', 'Quit Orca')}
+      {t('settings.uninstall.quit', 'Quit Matrix')}
     </Button>
   )
   const reveal = (platform: string): React.ReactNode =>
@@ -57,7 +57,7 @@ function NextStep({
 
   let lead: React.ReactNode = t(
     'settings.uninstall.next.unknown',
-    'Quit Orca, then delete the app.'
+    'Quit Matrix, then delete the app.'
   )
   let actions: React.ReactNode = quit
   let command: string | null = null
@@ -65,7 +65,7 @@ function NextStep({
     case 'mac-app':
       lead = t(
         'settings.uninstall.next.macApp',
-        'Quit Orca, then drag it from Applications to the Trash.'
+        'Quit Matrix, then drag it from Applications to the Trash.'
       )
       actions = (
         <>
@@ -107,7 +107,7 @@ function NextStep({
             i18n={i18n}
             defaults={t(
               'settings.uninstall.next.appImage',
-              'Quit Orca, then delete <path>{{path}}</path>.'
+              'Quit Matrix, then delete <path>{{path}}</path>.'
             )}
             values={{ path: plan.appPath }}
             components={{ path: <span className="break-all font-mono text-xs" /> }}

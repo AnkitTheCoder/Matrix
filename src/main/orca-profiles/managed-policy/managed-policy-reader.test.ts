@@ -82,11 +82,11 @@ describe('managed-policy-paths', () => {
 
   it('orders machine-level macOS managed prefs first and rejects path-traversal usernames', () => {
     expect(getMacOsManagedPreferencesPaths('alice')).toEqual([
-      '/Library/Managed Preferences/com.stablyai.orca.plist',
-      '/Library/Managed Preferences/alice/com.stablyai.orca.plist'
+      '/Library/Managed Preferences/com.ankitthecoder.matrix.plist',
+      '/Library/Managed Preferences/alice/com.ankitthecoder.matrix.plist'
     ])
     expect(getMacOsManagedPreferencesPaths('../root')).toEqual([
-      '/Library/Managed Preferences/com.stablyai.orca.plist'
+      '/Library/Managed Preferences/com.ankitthecoder.matrix.plist'
     ])
   })
 })

@@ -841,14 +841,14 @@
         "hooks": "钩子"
       },
       "copyCommand": "复制命令",
-      "quit": "退出 Orca",
+      "quit": "退出 Matrix",
       "next": {
-        "unknown": "退出 Orca，然后删除应用",
-        "macApp": "退出 Orca，然后将它从“应用程序”文件夹拖到废纸篓",
+        "unknown": "退出 Matrix，然后删除应用",
+        "macApp": "退出 Matrix，然后将它从“应用程序”文件夹拖到废纸篓",
         "homebrew": "Orca 是通过 Homebrew 安装的，运行以下命令即可移除应用：",
         "linuxPackage": "运行以下命令即可移除软件包：",
         "windows": "请在 Windows 卸载程序中完成卸载，卸载程序打开时 Orca 会退出",
-        "appImage": "退出 Orca，然后删除 <path>{{path}}</path>"
+        "appImage": "退出 Matrix，然后删除 <path>{{path}}</path>"
       },
       "openUninstaller": "打开卸载程序",
       "agentStatusOff": "智能体状态已关闭，除非你在“设置 → 智能体”中重新开启，否则 Orca 不会再添加钩子",
@@ -2129,8 +2129,8 @@
   "menu": {
     "checkForUpdates": "检查更新...",
     "settings": "设置",
-    "exploreOrca": "探索 Orca",
-    "gettingStarted": "Orca 入门",
+    "exploreOrca": "探索 Matrix",
+    "gettingStarted": "Matrix 入门",
     "reportCrash": "报告崩溃...",
     "file": "文件",
     "exit": "退出",
@@ -2142,7 +2142,7 @@
     "showStatusBar": "显示状态栏",
     "showTasksButton": "显示任务按钮",
     "showAutomationsButton": "显示自动化按钮",
-    "showMobileButton": "显示 Orca Mobile 按钮",
+    "showMobileButton": "显示 Matrix Mobile 按钮",
     "showTitlebarAppName": "显示标题栏应用名称",
     "view": "查看",
     "reload": "重新加载",
@@ -2159,9 +2159,9 @@
     "selectAll": "全选",
     "quitAndStopAllSessions": "完全退出...",
     "quitAndStopAllSessionsTooltip": "同时停止所有终端会话，包括正在运行的智能体。普通退出会保留这些会话，以便 Orca 下次启动时重新连接",
-    "about": "关于 Orca",
+    "about": "关于 Matrix",
     "cut": "剪切",
-    "hide": "隐藏 Orca",
+    "hide": "隐藏 Matrix",
     "hideOthers": "隐藏其他",
     "minimize": "最小化",
     "redo": "重做",
@@ -2175,7 +2175,7 @@
     "openOrca": "打开 Orca",
     "quit": "退出",
     "minimizeNotice": {
-      "body": "Orca 仍在系统托盘中运行"
+      "body": "Matrix 仍在系统托盘中运行"
     },
     "activityWaiting": "Orca - 活动等待中",
     "activityWaitingSuffix": "有待处理活动"
@@ -2262,7 +2262,7 @@
       "df1d56bf87": "工作区界面遇到错误",
       "9e0b441a91": "切换右侧边栏",
       "e81217c1b7": "隐藏应用名称",
-      "5096cbbc86": "Orca",
+      "5096cbbc86": "Matrix",
       "8b0b8eb54f": "应用菜单",
       "caea5b51b9": "立即重启",
       "0a9e810705": "重新启动之前不会保存更改，你以前的选项卡在磁盘上是安全的",
@@ -2288,9 +2288,9 @@
         "27393856e4": "orca://pair?code=...",
         "7a566540de": "配对 URL 或代码",
         "cb4d287238": "服务器名称",
-        "3affe7de3a": "粘贴来自该浏览器可以访问的 Orca 服务器的配对 URL",
-        "e3bcd082ac": "连接到 Orca",
-        "mobileScopeRejected": "此二维码仅授予受限(移动端)访问权限，若要使用完整 Web 应用，请从设置 → 远程 Orca 服务器 → 分享此 Orca 服务器 → 新链接打开浏览器访问链接",
+        "3affe7de3a": "粘贴来自该浏览器可以访问的 Matrix 服务器的配对 URL",
+        "e3bcd082ac": "连接到 Matrix",
+        "mobileScopeRejected": "此二维码仅授予受限(移动端)访问权限，若要使用完整 Web 应用，请从设置 → 远程 Matrix 服务器 → 分享此 Matrix 服务器 → 新链接打开浏览器访问链接",
         "replaceSavedServer": "此链接会连接到与“{{name}}”({{endpoint}}) 不同的服务器。只有在你信任下方端点时才连接",
         "keepSavedServer": "保留已保存的服务器"
       },
@@ -3806,8 +3806,8 @@
       },
       "Landing": {
         "f9eaa9e12d": "添加项目",
-        "6ca6ff404e": "ORCA",
-        "520304a067": "Orca 标志",
+        "6ca6ff404e": "MATRIX",
+        "520304a067": "Matrix 标志",
         "c1cf168479": "隐藏",
         "00cee697c1": "在终端中运行\"gh auth login\"以连接你的 GitHub 账户",
         "9f96d018b7": "GitHub CLI 未经过身份验证",
@@ -4217,9 +4217,9 @@
         "9b40d7b018": "复制"
       },
       "StarNagCard": {
-        "30c36231c1": "Orca 是开源项目，如果它今天帮到了你，GitHub 星标会帮助其他开发者找到它",
+        "30c36231c1": "Matrix 是开源项目，如果它今天帮到了你，GitHub 星标会帮助其他开发者找到它",
         "b5e685e4d9": "关闭",
-        "5f6df21046": "喜欢 Orca 吗？",
+        "5f6df21046": "喜欢 Matrix 吗？",
         "2d67b6c849": "在 GitHub 上点击 Star",
         "af3c9bbb37": "正在Star…",
         "d32015fec7": "正在打开...",
@@ -5907,7 +5907,7 @@
             "bbcd9b7b85": "折叠工作区",
             "c4a8968bdd": "扩大工作区",
             "b10695d6ce": "终止会话",
-            "288a4dd177": "Orca",
+            "288a4dd177": "Matrix",
             "53dd5560ae": "折叠 Orca",
             "e419d27083": "展开 Orca",
             "41ae4fa725": "正在结束…",
@@ -7780,7 +7780,7 @@
           "selectedProjects_one": "{{count}} 个项目"
         },
         "SidebarSettingsHelpMenu": {
-          "ad3d3ed7f1": "重启 Orca",
+          "ad3d3ed7f1": "重启 Matrix",
           "29c56f30ee": "检查更新",
           "eb9884e55b": "Discord",
           "5687ab246a": "GitHub",
@@ -9644,7 +9644,7 @@
           "confirm_running_work_close": "关闭活动聊天或终端前确认"
         },
         "GeneralSupportSection": {
-          "6922c1fa2b": "点击 Orca Star 支持项目",
+          "6922c1fa2b": "点击 Matrix Star 支持项目",
           "964acc6bb4": "加星标"
         },
         "GeneralUpdateSettingsSection": {
@@ -11747,7 +11747,7 @@
             "06ea5a69a6": "GitHub",
             "e4fb4516d0": "星星",
             "e0b8c8bc25": "点赞 GitHub Star 支持该项目(通过 gh CLI)",
-            "36a72f0d9e": "在 GitHub 上 Star Orca",
+            "36a72f0d9e": "在 GitHub 上 Star Matrix",
             "95b63edde7": "claude",
             "3462308bd3": "Token",
             "660528b048": "成本",
@@ -12150,7 +12150,7 @@
               "6cf5f54ce1": "按钮",
               "648eeada79": "隐藏",
               "ac79fe4a04": "显示",
-              "b305668a18": "显示 Orca Mobile 按钮"
+              "b305668a18": "显示 Matrix Mobile 按钮"
             }
           }
         },
@@ -16992,7 +16992,7 @@
           "yoloModeLabel": "Yolo 模式",
           "yoloPermissionsDescription": "智能体会在不询问的情况下运行命令和编辑文件，部分智能体还会绕过沙箱，仅在你信任的项目中使用",
           "showMoreAgents_other": "再显示 {{count}} 个智能体 →",
-          "agentNotOnPath": "<agent>{{agent}}</agent> 尚未添加到 PATH。Orca 会将其设为默认，你可以随时安装",
+          "agentNotOnPath": "<agent>{{agent}}</agent> 尚未添加到 PATH。Matrix 会将其设为默认，你可以随时安装",
           "showMoreAgents": "显示另外 {{value0}} 个智能体→",
           "showMoreAgents_one": "再显示 {{count}} 个智能体 →"
         },
@@ -17022,7 +17022,7 @@
         "NotificationStep": {
           "3bede04483": "发送测试通知",
           "dc897423e1": "选择通知声音",
-          "0fe570690c": "选择发送桌面通知后 Orca 播放的警报",
+          "0fe570690c": "选择发送桌面通知后 Matrix 播放的警报",
           "0af746e41f": "选择声音",
           "e52aacf380": "正在加载通知设置...",
           "3cd5374e22": "通知设置仍在加载中",
@@ -17037,10 +17037,10 @@
           "90b5d2e363": "macOS 未送达 Orca 的通知"
         },
         "OnboardingFlow": {
-          "1b5e182e9f": "欢迎使用 Orca",
+          "1b5e182e9f": "欢迎使用 Matrix",
           "adaa0aa627": "前往入门步骤 {{value0}}：{{value1}}",
-          "a249f81538": "Orca",
-          "277ba45540": "Orca 入门引导",
+          "a249f81538": "Matrix",
+          "277ba45540": "Matrix 入门引导",
           "97c42cda00": "安装 GitHub CLI 以：",
           "ae3b00ca82": "设置 GitHub 任务",
           "ff92d15436": "Orca 会在智能体完成工作或需要帮助时通知你",
@@ -17110,7 +17110,7 @@
           "rightClickMenuDescription": "右键单击会打开终端菜单，可从菜单或键盘粘贴",
           "loading": "正在加载终端设置...",
           "defaultShell": "默认 Shell",
-          "defaultShellDescription": "选择 Orca 在新的 Windows 终端面板中打开的 shell",
+          "defaultShellDescription": "选择 Matrix 在新的 Windows 终端面板中打开的 shell",
           "wslDistribution": "WSL 发行版",
           "wslDistributionDescription": "使用 Windows 默认发行版，或选择一个已安装的特定发行版",
           "loadingDistros": "正在加载发行版",
@@ -17320,14 +17320,6 @@
           "93217b41c1": "工作树列表",
           "89c7713645": "Orca 手机主屏幕"
         },
-        "mobile": {
-          "platform": {
-            "copy": {
-              "downloadApk": "下载 APK",
-              "openAppStore": "打开 App Store"
-            }
-          }
-        },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "任务",
@@ -17335,7 +17327,7 @@
             "19c212e25e": "MacBook Pro",
             "2f1a1d10c4": "桌面设备",
             "af761a0c0d": "设置",
-            "5d94e8ddcc": "Orca",
+            "5d94e8ddcc": "Matrix",
             "dc1f3f5535": "继续工作",
             "c2a0215163": "等待输入",
             "0c14dac908": "2 分钟",
@@ -19014,7 +19006,7 @@
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca",
+            "835037edc9": "Matrix",
             "8e24fe4f75": "已发送错误报告",
             "8b8473c544": "已复制错误报告",
             "765591798d": "正在检查错误报告...",
@@ -20448,7 +20440,7 @@
             "openGithub": "打开 GitHub",
             "starOnGithub": "在 GitHub 上点击 Star",
             "onboardingCompleted": "入门流程已完成！",
-            "body": "如果你目前喜欢 Orca，在 GitHub 上点击 Star 可以帮助其他开发者发现它",
+            "body": "如果你目前喜欢 Matrix，在 GitHub 上点击 Star 可以帮助其他开发者发现它",
             "dismiss": "关闭",
             "later": "稍后"
           }
@@ -21268,7 +21260,7 @@
         "dashboard": {
           "popout": {
             "window": {
-              "title": "Orca 智能体仪表板"
+              "title": "Matrix 智能体仪表板"
             }
           }
         }
@@ -24059,8 +24051,8 @@
           "lightLooks": "浅色外观",
           "moreThemes": "更多主题",
           "next": "更多外观",
-          "orcaDark": "Orca 深色",
-          "orcaLight": "Orca 浅色",
+          "orcaDark": "Matrix 深色",
+          "orcaLight": "Matrix 浅色",
           "pluginsHint": "更多主题以插件形式提供",
           "previous": "上一组外观",
           "showsWhenDark": "系统为深色时显示",
@@ -25293,7 +25285,7 @@
   },
   "dashboardPopout": {
     "recoverableError": {
-      "title": "Orca 看板遇到错误",
+      "title": "Matrix 看板遇到错误",
       "description": "看板未能完成渲染，请重试以重新挂载，或重新打开"
     },
     "bucket": {
@@ -28056,7 +28048,7 @@
     "installOnQuit": {
       "title": "更新已准备就绪，可安装",
       "summary": "退出 Orca，安装完成后重新打开",
-      "quit": "退出 Orca",
+      "quit": "退出 Matrix",
       "later": "稍后"
     },
     "installBlock": {
@@ -28234,7 +28226,7 @@
     "refresh": "刷新",
     "killFailed": "无法结束终端。将保留上次观察到的会话",
     "owner": {
-      "orca": "Orca",
+      "orca": "Matrix",
       "browser": "浏览器",
       "agents": "智能体",
       "otherTerminals": "其他终端",
@@ -28725,8 +28717,8 @@
     },
     "dialog": {
       "importCookies": "导入 Cookie",
-      "spaceTitle": "Orca 空间测试版",
-      "dashboardTitle": "Orca 智能体仪表盘",
+      "spaceTitle": "Matrix 空间测试版",
+      "dashboardTitle": "Matrix 智能体仪表盘",
       "cookieFiles": "Cookie 文件",
       "allFiles": "所有文件",
       "importPetBundle": "选择 .codex-pet 包",
@@ -34038,7 +34030,7 @@
       "resumeAll": "全部恢复",
       "retry": "重试",
       "open": "打开",
-      "orca": "Orca",
+      "orca": "Matrix",
       "servers": "服务器",
       "skills": "技能",
       "wslUpdatesDeferred_one": "{{count}} 个更新已推迟",

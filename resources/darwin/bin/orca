@@ -34,12 +34,12 @@ function app_realpath() {
 
 APP_PATH="$(app_realpath "${BASH_SOURCE[0]}")"
 if [ -z "$APP_PATH" ]; then
-	echo "Unable to determine Orca.app path from symlink: ${BASH_SOURCE[0]}"
+	echo "Unable to determine Matrix.app path from symlink: ${BASH_SOURCE[0]}"
 	exit 1
 fi
 
 CONTENTS="$APP_PATH/Contents"
-ELECTRON="$CONTENTS/MacOS/Orca"
+ELECTRON="$CONTENTS/MacOS/Matrix"
 CLI="$CONTENTS/Resources/app.asar.unpacked/out/cli/index.js"
 
 export ORCA_NODE_OPTIONS="${NODE_OPTIONS-}"
@@ -93,7 +93,7 @@ function supports_packaged_node() {
 }
 
 NODE_CONTENTS="$CONTENTS/Helpers/Orca Agents.app/Contents"
-NODE="$NODE_CONTENTS/MacOS/Orca Agents"
+NODE="$NODE_CONTENTS/MacOS/Matrix Agents"
 if [ -x "$NODE" ] && supports_packaged_node; then
 	export ORCA_CLI_ELECTRON_EXECUTABLE="$ELECTRON"
 	unset ELECTRON_RUN_AS_NODE

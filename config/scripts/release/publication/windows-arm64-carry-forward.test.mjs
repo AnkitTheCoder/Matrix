@@ -277,7 +277,7 @@ describe('windows-arm64-carry-forward', () => {
     }
 
     const result = await downloadCarryForwardWindowsArm64Assets({
-      repo: 'stablyai/orca',
+      repo: 'AnkitTheCoder/Matrix',
       targetTag: 'v1.4.306',
       destDir: rootDir,
       token: 'test-token',
@@ -332,7 +332,7 @@ describe('windows-arm64-carry-forward', () => {
     if (url.endsWith(`/git/commits/${commitSha}`)) {
       return makeMockResponse({ sha: commitSha, parents: [{ sha: sourceSha }] }, { isJson: true })
     }
-    if (url.endsWith('/repos/stablyai/orca')) {
+    if (url.endsWith('/repos/AnkitTheCoder/Matrix')) {
       return makeMockResponse({ default_branch: 'main' }, { isJson: true })
     }
     if (url.endsWith('/releases/generate-notes')) {
@@ -389,7 +389,7 @@ describe('windows-arm64-carry-forward', () => {
     }
 
     const baseArgs = {
-      repo: 'stablyai/orca',
+      repo: 'AnkitTheCoder/Matrix',
       tag: 'v1.4.306',
       token: 'test-token',
       targetCommitish: commitSha,
@@ -481,7 +481,7 @@ describe('windows-arm64-carry-forward', () => {
         getManifestFetches: () => manifestFetches,
         create: () =>
           createDraftRelease({
-            repo: 'stablyai/orca',
+            repo: 'AnkitTheCoder/Matrix',
             tag: 'v1.4.306',
             token: 'test-token',
             targetCommitish: commitSha,
@@ -512,7 +512,7 @@ describe('windows-arm64-carry-forward', () => {
     wrongExe[0] ^= 0xff
     const verify = (triple, opts) =>
       verifyDraftWindowsArm64Triple({
-        repo: 'stablyai/orca',
+        repo: 'AnkitTheCoder/Matrix',
         targetTag: 'v1.4.306',
         token: 'test-token',
         fetchImpl: runRecoveryWithDraftTriple(triple, opts).fetchImpl
@@ -583,7 +583,7 @@ describe('windows-arm64-carry-forward', () => {
     }
 
     const okResult = await verifyRequiredReleaseAssets({
-      repo: 'stablyai/orca',
+      repo: 'AnkitTheCoder/Matrix',
       tag,
       token: 'test-token',
       requireFreshWindowsArm64: false,
@@ -598,7 +598,7 @@ describe('windows-arm64-carry-forward', () => {
 
     await expect(
       verifyRequiredReleaseAssets({
-        repo: 'stablyai/orca',
+        repo: 'AnkitTheCoder/Matrix',
         tag,
         token: 'test-token',
         requireFreshWindowsArm64: true,
@@ -610,7 +610,7 @@ describe('windows-arm64-carry-forward', () => {
     wrongExe[0] ^= 0xff
     await expect(
       verifyRequiredReleaseAssets({
-        repo: 'stablyai/orca',
+        repo: 'AnkitTheCoder/Matrix',
         tag,
         token: 'test-token',
         requireFreshWindowsArm64: false,
@@ -620,7 +620,7 @@ describe('windows-arm64-carry-forward', () => {
 
     await expect(
       verifyRequiredReleaseAssets({
-        repo: 'stablyai/orca',
+        repo: 'AnkitTheCoder/Matrix',
         tag,
         token: 'test-token',
         requireFreshWindowsArm64: false,

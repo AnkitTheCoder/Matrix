@@ -252,7 +252,7 @@ async function main() {
   if (!token) {
     throw new Error('GH_TOKEN or GITHUB_TOKEN must be set')
   }
-  const repo = process.env.GITHUB_REPOSITORY || 'stablyai/orca'
+  const repo = process.env.GITHUB_REPOSITORY || 'AnkitTheCoder/Matrix'
   const requireFreshWindowsArm64 =
     requireFreshFlag || process.env.REQUIRE_FRESH_WINDOWS_ARM64 === 'true'
   const result = await verifyRequiredReleaseAssets({

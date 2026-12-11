@@ -821,7 +821,7 @@
     "openOrca": "Abrir Orca",
     "quit": "Sair",
     "minimizeNotice": {
-      "body": "O Orca continua em execução na bandeja do sistema"
+      "body": "O Matrix continua em execução na bandeja do sistema"
     },
     "activityWaiting": "Orca - atividade em espera",
     "activityWaitingSuffix": "atividade em espera"
@@ -1118,8 +1118,8 @@
   "menu": {
     "checkForUpdates": "Verificar Atualizações...",
     "settings": "Configurações",
-    "exploreOrca": "Explorar o Orca",
-    "gettingStarted": "Primeiros Passos com o Orca",
+    "exploreOrca": "Explorar o Matrix",
+    "gettingStarted": "Primeiros Passos com o Matrix",
     "reportCrash": "Relatar Falha...",
     "file": "Arquivo",
     "exit": "Sair",
@@ -1130,7 +1130,7 @@
     "showStatusBar": "Mostrar Barra de Status",
     "showTasksButton": "Mostrar Botão de Tarefas",
     "showAutomationsButton": "Mostrar Botão de Automações",
-    "showMobileButton": "Mostrar Botão do Orca Mobile",
+    "showMobileButton": "Mostrar Botão do Matrix Mobile",
     "showTitlebarAppName": "Mostrar Nome do App na Barra de Título",
     "view": "Exibir",
     "reload": "Recarregar",
@@ -1148,9 +1148,9 @@
     "quitApp": "Sair do {{appName}}",
     "quitAndStopAllSessions": "Sair Completamente...",
     "quitAndStopAllSessionsTooltip": "Também encerra todas as sessões de terminal, incluindo agentes em execução. Sair normalmente as mantém em execução para que o Orca se reconecte na próxima abertura.",
-    "about": "Sobre o Orca",
+    "about": "Sobre o Matrix",
     "cut": "Recortar",
-    "hide": "Ocultar Orca",
+    "hide": "Ocultar Matrix",
     "hideOthers": "Ocultar Outros",
     "minimize": "Minimizar",
     "redo": "Refazer",
@@ -1274,7 +1274,7 @@
   },
   "dashboardPopout": {
     "recoverableError": {
-      "title": "O painel do Orca encontrou um erro.",
+      "title": "O painel do Matrix encontrou um erro.",
       "description": "O painel não conseguiu concluir a renderização. Tente novamente para remontá-lo, ou reabra-o."
     },
     "bucket": {
@@ -2844,14 +2844,14 @@
         "hooks": "hooks"
       },
       "copyCommand": "Copiar comando",
-      "quit": "Sair do Orca",
+      "quit": "Sair do Matrix",
       "next": {
-        "unknown": "Saia do Orca e depois exclua o app.",
-        "macApp": "Saia do Orca e depois arraste-o de Aplicativos para o Lixo.",
+        "unknown": "Saia do Matrix e depois exclua o app.",
+        "macApp": "Saia do Matrix e depois arraste-o de Aplicativos para o Lixo.",
         "homebrew": "O Orca foi instalado com o Homebrew. Execute isto para remover o app:",
         "linuxPackage": "Execute isto para remover o pacote:",
         "windows": "Conclua no desinstalador do Windows. O Orca é encerrado quando ele abre.",
-        "appImage": "Saia do Orca e depois exclua <path>{{path}}</path>."
+        "appImage": "Saia do Matrix e depois exclua <path>{{path}}</path>."
       },
       "openUninstaller": "Abrir desinstalador",
       "agentStatusOff": "O status de agentes está desativado. O Orca não vai adicionar hooks novamente, a menos que você o ative em Configurações → Agentes.",
@@ -4006,7 +4006,7 @@
       "df1d56bf87": "A visualização do espaço de trabalho encontrou um erro.",
       "9e0b441a91": "Alternar barra lateral direita",
       "e81217c1b7": "Ocultar Nome do Aplicativo",
-      "5096cbbc86": "Orca",
+      "5096cbbc86": "Matrix",
       "8b0b8eb54f": "Menu do aplicativo",
       "caea5b51b9": "Reiniciar agora",
       "0a9e810705": "As alterações não serão salvas até reiniciar. Suas abas anteriores estão salvas no disco.",
@@ -4032,9 +4032,9 @@
         "27393856e4": "orca://pair?code=...",
         "7a566540de": "URL ou código de pareamento",
         "cb4d287238": "Nome do servidor",
-        "3affe7de3a": "Cole uma URL de pareamento de um servidor Orca que este navegador possa acessar.",
-        "e3bcd082ac": "Conectar ao Orca",
-        "mobileScopeRejected": "Este código QR concede acesso limitado (mobile). Para usar o app web completo, abra o link de acesso do navegador em Configurações → Ambientes de Execução → Compartilhar este servidor Orca → Novo Link.",
+        "3affe7de3a": "Cole uma URL de pareamento de um servidor Matrix que este navegador possa acessar.",
+        "e3bcd082ac": "Conectar ao Matrix",
+        "mobileScopeRejected": "Este código QR concede acesso limitado (mobile). Para usar o app web completo, abra o link de acesso do navegador em Configurações → Ambientes de Execução → Compartilhar este servidor Matrix → Novo Link.",
         "replaceSavedServer": "Este link conecta a um servidor diferente de \"{{name}}\" ({{endpoint}}). Conecte-se apenas se confiar no endpoint abaixo.",
         "keepSavedServer": "Manter servidor salvo"
       },
@@ -4197,7 +4197,7 @@
         "dashboard": {
           "popout": {
             "window": {
-              "title": "Painel de Agentes do Orca"
+              "title": "Painel de Agentes do Matrix"
             }
           }
         }
@@ -5386,7 +5386,7 @@
           "showMoreAgents_one": "Mostrar mais {{count}} agente →",
           "showMoreAgents_other": "Mostrar mais {{count}} agentes →",
           "showMoreAgents_many": "Mostrar mais {{count}} agentes →",
-          "agentNotOnPath": "<agent>{{agent}}</agent> ainda não está no seu PATH. O Orca o definirá como padrão e você poderá instalá-lo a qualquer momento.",
+          "agentNotOnPath": "<agent>{{agent}}</agent> ainda não está no seu PATH. O Matrix o definirá como padrão e você poderá instalá-lo a qualquer momento.",
           "showMoreAgents": "Mostrar mais {{value0}} agentes →"
         },
         "IntegrationsStep": {
@@ -5415,7 +5415,7 @@
         "NotificationStep": {
           "3bede04483": "Enviar Notificação de Teste",
           "dc897423e1": "Escolher som de notificação",
-          "0fe570690c": "Escolha o alerta que o Orca reproduz após uma notificação de desktop ser entregue.",
+          "0fe570690c": "Escolha o alerta que o Matrix reproduz após uma notificação de desktop ser entregue.",
           "0af746e41f": "Escolher um som",
           "e52aacf380": "Carregando configurações de notificação…",
           "3cd5374e22": "As configurações de notificação ainda estão carregando",
@@ -5430,10 +5430,10 @@
           "90b5d2e363": "O macOS não está entregando as notificações do Orca"
         },
         "OnboardingFlow": {
-          "1b5e182e9f": "Bem-vindo ao Orca",
+          "1b5e182e9f": "Bem-vindo ao Matrix",
           "adaa0aa627": "Ir para a etapa {{value0}} da introdução: {{value1}}",
-          "a249f81538": "Orca",
-          "277ba45540": "Introdução do Orca",
+          "a249f81538": "Matrix",
+          "277ba45540": "Introdução do Matrix",
           "97c42cda00": "Instale a CLI do GitHub para:",
           "ae3b00ca82": "Configurar tarefas do GitHub",
           "ff92d15436": "O Orca vai avisá-lo quando os agentes terminarem ou precisarem de ajuda.",
@@ -5503,7 +5503,7 @@
           "rightClickMenuDescription": "O botão direito abre o menu do terminal. Cole pelo menu ou pelo teclado.",
           "loading": "Carregando configurações do terminal...",
           "defaultShell": "Shell Padrão",
-          "defaultShellDescription": "Escolha o shell que o Orca abre para novos painéis de terminal do Windows.",
+          "defaultShellDescription": "Escolha o shell que o Matrix abre para novos painéis de terminal do Windows.",
           "wslDistribution": "Distribuição WSL",
           "wslDistributionDescription": "Use a distribuição padrão do Windows ou escolha uma distro instalada específica.",
           "loadingDistros": "Carregando distribuições",
@@ -5585,7 +5585,7 @@
             "bbcd9b7b85": "Recolher espaço de trabalho",
             "c4a8968bdd": "Expandir espaço de trabalho",
             "b10695d6ce": "Encerrar sessão",
-            "288a4dd177": "Orca",
+            "288a4dd177": "Matrix",
             "53dd5560ae": "Recolher Orca",
             "e419d27083": "Expandir Orca",
             "41ae4fa725": "Encerrando…",
@@ -6520,7 +6520,7 @@
             "06ea5a69a6": "github",
             "e4fb4516d0": "estrela",
             "e0b8c8bc25": "Apoie o projeto com uma estrela no GitHub via CLI do gh.",
-            "36a72f0d9e": "Dar estrela ao Orca no GitHub",
+            "36a72f0d9e": "Dar estrela ao Matrix no GitHub",
             "95b63edde7": "claude",
             "3462308bd3": "tokens",
             "660528b048": "custo",
@@ -6978,7 +6978,7 @@
             "meta": "meta",
             "37e6b58b0e": "Zoom da Interface",
             "931c53cd16": "Uso do Claude",
-            "1b404ee6ad": "Mostrar Botão do Orca Mobile",
+            "1b404ee6ad": "Mostrar Botão do Matrix Mobile",
             "183e6b8ef9": "Uso do ZCode",
             "d408ece868": "Minimizar para a Bandeja ao Fechar",
             "585be839e9": "Uso do Gemini",
@@ -7453,7 +7453,7 @@
               "6cf5f54ce1": "botão",
               "648eeada79": "ocultar",
               "ac79fe4a04": "mostrar",
-              "b305668a18": "Mostrar Botão do Orca Mobile"
+              "b305668a18": "Mostrar Botão do Matrix Mobile"
             }
           }
         },
@@ -8176,7 +8176,7 @@
           "3a5d06686d": "Barra de Status",
           "7be0027489": "Mostrar Botão de Automações",
           "8063dd3b6b": "Nome do App na Barra de Título",
-          "d2b4ddbea0": "Mostrar Botão do Orca Mobile",
+          "d2b4ddbea0": "Mostrar Botão do Matrix Mobile",
           "657a7230a2": "Fonte do IDE",
           "95a5581f66": "Minimizar para a Bandeja ao Fechar",
           "e90c5d745a": "Janela e Barra Lateral"
@@ -10367,7 +10367,7 @@
           "ee110e1830": "Nenhuma ref base padrão"
         },
         "GeneralSupportSection": {
-          "6922c1fa2b": "Dar estrela ao Orca no GitHub",
+          "6922c1fa2b": "Dar estrela ao Matrix no GitHub",
           "964acc6bb4": "Dar Estrela"
         },
         "MobileEmulatorAgentControlRow": {
@@ -10573,7 +10573,7 @@
           "174f4a3c6d": "Controle terminais e agentes a partir do seu celular.",
           "682293cadf": "Mostra o botão do Orca Mobile no topo da barra lateral esquerda.",
           "d4f2b65f30": "Mostra o atalho do Orca Mobile na barra lateral.",
-          "49089c92b3": "Mostrar Botão do Orca Mobile"
+          "49089c92b3": "Mostrar Botão do Matrix Mobile"
         },
         "PrivacyDiagnosticBundleControls": {
           "dc8404a930": "Criar arquivo de diagnóstico",
@@ -14886,7 +14886,7 @@
           "cloneFolderNotEmpty": "\"{{value0}}\" já existe nesta pasta, então este clone precisa da sua própria pasta."
         },
         "SidebarSettingsHelpMenu": {
-          "ad3d3ed7f1": "Reiniciar o Orca",
+          "ad3d3ed7f1": "Reiniciar o Matrix",
           "29c56f30ee": "Verificar Atualizações",
           "eb9884e55b": "Discord",
           "5687ab246a": "GitHub",
@@ -19845,7 +19845,7 @@
             "19c212e25e": "MacBook Pro",
             "2f1a1d10c4": "Desktops",
             "af761a0c0d": "Configurações",
-            "5d94e8ddcc": "Orca",
+            "5d94e8ddcc": "Matrix",
             "dc1f3f5535": "Volte a trabalhar",
             "c2a0215163": "Esperando entrada",
             "0c14dac908": "2m",
@@ -20001,14 +20001,6 @@
           "add-custom": "Adicionar endereço personalizado…",
           "custom-section": "Personalizado",
           "remove-custom": "Remover {{address}}"
-        },
-        "mobile": {
-          "platform": {
-            "copy": {
-              "downloadApk": "Baixar APK",
-              "openAppStore": "Abrir App Store"
-            }
-          }
         },
         "PhoneCarousel": {
           "96d651cb87": "Sessão de terminal",
@@ -22114,7 +22106,7 @@
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca",
+            "835037edc9": "Matrix",
             "8e24fe4f75": "Relatório de falha enviado.",
             "8b8473c544": "Relatório de falha copiado.",
             "765591798d": "Verificando relatórios de falha...",
@@ -22150,8 +22142,8 @@
       },
       "Landing": {
         "f9eaa9e12d": "Adicionar projeto",
-        "6ca6ff404e": "ORCA",
-        "520304a067": "Logo do Orca",
+        "6ca6ff404e": "MATRIX",
+        "520304a067": "Logo do Matrix",
         "c1cf168479": "Ocultar",
         "00cee697c1": "Execute \"gh auth login\" em um terminal para conectar sua conta do GitHub.",
         "9f96d018b7": "A CLI do GitHub não está autenticada",
@@ -22382,9 +22374,9 @@
         }
       },
       "StarNagCard": {
-        "30c36231c1": "O Orca é open source. Se ele ajudou hoje, uma estrela no GitHub ajuda outros desenvolvedores a encontrá-lo.",
+        "30c36231c1": "O Matrix é open source. Se ele ajudou hoje, uma estrela no GitHub ajuda outros desenvolvedores a encontrá-lo.",
         "b5e685e4d9": "Descartar",
-        "5f6df21046": "Está gostando do Orca?",
+        "5f6df21046": "Está gostando do Matrix?",
         "2d67b6c849": "Dar estrela no GitHub",
         "af3c9bbb37": "Dando estrela…",
         "d32015fec7": "Abrindo...",
@@ -22624,7 +22616,7 @@
             "openGithub": "Abrir GitHub",
             "starOnGithub": "Dar estrela no GitHub",
             "onboardingCompleted": "Integração concluída!",
-            "body": "Se você está gostando do Orca até agora, uma estrela no GitHub ajuda outros desenvolvedores a descobri-lo.",
+            "body": "Se você está gostando do Matrix até agora, uma estrela no GitHub ajuda outros desenvolvedores a descobri-lo.",
             "dismiss": "Descartar",
             "later": "Mais tarde"
           }
@@ -23365,8 +23357,8 @@
           "lightLooks": "Visuais claros",
           "moreThemes": "Mais temas",
           "next": "Mais visuais",
-          "orcaDark": "Orca escuro",
-          "orcaLight": "Orca claro",
+          "orcaDark": "Matrix escuro",
+          "orcaLight": "Matrix claro",
           "pluginsHint": "Há mais temas disponíveis como plugins.",
           "previous": "Visuais anteriores",
           "showsWhenDark": "Aparece quando o sistema está no modo escuro",
@@ -28449,7 +28441,7 @@
     "installOnQuit": {
       "title": "Atualização pronta para instalar",
       "summary": "Saia do Orca. Reabra após a instalação.",
-      "quit": "Sair do Orca",
+      "quit": "Sair do Matrix",
       "later": "Mais tarde"
     },
     "installBlock": {
@@ -28787,7 +28779,7 @@
     "refresh": "Atualizar",
     "killFailed": "Não foi possível encerrar o terminal. As últimas sessões observadas são mantidas.",
     "owner": {
-      "orca": "Orca",
+      "orca": "Matrix",
       "browser": "Navegador",
       "agents": "Agentes",
       "otherTerminals": "Outros terminais",
@@ -29225,8 +29217,8 @@
     },
     "dialog": {
       "importCookies": "Importar Cookies",
-      "spaceTitle": "Espaço Orca Beta",
-      "dashboardTitle": "Painel de agentes do Orca",
+      "spaceTitle": "Espaço Matrix Beta",
+      "dashboardTitle": "Painel de agentes do Matrix",
       "cookieFiles": "Arquivos de cookies",
       "allFiles": "Todos os arquivos",
       "importPetBundle": "Selecionar um pacote .codex-pet",
@@ -34612,7 +34604,7 @@
       "resumeAll": "Retomar todos",
       "retry": "Tentar novamente",
       "open": "Abrir",
-      "orca": "Orca",
+      "orca": "Matrix",
       "servers": "Servidores",
       "skills": "Skills",
       "resumingProgress": "Retomando {{done}}/{{total}}",

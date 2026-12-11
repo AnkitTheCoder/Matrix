@@ -133,7 +133,7 @@ export function createMainWindow(
     ...(savedBounds ? { x: savedBounds.x, y: savedBounds.y } : {}),
     minWidth: MIN_WIDTH,
     minHeight: MIN_HEIGHT,
-    title: opts?.title ?? 'Orca',
+    title: opts?.title ?? 'Matrix',
     show: false,
     // Deliver the app-activating click on macOS instead of requiring a second click.
     acceptFirstMouse: true,
@@ -260,7 +260,7 @@ export function createMainWindow(
   })
 
   mainWindow.on('closed', () => {
-    // Why: macOS keeps Orca running with no renderer to keep the count current.
+    // Why: macOS keeps Matrix running with no renderer to keep the count current.
     setUnreadDockBadgeCount(0)
     closeDashboardPopout()
     closeWorkspaceSpaceWindow()

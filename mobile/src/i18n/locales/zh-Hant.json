@@ -197,7 +197,7 @@
       "cameraOff": "相機已關閉",
       "allowCameraOrPaste": "請允許使用相機掃描，或貼上配對碼。",
       "allowCamera": "允許使用相機",
-      "pointAtCode": "對準電腦上 Orca 顯示的 QR Code",
+      "pointAtCode": "對準電腦上 Matrix 顯示的 QR Code",
       "scanCode": "掃描 QR Code",
       "downloadCodeScanned": "這是下載用的 QR Code。請掃描電腦上「設定」→「行動版」中的配對 QR Code。"
     },
@@ -1891,7 +1891,6 @@
       "mobileTooOldAppStore": "此主機需要較新版本的 Orca Mobile。請從 App Store 更新 Orca Mobile，再重新連線至此主機。",
       "mobileTooOldGooglePlay": "此主機需要較新版本的 Orca Mobile。請從 Google Play 更新 Orca Mobile，再重新連線至此主機。",
       "mobileTooOldGitHubReleases": "此主機需要較新版本的 Orca Mobile。請從 GitHub Releases 更新 Orca Mobile，再重新連線至此主機。",
-      "openAppStore": "開啟 App Store",
       "openGooglePlay": "開啟 Google Play",
       "openGitHubReleases": "開啟 GitHub Releases",
       "refreshRecoveryNote": "如果仍顯示此訊息，請移除此主機並重新配對。",
@@ -4602,7 +4601,7 @@
     "aboutScreen": {
       "openLinkFailed": "無法開啟連結，請再試一次。",
       "socialProfile": "Orca 的 X 帳號",
-      "sourceCode": "Orca 原始碼",
+      "sourceCode": "Matrix 原始碼",
       "tagline": "助開發者發揮 100 倍效率的開源代理程式 IDE",
       "title": "關於",
       "website": "Orca 網站"

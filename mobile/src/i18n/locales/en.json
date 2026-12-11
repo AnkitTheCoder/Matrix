@@ -39,7 +39,7 @@
       "title": "About",
       "tagline": "Open-source agent IDE for 100x builders",
       "website": "Orca website",
-      "sourceCode": "Orca source code",
+      "sourceCode": "Matrix source code",
       "socialProfile": "Orca on X",
       "openLinkFailed": "Could not open the link. Try again."
     },
@@ -407,7 +407,7 @@
       "cameraOff": "Camera is off",
       "allowCameraOrPaste": "Allow the camera to scan, or paste the code.",
       "allowCamera": "Allow camera",
-      "pointAtCode": "Point at the code in Orca on your computer",
+      "pointAtCode": "Point at the code in Matrix on your computer",
       "scanCode": "Scan code",
       "downloadCodeScanned": "That’s the download code. Scan the pairing code in Settings → Mobile on your computer."
     },
@@ -1668,7 +1668,6 @@
       "workspaceNeedsUpdateAppStore": "This host's mobile workspace needs a newer Orca Mobile app. Update Orca Mobile from the App Store, then try this host again.",
       "workspaceNeedsUpdateGooglePlay": "This host's mobile workspace needs a newer Orca Mobile app. Update Orca Mobile from Google Play, then try this host again.",
       "workspaceNeedsUpdateGitHubReleases": "This host's mobile workspace needs a newer Orca Mobile app. Update Orca Mobile from GitHub Releases, then try this host again.",
-      "openAppStore": "Open App Store",
       "openGooglePlay": "Open Google Play",
       "openGitHubReleases": "Open GitHub Releases",
       "getVersion": "Get Orca {{version}}",

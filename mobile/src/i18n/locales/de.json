@@ -196,7 +196,7 @@
       "cameraOff": "Kamera ist deaktiviert",
       "allowCameraOrPaste": "Die Kamera zum Scannen zulassen oder den Code einfügen.",
       "allowCamera": "Kamera zulassen",
-      "pointAtCode": "Kamera auf den Code in Orca auf dem Computer richten",
+      "pointAtCode": "Kamera auf den Code in Matrix auf dem Computer richten",
       "scanCode": "Code scannen",
       "downloadCodeScanned": "Das ist der Download-Code. Den Kopplungscode auf dem Computer unter Einstellungen → Mobil scannen."
     },
@@ -1854,7 +1854,6 @@
       "mobileTooOldAppStore": "Dieser Host benötigt eine neuere Version von Orca Mobile. Orca Mobile über den App Store aktualisieren und dann erneut mit diesem Host verbinden.",
       "mobileTooOldGooglePlay": "Dieser Host benötigt eine neuere Version von Orca Mobile. Orca Mobile über Google Play aktualisieren und dann erneut mit diesem Host verbinden.",
       "mobileTooOldGitHubReleases": "Dieser Host benötigt eine neuere Version von Orca Mobile. Orca Mobile über GitHub Releases aktualisieren und dann erneut mit diesem Host verbinden.",
-      "openAppStore": "App Store öffnen",
       "openGooglePlay": "Google Play öffnen",
       "openGitHubReleases": "GitHub Releases öffnen",
       "refreshRecoveryNote": "Wenn diese Meldung weiterhin erscheint, diesen Host entfernen und erneut koppeln.",
@@ -4508,7 +4507,7 @@
     "aboutScreen": {
       "openLinkFailed": "Der Link konnte nicht geöffnet werden. Erneut versuchen.",
       "socialProfile": "Orca auf X",
-      "sourceCode": "Orca-Quellcode",
+      "sourceCode": "Matrix-Quellcode",
       "tagline": "Open-Source-Agenten-IDE für 100-mal produktivere Entwickler",
       "title": "Über Orca",
       "website": "Orca-Website"

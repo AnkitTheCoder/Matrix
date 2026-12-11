@@ -196,7 +196,7 @@
       "cameraOff": "カメラがオフです",
       "allowCameraOrPaste": "カメラを許可してスキャンするか、コードを貼り付けてください。",
       "allowCamera": "カメラを許可",
-      "pointAtCode": "コンピュータの Orca に表示されたコードにカメラを向けてください",
+      "pointAtCode": "コンピュータの Matrix に表示されたコードにカメラを向けてください",
       "scanCode": "コードをスキャン",
       "downloadCodeScanned": "これはダウンロード用のコードです。コンピュータの「設定」→「モバイル」にあるペアリングコードをスキャンしてください。"
     },
@@ -1850,7 +1850,6 @@
       "mobileTooOldAppStore": "このホストには、より新しいバージョンの Orca Mobile が必要です。App Store から Orca Mobile を更新して、このホストへの接続を再試行してください。",
       "mobileTooOldGooglePlay": "このホストには、より新しいバージョンの Orca Mobile が必要です。Google Play から Orca Mobile を更新して、このホストへの接続を再試行してください。",
       "mobileTooOldGitHubReleases": "このホストには、より新しいバージョンの Orca Mobile が必要です。GitHub Releases から Orca Mobile を更新して、このホストへの接続を再試行してください。",
-      "openAppStore": "App Store を開く",
       "openGooglePlay": "Google Play を開く",
       "openGitHubReleases": "GitHub Releases を開く",
       "refreshRecoveryNote": "このメッセージが表示され続ける場合は、このホストを削除して、再度ペアリングしてください。",
@@ -4504,7 +4503,7 @@
     "aboutScreen": {
       "openLinkFailed": "リンクを開けませんでした。再試行してください。",
       "socialProfile": "Orca の X アカウント",
-      "sourceCode": "Orca のソースコード",
+      "sourceCode": "Matrix のソースコード",
       "tagline": "100 倍の生産性を目指す開発者向けのオープンソース Agent IDE",
       "title": "Orca について",
       "website": "Orca のウェブサイト"

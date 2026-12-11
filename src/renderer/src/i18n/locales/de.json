@@ -1857,14 +1857,14 @@
         "hooks": "Hooks"
       },
       "copyCommand": "Befehl kopieren",
-      "quit": "Orca beenden",
+      "quit": "Matrix beenden",
       "next": {
-        "unknown": "Beende Orca und lösche dann die App.",
-        "macApp": "Beende Orca und ziehe es dann aus „Programme“ in den Papierkorb.",
+        "unknown": "Beende Matrix und lösche dann die App.",
+        "macApp": "Beende Matrix und ziehe es dann aus „Programme“ in den Papierkorb.",
         "homebrew": "Orca wurde mit Homebrew installiert. Führe dies aus, um die App zu entfernen:",
         "linuxPackage": "Führe dies aus, um das Paket zu entfernen:",
         "windows": "Schließe den Vorgang im Windows-Deinstallationsprogramm ab. Orca wird beendet, sobald das Deinstallationsprogramm geöffnet wird.",
-        "appImage": "Beende Orca und lösche dann <path>{{path}}</path>."
+        "appImage": "Beende Matrix und lösche dann <path>{{path}}</path>."
       },
       "openUninstaller": "Deinstallationsprogramm öffnen",
       "agentStatusOff": "Der Agentenstatus ist aus. Orca fügt keine Hooks mehr hinzu, es sei denn, du aktivierst ihn unter Einstellungen → Agenten.",
@@ -2983,8 +2983,8 @@
   "menu": {
     "checkForUpdates": "Nach Updates suchen…",
     "settings": "Einstellungen",
-    "exploreOrca": "Orca erkunden",
-    "gettingStarted": "Erste Schritte mit Orca",
+    "exploreOrca": "Matrix erkunden",
+    "gettingStarted": "Erste Schritte mit Matrix",
     "reportCrash": "Absturz melden…",
     "file": "Datei",
     "exit": "Beenden",
@@ -2996,7 +2996,7 @@
     "showStatusBar": "Statusleiste anzeigen",
     "showTasksButton": "Schaltfläche „Aufgaben“ anzeigen",
     "showAutomationsButton": "Schaltfläche „Automatisierungen“ anzeigen",
-    "showMobileButton": "Schaltfläche „Orca Mobile“ anzeigen",
+    "showMobileButton": "Schaltfläche „Matrix Mobile“ anzeigen",
     "showTitlebarAppName": "App-Namen in der Titelleiste anzeigen",
     "view": "Ansicht",
     "reload": "Neu laden",
@@ -3013,9 +3013,9 @@
     "selectAll": "Alles auswählen",
     "quitAndStopAllSessions": "Vollständig beenden…",
     "quitAndStopAllSessionsTooltip": "Beendet auch alle Terminal-Sitzungen einschließlich laufender Agenten. Beim einfachen Beenden laufen sie weiter, sodass Orca beim nächsten Start die Verbindung wiederherstellt.",
-    "about": "Über Orca",
+    "about": "Über Matrix",
     "cut": "Ausschneiden",
-    "hide": "Orca ausblenden",
+    "hide": "Matrix ausblenden",
     "hideOthers": "Andere ausblenden",
     "minimize": "Minimieren",
     "redo": "Wiederholen",
@@ -3029,7 +3029,7 @@
     "openOrca": "Orca öffnen",
     "quit": "Beenden",
     "minimizeNotice": {
-      "body": "Orca läuft weiterhin im Infobereich"
+      "body": "Matrix läuft weiterhin im Infobereich"
     },
     "activityWaiting": "Orca - Ausstehende Aktivität",
     "activityWaitingSuffix": "ausstehende Aktivität"
@@ -3116,7 +3116,7 @@
       "df1d56bf87": "In der Arbeitsbereichs-Shell ist ein Fehler aufgetreten.",
       "9e0b441a91": "Rechte Seitenleiste ein-/ausblenden",
       "e81217c1b7": "App-Namen ausblenden",
-      "5096cbbc86": "Orca",
+      "5096cbbc86": "Matrix",
       "8b0b8eb54f": "Anwendungsmenü",
       "caea5b51b9": "Jetzt neu starten",
       "0a9e810705": "Änderungen werden erst nach einem Neustart gespeichert. Die bisherigen Tabs sind sicher auf dem Datenträger gespeichert.",
@@ -3142,9 +3142,9 @@
         "27393856e4": "orca://pair?code=...",
         "7a566540de": "Kopplungs-URL oder -Code",
         "cb4d287238": "Servername",
-        "3affe7de3a": "Eine Kopplungs-URL von einem Orca-Server einfügen, den dieser Browser erreichen kann.",
-        "e3bcd082ac": "Mit Orca verbinden",
-        "mobileScopeRejected": "Dieser QR-Code gewährt eingeschränkten (mobilen) Zugriff. Für die vollständige Web-App den Browser-Zugriffslink unter Einstellungen → Laufzeitumgebungen → Diesen Orca-Server freigeben → Neuer Link öffnen.",
+        "3affe7de3a": "Eine Kopplungs-URL von einem Matrix-Server einfügen, den dieser Browser erreichen kann.",
+        "e3bcd082ac": "Mit Matrix verbinden",
+        "mobileScopeRejected": "Dieser QR-Code gewährt eingeschränkten (mobilen) Zugriff. Für die vollständige Web-App den Browser-Zugriffslink unter Einstellungen → Laufzeitumgebungen → Diesen Matrix-Server freigeben → Neuer Link öffnen.",
         "replaceSavedServer": "Dieser Link verbindet mit einem anderen Server als „{{name}}“ ({{endpoint}}). Verbinde dich nur, wenn du dem Endpunkt unten vertraust.",
         "keepSavedServer": "Gespeicherten Server behalten"
       },
@@ -4660,8 +4660,8 @@
       },
       "Landing": {
         "f9eaa9e12d": "Projekt hinzufügen",
-        "6ca6ff404e": "ORCA",
-        "520304a067": "Orca-Logo",
+        "6ca6ff404e": "MATRIX",
+        "520304a067": "Matrix-Logo",
         "c1cf168479": "Ausblenden",
         "00cee697c1": "\"gh auth login\" in einem Terminal ausführen, um das GitHub-Konto zu verbinden.",
         "9f96d018b7": "GitHub CLI ist nicht authentifiziert",
@@ -5086,9 +5086,9 @@
         "activityMonitorCount_other": "{{count}} Hintergrundaufgaben werden überwacht"
       },
       "StarNagCard": {
-        "30c36231c1": "Orca ist Open Source. Wenn es heute hilfreich war, hilft ein Stern auf GitHub anderen Entwicklern, Orca zu finden.",
+        "30c36231c1": "Matrix ist Open Source. Wenn es heute hilfreich war, hilft ein Stern auf GitHub anderen Entwicklern, Matrix zu finden.",
         "b5e685e4d9": "Ausblenden",
-        "5f6df21046": "Zufrieden mit Orca?",
+        "5f6df21046": "Zufrieden mit Matrix?",
         "2d67b6c849": "Stern auf GitHub vergeben",
         "af3c9bbb37": "Stern wird vergeben…",
         "d32015fec7": "Wird geöffnet…",
@@ -6778,7 +6778,7 @@
             "bbcd9b7b85": "Arbeitsbereich einklappen",
             "c4a8968bdd": "Arbeitsbereich ausklappen",
             "b10695d6ce": "Sitzung zwangsweise beenden",
-            "288a4dd177": "Orca",
+            "288a4dd177": "Matrix",
             "53dd5560ae": "Orca einklappen",
             "e419d27083": "Orca ausklappen",
             "41ae4fa725": "Wird zwangsweise beendet…",
@@ -8686,7 +8686,7 @@
           "selectedProjects_other": "{{count}} Projekte"
         },
         "SidebarSettingsHelpMenu": {
-          "ad3d3ed7f1": "Orca neu starten",
+          "ad3d3ed7f1": "Matrix neu starten",
           "29c56f30ee": "Nach Updates suchen",
           "eb9884e55b": "Discord",
           "5687ab246a": "GitHub",
@@ -10101,7 +10101,7 @@
           "3a5d06686d": "Statusleiste",
           "7be0027489": "Schaltfläche „Automatisierungen“ anzeigen",
           "8063dd3b6b": "App-Name in der Titelleiste",
-          "d2b4ddbea0": "Schaltfläche „Orca Mobile“ anzeigen",
+          "d2b4ddbea0": "Schaltfläche „Matrix Mobile“ anzeigen",
           "657a7230a2": "IDE-Schriftart",
           "95a5581f66": "Beim Schließen in den Infobereich minimieren",
           "e90c5d745a": "Fenster und Seitenleiste"
@@ -10525,7 +10525,7 @@
           "5cb5475664": "Vor dem Schließen angehefteter Tabs nachfragen"
         },
         "GeneralSupportSection": {
-          "6922c1fa2b": "Orca auf GitHub einen Stern geben",
+          "6922c1fa2b": "Matrix auf GitHub einen Stern geben",
           "964acc6bb4": "Stern vergeben"
         },
         "GeneralUpdateSettingsSection": {
@@ -10814,7 +10814,7 @@
           "174f4a3c6d": "Terminals und Agenten vom Smartphone aus steuern.",
           "682293cadf": "Die Orca Mobile-Schaltfläche oben in der linken Seitenleiste anzeigen.",
           "d4f2b65f30": "Die Orca Mobile-Verknüpfung in der Seitenleiste anzeigen.",
-          "49089c92b3": "Schaltfläche „Orca Mobile“ anzeigen"
+          "49089c92b3": "Schaltfläche „Matrix Mobile“ anzeigen"
         },
         "NotificationsPane": {
           "2772d2f257": "Benachrichtigungen überspringen, wenn der auslösende Worktree bereits sichtbar ist.",
@@ -12283,7 +12283,7 @@
             },
             "37e6b58b0e": "Zoom der Benutzeroberfläche",
             "931c53cd16": "Claude-Nutzung",
-            "1b404ee6ad": "Schaltfläche „Orca Mobile“ anzeigen",
+            "1b404ee6ad": "Schaltfläche „Matrix Mobile“ anzeigen",
             "183e6b8ef9": "ZCode-Nutzung",
             "d408ece868": "Beim Schließen in den Infobereich minimieren",
             "585be839e9": "Gemini-Nutzung",
@@ -12677,7 +12677,7 @@
             "06ea5a69a6": "github",
             "e4fb4516d0": "Stern",
             "e0b8c8bc25": "Das Projekt über die gh-CLI mit einem GitHub-Stern unterstützen.",
-            "36a72f0d9e": "Orca auf GitHub einen Stern geben",
+            "36a72f0d9e": "Matrix auf GitHub einen Stern geben",
             "95b63edde7": "claude",
             "3462308bd3": "Token",
             "660528b048": "Kosten",
@@ -13080,7 +13080,7 @@
               "6cf5f54ce1": "Schaltfläche",
               "648eeada79": "Ausblenden",
               "ac79fe4a04": "Anzeigen",
-              "b305668a18": "Schaltfläche „Orca Mobile“ anzeigen"
+              "b305668a18": "Schaltfläche „Matrix Mobile“ anzeigen"
             }
           }
         },
@@ -17859,7 +17859,7 @@
           "yoloPermissionsDescription": "Agenten führen Befehle aus und bearbeiten Dateien ohne Rückfrage. Einige umgehen dabei auch ihre Sandbox. Nur in vertrauenswürdigen Projekten verwenden.",
           "showMoreAgents_one": "{{count}} weiteren Agenten anzeigen →",
           "showMoreAgents_other": "{{count}} weitere Agenten anzeigen →",
-          "agentNotOnPath": "<agent>{{agent}}</agent> ist noch nicht im PATH. Orca legt ihn als Standard fest; die Installation ist jederzeit möglich.",
+          "agentNotOnPath": "<agent>{{agent}}</agent> ist noch nicht im PATH. Matrix legt ihn als Standard fest; die Installation ist jederzeit möglich.",
           "showMoreAgents": "{{value0}} weitere Agenten anzeigen →"
         },
         "IntegrationsStep": {
@@ -17888,7 +17888,7 @@
         "NotificationStep": {
           "3bede04483": "Testbenachrichtigung senden",
           "dc897423e1": "Benachrichtigungston auswählen",
-          "0fe570690c": "Den Ton auswählen, den Orca nach der Zustellung einer Desktop-Benachrichtigung abspielt.",
+          "0fe570690c": "Den Ton auswählen, den Matrix nach der Zustellung einer Desktop-Benachrichtigung abspielt.",
           "0af746e41f": "Ton auswählen",
           "e52aacf380": "Benachrichtigungseinstellungen werden geladen…",
           "3cd5374e22": "Benachrichtigungseinstellungen werden noch geladen",
@@ -17903,10 +17903,10 @@
           "90b5d2e363": "macOS stellt keine Orca-Benachrichtigungen zu"
         },
         "OnboardingFlow": {
-          "1b5e182e9f": "Willkommen bei Orca",
+          "1b5e182e9f": "Willkommen bei Matrix",
           "adaa0aa627": "Zu Einrichtungsschritt {{value0}} wechseln: {{value1}}",
-          "a249f81538": "Orca",
-          "277ba45540": "Orca-Einrichtung",
+          "a249f81538": "Matrix",
+          "277ba45540": "Matrix-Einrichtung",
           "97c42cda00": "Die GitHub CLI für folgende Funktionen installieren:",
           "ae3b00ca82": "GitHub-Aufgaben einrichten",
           "ff92d15436": "Orca zeigt Benachrichtigungen an, wenn Agenten fertig sind oder Hilfe benötigen.",
@@ -17976,7 +17976,7 @@
           "rightClickMenuDescription": "Ein Rechtsklick öffnet das Terminalmenü. Einfügen ist über das Menü oder die Tastatur möglich.",
           "loading": "Terminaleinstellungen werden geladen…",
           "defaultShell": "Standard-Shell",
-          "defaultShellDescription": "Die Shell auswählen, die Orca für neue Terminalbereiche unter Windows öffnet.",
+          "defaultShellDescription": "Die Shell auswählen, die Matrix für neue Terminalbereiche unter Windows öffnet.",
           "wslDistribution": "WSL-Distribution",
           "wslDistributionDescription": "Die Windows-Standarddistribution verwenden oder eine bestimmte installierte Distribution auswählen.",
           "loadingDistros": "Distributionen werden geladen",
@@ -18186,14 +18186,6 @@
           "93217b41c1": "Worktree-Liste",
           "89c7713645": "Orca Mobile-Startbildschirm"
         },
-        "mobile": {
-          "platform": {
-            "copy": {
-              "downloadApk": "APK herunterladen",
-              "openAppStore": "App Store öffnen"
-            }
-          }
-        },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "Aufgaben",
@@ -18201,7 +18193,7 @@
             "19c212e25e": "MacBook Pro",
             "2f1a1d10c4": "Desktop-Computer",
             "af761a0c0d": "Einstellungen",
-            "5d94e8ddcc": "Orca",
+            "5d94e8ddcc": "Matrix",
             "dc1f3f5535": "Weitermachen",
             "c2a0215163": "Wartet auf Eingabe",
             "0c14dac908": "2 Min.",
@@ -19880,7 +19872,7 @@
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca",
+            "835037edc9": "Matrix",
             "8e24fe4f75": "Absturzbericht gesendet.",
             "8b8473c544": "Absturzbericht kopiert.",
             "765591798d": "Es wird nach Absturzberichten gesucht…",
@@ -21314,7 +21306,7 @@
             "openGithub": "GitHub öffnen",
             "starOnGithub": "Stern auf GitHub vergeben",
             "onboardingCompleted": "Einführung abgeschlossen!",
-            "body": "Wenn dir Orca bisher gefällt, hilft ein Stern auf GitHub anderen Entwicklern, die App zu entdecken.",
+            "body": "Wenn dir Matrix bisher gefällt, hilft ein Stern auf GitHub anderen Entwicklern, die App zu entdecken.",
             "dismiss": "Ausblenden",
             "later": "Später"
           }
@@ -22119,7 +22111,7 @@
         "dashboard": {
           "popout": {
             "window": {
-              "title": "Orca-Agenten-Dashboard"
+              "title": "Matrix-Agenten-Dashboard"
             }
           }
         }
@@ -22196,8 +22188,8 @@
           "lightLooks": "Helle Looks",
           "moreThemes": "Weitere Designs",
           "next": "Weitere Looks",
-          "orcaDark": "Orca Dunkel",
-          "orcaLight": "Orca Hell",
+          "orcaDark": "Matrix Dunkel",
+          "orcaLight": "Matrix Hell",
           "pluginsHint": "Weitere Designs gibt es als Plugins.",
           "previous": "Vorherige Looks",
           "showsWhenDark": "Wird angezeigt, wenn dein System dunkel ist",
@@ -26128,7 +26120,7 @@
   },
   "dashboardPopout": {
     "recoverableError": {
-      "title": "Im Orca-Dashboard ist ein Fehler aufgetreten.",
+      "title": "Im Matrix-Dashboard ist ein Fehler aufgetreten.",
       "description": "Das Dashboard konnte nicht vollständig dargestellt werden. Erneut versuchen, um es neu aufzubauen, oder erneut öffnen."
     },
     "bucket": {
@@ -27943,7 +27935,7 @@
     "installOnQuit": {
       "title": "Update bereit zur Installation",
       "summary": "Orca beenden. Nach der Installation erneut öffnen.",
-      "quit": "Orca beenden",
+      "quit": "Matrix beenden",
       "later": "Später"
     },
     "installBlock": {
@@ -28521,7 +28513,7 @@
     "refresh": "Aktualisieren",
     "killFailed": "Das Terminal konnte nicht beendet werden. Die zuletzt beobachteten Sitzungen bleiben erhalten.",
     "owner": {
-      "orca": "Orca",
+      "orca": "Matrix",
       "browser": "Browser",
       "agents": "Agenten",
       "otherTerminals": "Andere Terminals",
@@ -28986,7 +28978,7 @@
       "allFiles": "Alle Dateien",
       "audio": "Audio",
       "cookieFiles": "Cookie-Dateien",
-      "dashboardTitle": "Orca-Agenten-Dashboard",
+      "dashboardTitle": "Matrix-Agenten-Dashboard",
       "images": "Bilder",
       "importCookies": "Cookies importieren",
       "importPetBundle": "Ein .codex-pet-Paket auswählen",
@@ -28995,7 +28987,7 @@
       "petImage": "Haustierbild",
       "pickPet": "Haustier auswählen",
       "repoIconImages": "Bilder für Repository-Symbole",
-      "spaceTitle": "Orca Space Beta",
+      "spaceTitle": "Matrix Space Beta",
       "warpThemeYaml": "Warp-Design-YAML",
       "importGhosttyConfig": "Ghostty-Konfiguration importieren",
       "importKittyConfig": "Kitty-Konfiguration importieren",
@@ -34034,7 +34026,7 @@
       "resumeAll": "Alle fortsetzen",
       "retry": "Erneut versuchen",
       "open": "Öffnen",
-      "orca": "Orca",
+      "orca": "Matrix",
       "servers": "Server",
       "skills": "Skills",
       "resumingProgress": "Wird fortgesetzt {{done}}/{{total}}",

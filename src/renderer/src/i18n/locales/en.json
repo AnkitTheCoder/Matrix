@@ -2306,14 +2306,14 @@
         "hooks": "hooks"
       },
       "copyCommand": "Copy command",
-      "quit": "Quit Orca",
+      "quit": "Quit Matrix",
       "next": {
-        "unknown": "Quit Orca, then delete the app.",
-        "macApp": "Quit Orca, then drag it from Applications to the Trash.",
+        "unknown": "Quit Matrix, then delete the app.",
+        "macApp": "Quit Matrix, then drag it from Applications to the Trash.",
         "homebrew": "Orca was installed with Homebrew. Run this to remove the app:",
         "linuxPackage": "Run this to remove the package:",
         "windows": "Finish in the Windows uninstaller. Orca quits when it opens.",
-        "appImage": "Quit Orca, then delete <path>{{path}}</path>."
+        "appImage": "Quit Matrix, then delete <path>{{path}}</path>."
       },
       "openUninstaller": "Open uninstaller",
       "agentStatusOff": "Agent status is off. Orca won't add hooks again unless you turn it on in Settings → Agents.",
@@ -3118,8 +3118,8 @@
   "menu": {
     "checkForUpdates": "Check for Updates...",
     "settings": "Settings",
-    "exploreOrca": "Explore Orca",
-    "gettingStarted": "Getting Started with Orca",
+    "exploreOrca": "Explore Matrix",
+    "gettingStarted": "Getting Started with Matrix",
     "reportCrash": "Report Crash...",
     "file": "File",
     "exit": "Exit",
@@ -3131,7 +3131,7 @@
     "showStatusBar": "Show Status Bar",
     "showTasksButton": "Show Tasks Button",
     "showAutomationsButton": "Show Automations Button",
-    "showMobileButton": "Show Orca Mobile Button",
+    "showMobileButton": "Show Matrix Mobile Button",
     "showTitlebarAppName": "Show Titlebar App Name",
     "view": "View",
     "reload": "Reload",
@@ -3148,9 +3148,9 @@
     "selectAll": "Select All",
     "quitAndStopAllSessions": "Quit Completely...",
     "quitAndStopAllSessionsTooltip": "Also stops every terminal session, including running agents. Plain Quit keeps them running so Orca reattaches on next launch.",
-    "about": "About Orca",
+    "about": "About Matrix",
     "cut": "Cut",
-    "hide": "Hide Orca",
+    "hide": "Hide Matrix",
     "hideOthers": "Hide Others",
     "minimize": "Minimize",
     "redo": "Redo",
@@ -3164,7 +3164,7 @@
     "openOrca": "Open Orca",
     "quit": "Quit",
     "minimizeNotice": {
-      "body": "Orca is still running in the system tray"
+      "body": "Matrix is still running in the system tray"
     },
     "activityWaiting": "Orca - activity waiting",
     "activityWaitingSuffix": "activity waiting"
@@ -3256,7 +3256,7 @@
       "df1d56bf87": "The workspace shell hit an error.",
       "9e0b441a91": "Toggle right sidebar",
       "e81217c1b7": "Hide App Name",
-      "5096cbbc86": "Orca",
+      "5096cbbc86": "Matrix",
       "8b0b8eb54f": "Application menu",
       "caea5b51b9": "Restart now",
       "0a9e810705": "Changes won't be saved until restart. Your previous tabs are safe on disk.",
@@ -3282,13 +3282,13 @@
         "27393856e4": "orca://pair?code=...",
         "7a566540de": "Pairing URL or code",
         "cb4d287238": "Server name",
-        "3affe7de3a": "Paste a pairing URL from an Orca server that this browser can reach.",
-        "e3bcd082ac": "Connect to Orca",
-        "mobileScopeRejected": "This QR code grants limited (mobile) access. To use the full web app, open the browser access link from Settings → Runtime Environments → Share this Orca server → New Link.",
+        "3affe7de3a": "Paste a pairing URL from a Matrix server that this browser can reach.",
+        "e3bcd082ac": "Connect to Matrix",
+        "mobileScopeRejected": "This QR code grants limited (mobile) access. To use the full web app, open the browser access link from Settings → Runtime Environments → Share this Matrix server → New Link.",
         "replaceSavedServer": "This link connects to a different server than \"{{name}}\" ({{endpoint}}). Connect only if you trust the endpoint below.",
         "keepSavedServer": "Keep saved server",
-        "invalidPairingInput": "Enter a valid Orca pairing URL or pairing code.",
-        "mixedContentWebSocket": "This HTTPS page cannot connect to a plain ws:// Orca server. Open the web client over HTTP or pair with a wss:// endpoint."
+        "invalidPairingInput": "Enter a valid Matrix pairing URL or pairing code.",
+        "mixedContentWebSocket": "This HTTPS page cannot connect to a plain ws:// Matrix server. Open the web client over HTTP or pair with a wss:// endpoint."
       },
       "webPreloadApi": {
         "aiVaultUnavailableForHost": "Agent Session History is not available for this execution host.",
@@ -4851,8 +4851,8 @@
       },
       "Landing": {
         "f9eaa9e12d": "Add project",
-        "6ca6ff404e": "ORCA",
-        "520304a067": "Orca logo",
+        "6ca6ff404e": "MATRIX",
+        "520304a067": "Matrix logo",
         "c1cf168479": "Hide",
         "00cee697c1": "Run \"gh auth login\" in a terminal to connect your GitHub account.",
         "9f96d018b7": "GitHub CLI is not authenticated",
@@ -5277,9 +5277,9 @@
         "activitySubagentCount_one": "{{count}} subagent running"
       },
       "StarNagCard": {
-        "30c36231c1": "Orca is open source. If it helped today, a GitHub star helps other developers find it.",
+        "30c36231c1": "Matrix is open source. If it helped today, a GitHub star helps other developers find it.",
         "b5e685e4d9": "Dismiss",
-        "5f6df21046": "Enjoying Orca?",
+        "5f6df21046": "Enjoying Matrix?",
         "2d67b6c849": "Star on GitHub",
         "af3c9bbb37": "Starring…",
         "d32015fec7": "Opening...",
@@ -7021,7 +7021,7 @@
             "bbcd9b7b85": "Collapse workspace",
             "c4a8968bdd": "Expand workspace",
             "b10695d6ce": "Kill session",
-            "288a4dd177": "Orca",
+            "288a4dd177": "Matrix",
             "53dd5560ae": "Collapse Orca",
             "e419d27083": "Expand Orca",
             "41ae4fa725": "Killing…",
@@ -8932,7 +8932,7 @@
           "selectedProjects_other": "{{count}} projects"
         },
         "SidebarSettingsHelpMenu": {
-          "ad3d3ed7f1": "Restart Orca",
+          "ad3d3ed7f1": "Restart Matrix",
           "29c56f30ee": "Check for Updates",
           "eb9884e55b": "Discord",
           "5687ab246a": "GitHub",
@@ -10778,7 +10778,7 @@
           "5cb5475664": "Confirm before closing pinned tabs"
         },
         "GeneralSupportSection": {
-          "6922c1fa2b": "Star Orca on GitHub",
+          "6922c1fa2b": "Star Matrix on GitHub",
           "964acc6bb4": "Star"
         },
         "GeneralUpdateSettingsSection": {
@@ -12956,7 +12956,7 @@
             "06ea5a69a6": "github",
             "e4fb4516d0": "star",
             "e0b8c8bc25": "Support the project with a GitHub star via the gh CLI.",
-            "36a72f0d9e": "Star Orca on GitHub",
+            "36a72f0d9e": "Star Matrix on GitHub",
             "95b63edde7": "claude",
             "3462308bd3": "tokens",
             "660528b048": "cost",
@@ -18183,7 +18183,7 @@
           "yoloPermissionsDescription": "Agents run commands and edit files without asking, and some also bypass their sandbox. Use only in projects you trust.",
           "showMoreAgents_one": "Show {{count}} more agent →",
           "showMoreAgents_other": "Show {{count}} more agents →",
-          "agentNotOnPath": "<agent>{{agent}}</agent> isn't on your PATH yet. Orca will set it as your default and you can install it any time.",
+          "agentNotOnPath": "<agent>{{agent}}</agent> isn't on your PATH yet. Matrix will set it as your default and you can install it any time.",
           "showMoreAgents": "Show {{value0}} more agents →"
         },
         "IntegrationsStep": {
@@ -18212,7 +18212,7 @@
         "NotificationStep": {
           "3bede04483": "Send test notification",
           "dc897423e1": "Choose notification sound",
-          "0fe570690c": "Pick the alert Orca plays after a desktop notification is delivered.",
+          "0fe570690c": "Pick the alert Matrix plays after a desktop notification is delivered.",
           "0af746e41f": "Choose a sound",
           "e52aacf380": "Loading notification settings…",
           "3cd5374e22": "Notification settings are still loading",
@@ -18227,10 +18227,10 @@
           "90b5d2e363": "macOS is not delivering Orca notifications"
         },
         "OnboardingFlow": {
-          "1b5e182e9f": "Welcome to Orca",
+          "1b5e182e9f": "Welcome to Matrix",
           "adaa0aa627": "Go to onboarding step {{value0}}: {{value1}}",
-          "a249f81538": "Orca",
-          "277ba45540": "Orca onboarding",
+          "a249f81538": "Matrix",
+          "277ba45540": "Matrix onboarding",
           "97c42cda00": "Install the GitHub CLI to:",
           "ae3b00ca82": "Set up GitHub tasks",
           "ff92d15436": "Orca will notify you when agents are done or need help.",
@@ -18300,7 +18300,7 @@
           "rightClickMenuDescription": "Right-click opens the terminal menu. Paste from the menu or keyboard.",
           "loading": "Loading terminal settings...",
           "defaultShell": "Default Shell",
-          "defaultShellDescription": "Choose the shell Orca opens for new Windows terminal panes.",
+          "defaultShellDescription": "Choose the shell Matrix opens for new Windows terminal panes.",
           "wslDistribution": "WSL Distribution",
           "wslDistributionDescription": "Use the Windows default distribution or choose a specific installed distro.",
           "loadingDistros": "Loading distributions",
@@ -18510,14 +18510,6 @@
           "93217b41c1": "Worktree list",
           "89c7713645": "Orca Mobile home screen"
         },
-        "mobile": {
-          "platform": {
-            "copy": {
-              "downloadApk": "Download APK",
-              "openAppStore": "Open App Store"
-            }
-          }
-        },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "Tasks",
@@ -18525,7 +18517,7 @@
             "19c212e25e": "MacBook Pro",
             "2f1a1d10c4": "Desktops",
             "af761a0c0d": "Settings",
-            "5d94e8ddcc": "Orca",
+            "5d94e8ddcc": "Matrix",
             "dc1f3f5535": "Jump back in",
             "c2a0215163": "Waiting for input",
             "0c14dac908": "2m",
@@ -20247,7 +20239,7 @@
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca",
+            "835037edc9": "Matrix",
             "8e24fe4f75": "Crash report sent.",
             "8b8473c544": "Crash report copied.",
             "765591798d": "Checking for crash reports...",
@@ -21682,7 +21674,7 @@
             "openGithub": "Open GitHub",
             "starOnGithub": "Star on GitHub",
             "onboardingCompleted": "Onboarding completed!",
-            "body": "If you’re enjoying Orca so far, a GitHub star helps other developers discover it.",
+            "body": "If you’re enjoying Matrix so far, a GitHub star helps other developers discover it.",
             "dismiss": "Dismiss",
             "later": "Later"
           }
@@ -22497,7 +22489,7 @@
         "dashboard": {
           "popout": {
             "window": {
-              "title": "Orca Agent Dashboard"
+              "title": "Matrix Agent Dashboard"
             }
           }
         }
@@ -22574,8 +22566,8 @@
           "lightLooks": "Light looks",
           "moreThemes": "More themes",
           "next": "More looks",
-          "orcaDark": "Orca Dark",
-          "orcaLight": "Orca Light",
+          "orcaDark": "Matrix Dark",
+          "orcaLight": "Matrix Light",
           "pluginsHint": "More themes are available as plugins.",
           "previous": "Previous looks",
           "showsWhenDark": "Shows when your system is dark",
@@ -26528,7 +26520,7 @@
   },
   "dashboardPopout": {
     "recoverableError": {
-      "title": "Orca dashboard hit an error.",
+      "title": "Matrix dashboard hit an error.",
       "description": "The dashboard could not finish rendering. Retry to remount it, or reopen it."
     },
     "bucket": {
@@ -28360,7 +28352,7 @@
     "installOnQuit": {
       "title": "Update ready to install",
       "summary": "Quit Orca. Reopen after installation.",
-      "quit": "Quit Orca",
+      "quit": "Quit Matrix",
       "later": "Later"
     },
     "installBlock": {
@@ -28941,7 +28933,7 @@
     "refresh": "Refresh",
     "killFailed": "The terminal could not be ended. Last-observed sessions are retained.",
     "owner": {
-      "orca": "Orca",
+      "orca": "Matrix",
       "browser": "Browser",
       "agents": "Agents",
       "otherTerminals": "Other terminals",
@@ -29447,8 +29439,8 @@
       }
     },
     "dialog": {
-      "spaceTitle": "Orca Space Beta",
-      "dashboardTitle": "Orca Agent Dashboard",
+      "spaceTitle": "Matrix Space Beta",
+      "dashboardTitle": "Matrix Agent Dashboard",
       "importCookies": "Import Cookies",
       "cookieFiles": "Cookie Files",
       "allFiles": "All Files",
@@ -34484,7 +34476,7 @@
       "resumeAll": "Resume all",
       "retry": "Retry",
       "open": "Open",
-      "orca": "Orca",
+      "orca": "Matrix",
       "servers": "Servers",
       "skills": "Skills",
       "wslHosts": "WSL hosts",

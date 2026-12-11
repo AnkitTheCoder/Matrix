@@ -390,7 +390,7 @@ function UpdateStatusAction({
           size="sm"
           onClick={() => void window.api.app.quit().catch(console.error)}
         >
-          {t('updates.installOnQuit.quit', 'Quit Orca')}
+          {t('updates.installOnQuit.quit', 'Quit Matrix')}
         </Button>
       )
   }

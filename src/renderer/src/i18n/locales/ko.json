@@ -832,7 +832,7 @@
         "hooks": "훅"
       },
       "copyCommand": "명령 복사",
-      "quit": "Orca 종료",
+      "quit": "Matrix 종료",
       "next": {
         "unknown": "Orca를 종료한 뒤 앱을 삭제하세요.",
         "macApp": "Orca를 종료한 뒤 응용 프로그램 폴더에서 휴지통으로 끌어다 놓으세요.",
@@ -2129,8 +2129,8 @@
   "menu": {
     "checkForUpdates": "업데이트 확인...",
     "settings": "설정",
-    "exploreOrca": "Orca 둘러보기",
-    "gettingStarted": "Orca 시작하기",
+    "exploreOrca": "Matrix 둘러보기",
+    "gettingStarted": "Matrix 시작하기",
     "reportCrash": "크래시 신고...",
     "file": "파일",
     "exit": "종료",
@@ -2142,7 +2142,7 @@
     "showStatusBar": "상태 표시줄 표시",
     "showTasksButton": "작업 버튼 표시",
     "showAutomationsButton": "자동화 버튼 표시",
-    "showMobileButton": "Orca 모바일 버튼 표시",
+    "showMobileButton": "Matrix 모바일 버튼 표시",
     "showTitlebarAppName": "제목 표시줄 앱 이름 표시",
     "view": "보기",
     "reload": "새로고침",
@@ -2159,9 +2159,9 @@
     "selectAll": "모두 선택",
     "quitAndStopAllSessions": "완전히 종료...",
     "quitAndStopAllSessionsTooltip": "실행 중인 에이전트를 포함한 모든 터미널 세션도 중지합니다. 일반 종료는 세션을 계속 실행해 두어 다음 실행 시 Orca가 다시 연결합니다.",
-    "about": "Orca 정보",
+    "about": "Matrix 정보",
     "cut": "잘라내기",
-    "hide": "Orca 숨기기",
+    "hide": "Matrix 숨기기",
     "hideOthers": "기타 숨기기",
     "minimize": "최소화",
     "redo": "다시 실행",
@@ -2262,7 +2262,7 @@
       "df1d56bf87": "워크스페이스 셸에 오류가 발생했습니다.",
       "9e0b441a91": "오른쪽 사이드바 표시/숨기기",
       "e81217c1b7": "앱 이름 숨기기",
-      "5096cbbc86": "Orca",
+      "5096cbbc86": "Matrix",
       "8b0b8eb54f": "애플리케이션 메뉴",
       "caea5b51b9": "지금 다시 시작",
       "0a9e810705": "다시 시작할 때까지 변경사항이 저장되지 않습니다. 이전 탭은 디스크에 안전합니다.",
@@ -2288,9 +2288,9 @@
         "27393856e4": "orca://pair?code=...",
         "7a566540de": "페어링 URL 또는 코드",
         "cb4d287238": "서버 이름",
-        "3affe7de3a": "이 브라우저가 연결할 수 있는 Orca 서버의 페어링 URL을 붙여넣습니다.",
+        "3affe7de3a": "이 브라우저가 연결할 수 있는 Matrix 서버의 페어링 URL을 붙여넣습니다.",
         "e3bcd082ac": "Orca에 연결",
-        "mobileScopeRejected": "이 QR 코드는 제한된(모바일) 액세스 권한만 제공합니다. 전체 웹 앱을 사용하려면 설정 → 원격 Orca 서버 → 이 Orca 서버 공유 → 새 링크에서 브라우저 액세스 링크를 여세요.",
+        "mobileScopeRejected": "이 QR 코드는 제한된(모바일) 액세스 권한만 제공합니다. 전체 웹 앱을 사용하려면 설정 → 원격 Matrix 서버 → 이 Matrix 서버 공유 → 새 링크에서 브라우저 액세스 링크를 여세요.",
         "replaceSavedServer": "이 링크는 \"{{name}}\"({{endpoint}})과(와) 다른 서버에 연결합니다. 아래 엔드포인트를 신뢰하는 경우에만 연결하세요.",
         "keepSavedServer": "저장된 서버 유지"
       },
@@ -3806,8 +3806,8 @@
       },
       "Landing": {
         "f9eaa9e12d": "프로젝트 추가",
-        "6ca6ff404e": "Orca",
-        "520304a067": "Orca 로고",
+        "6ca6ff404e": "MATRIX",
+        "520304a067": "Matrix 로고",
         "c1cf168479": "숨기기",
         "00cee697c1": "GitHub 계정을 연결하려면 터미널에서 \"gh auth login\"을 실행하세요.",
         "9f96d018b7": "GitHub CLI가 인증되지 않았습니다.",
@@ -5907,7 +5907,7 @@
             "bbcd9b7b85": "워크스페이스 축소",
             "c4a8968bdd": "워크스페이스 확장",
             "b10695d6ce": "세션 강제 종료",
-            "288a4dd177": "Orca",
+            "288a4dd177": "Matrix",
             "53dd5560ae": "Orca 축소",
             "e419d27083": "Orca 확장",
             "41ae4fa725": "강제 종료 중…",
@@ -7785,7 +7785,7 @@
           "selectedProjects_other": "프로젝트 {{count}}개"
         },
         "SidebarSettingsHelpMenu": {
-          "ad3d3ed7f1": "Orca 다시 시작",
+          "ad3d3ed7f1": "Matrix 다시 시작",
           "29c56f30ee": "업데이트 확인",
           "eb9884e55b": "Discord",
           "5687ab246a": "GitHub",
@@ -9220,7 +9220,7 @@
           "3a5d06686d": "상태 표시줄",
           "7be0027489": "자동화 버튼 표시",
           "8063dd3b6b": "제목 표시줄 앱 이름",
-          "d2b4ddbea0": "Orca 모바일 버튼 표시",
+          "d2b4ddbea0": "Matrix 모바일 버튼 표시",
           "657a7230a2": "IDE 글꼴",
           "95a5581f66": "닫을 때 트레이로 최소화",
           "e90c5d745a": "창 및 사이드바"
@@ -9644,7 +9644,7 @@
           "confirm_running_work_close": "실행 중인 채팅이나 터미널을 닫기 전에 확인"
         },
         "GeneralSupportSection": {
-          "6922c1fa2b": "GitHub에서 Orca 스타 누르기",
+          "6922c1fa2b": "GitHub에서 Matrix 스타 누르기",
           "964acc6bb4": "스타"
         },
         "GeneralUpdateSettingsSection": {
@@ -11353,7 +11353,7 @@
             },
             "37e6b58b0e": "UI 확대/축소",
             "931c53cd16": "Claude 사용량",
-            "1b404ee6ad": "Orca 모바일 버튼 표시",
+            "1b404ee6ad": "Matrix 모바일 버튼 표시",
             "183e6b8ef9": "ZCode 사용량",
             "d408ece868": "닫을 때 트레이로 최소화",
             "585be839e9": "Gemini 사용량",
@@ -17039,8 +17039,8 @@
         "OnboardingFlow": {
           "1b5e182e9f": "Orca에 오신 것을 환영합니다",
           "adaa0aa627": "온보딩 단계 {{value0}}: {{value1}}로 이동",
-          "a249f81538": "Orca",
-          "277ba45540": "Orca 온보딩",
+          "a249f81538": "Matrix",
+          "277ba45540": "Matrix 온보딩",
           "97c42cda00": "GitHub CLI를 설치하여 다음을 수행합니다.",
           "ae3b00ca82": "GitHub 작업 설정",
           "ff92d15436": "에이전트 작업이 완료되거나 도움이 필요할 때 Orca가 알려 드립니다.",
@@ -17320,14 +17320,6 @@
           "93217b41c1": "워크트리 목록",
           "89c7713645": "Orca 모바일 홈 화면"
         },
-        "mobile": {
-          "platform": {
-            "copy": {
-              "downloadApk": "APK 다운로드",
-              "openAppStore": "App Store 열기"
-            }
-          }
-        },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "작업",
@@ -17335,7 +17327,7 @@
             "19c212e25e": "맥북 프로",
             "2f1a1d10c4": "데스크톱",
             "af761a0c0d": "설정",
-            "5d94e8ddcc": "Orca",
+            "5d94e8ddcc": "Matrix",
             "dc1f3f5535": "바로 이어서 시작",
             "c2a0215163": "입력 대기 중",
             "0c14dac908": "2분",
@@ -19014,7 +19006,7 @@
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca",
+            "835037edc9": "Matrix",
             "8e24fe4f75": "크래시 보고서가 전송되었습니다.",
             "8b8473c544": "크래시 보고서가 복사되었습니다.",
             "765591798d": "크래시 보고서 확인 중...",
@@ -21268,7 +21260,7 @@
         "dashboard": {
           "popout": {
             "window": {
-              "title": "Orca 에이전트 대시보드"
+              "title": "Matrix 에이전트 대시보드"
             }
           }
         }
@@ -21345,8 +21337,8 @@
           "lightLooks": "라이트 룩",
           "moreThemes": "더 많은 테마",
           "next": "더 많은 룩",
-          "orcaDark": "Orca 다크",
-          "orcaLight": "Orca 라이트",
+          "orcaDark": "Matrix 다크",
+          "orcaLight": "Matrix 라이트",
           "pluginsHint": "더 많은 테마를 플러그인으로 사용할 수 있습니다.",
           "previous": "이전 룩",
           "showsWhenDark": "시스템이 다크 모드일 때 표시",
@@ -25277,7 +25269,7 @@
   },
   "dashboardPopout": {
     "recoverableError": {
-      "title": "Orca 대시보드에서 오류가 발생했습니다.",
+      "title": "Matrix 대시보드에서 오류가 발생했습니다.",
       "description": "대시보드 렌더링을 완료하지 못했습니다. 다시 시도해 다시 마운트하거나 다시 열어 보세요."
     },
     "bucket": {
@@ -28043,7 +28035,7 @@
     "installOnQuit": {
       "title": "업데이트 설치 준비 완료",
       "summary": "Orca를 종료하세요. 설치가 끝나면 다시 여세요.",
-      "quit": "Orca 종료",
+      "quit": "Matrix 종료",
       "later": "나중에"
     },
     "installBlock": {
@@ -28218,7 +28210,7 @@
     "refresh": "새로고침",
     "killFailed": "터미널을 종료할 수 없습니다. 마지막으로 관찰된 세션이 유지됩니다.",
     "owner": {
-      "orca": "Orca",
+      "orca": "Matrix",
       "browser": "브라우저",
       "agents": "에이전트",
       "otherTerminals": "기타 터미널",
@@ -28788,8 +28780,8 @@
     },
     "dialog": {
       "importCookies": "쿠키 가져오기",
-      "spaceTitle": "Orca 저장 공간 (베타)",
-      "dashboardTitle": "Orca 에이전트 대시보드",
+      "spaceTitle": "Matrix 저장 공간 (베타)",
+      "dashboardTitle": "Matrix 에이전트 대시보드",
       "cookieFiles": "쿠키 파일",
       "allFiles": "모든 파일",
       "importPetBundle": ".codex-pet 번들 선택",
@@ -34036,7 +34028,7 @@
       "resumeAll": "모두 재개",
       "retry": "다시 시도",
       "open": "열기",
-      "orca": "Orca",
+      "orca": "Matrix",
       "servers": "서버",
       "skills": "스킬",
       "wslUpdatesDeferred_one": "업데이트 {{count}}개 보류됨",

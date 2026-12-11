@@ -1679,14 +1679,14 @@
         "hooks": "kancalar"
       },
       "copyCommand": "Komutu kopyala",
-      "quit": "Orca’dan çık",
+      "quit": "Matrix’dan çık",
       "next": {
-        "unknown": "Orca’dan çıkın, ardından uygulamayı silin.",
-        "macApp": "Orca’dan çıkın, ardından uygulamayı Uygulamalar klasöründen Çöp Sepeti’ne sürükleyin.",
+        "unknown": "Matrix’dan çıkın, ardından uygulamayı silin.",
+        "macApp": "Matrix’dan çıkın, ardından uygulamayı Uygulamalar klasöründen Çöp Sepeti’ne sürükleyin.",
         "homebrew": "Orca, Homebrew ile kuruldu. Uygulamayı kaldırmak için şu komutu çalıştırın:",
         "linuxPackage": "Paketi kaldırmak için şu komutu çalıştırın:",
         "windows": "İşlemi Windows kaldırma programında tamamlayın. Program açıldığında Orca kapanır.",
-        "appImage": "Orca’dan çıkın, ardından <path>{{path}}</path> dosyasını silin."
+        "appImage": "Matrix’dan çıkın, ardından <path>{{path}}</path> dosyasını silin."
       },
       "openUninstaller": "Kaldırma programını aç",
       "agentStatusOff": "Ajan durumu kapalı. Ayarlar → Ajanlar bölümünden açmadığınız sürece Orca kancaları yeniden eklemez.",
@@ -2983,8 +2983,8 @@
   "menu": {
     "checkForUpdates": "Güncellemeleri Kontrol Et...",
     "settings": "Ayarlar",
-    "exploreOrca": "Orca'yı Keşfet",
-    "gettingStarted": "Orca ile Başlarken",
+    "exploreOrca": "Matrix'yı Keşfet",
+    "gettingStarted": "Matrix ile Başlarken",
     "reportCrash": "Çökme Bildir...",
     "file": "Dosya",
     "exit": "Çıkış",
@@ -2996,7 +2996,7 @@
     "showStatusBar": "Durum Çubuğunu Göster",
     "showTasksButton": "Görevler Düğmesini Göster",
     "showAutomationsButton": "Otomasyonlar Düğmesini Göster",
-    "showMobileButton": "Orca Mobil Düğmesini Göster",
+    "showMobileButton": "Matrix Mobil Düğmesini Göster",
     "showTitlebarAppName": "Başlık Çubuğunda Uygulama Adını Göster",
     "view": "Görünüm",
     "reload": "Yenile",
@@ -3013,9 +3013,9 @@
     "selectAll": "Tümünü Seç",
     "quitAndStopAllSessions": "Tamamen çık…",
     "quitAndStopAllSessionsTooltip": "Çalışan ajanlar da dahil olmak üzere tüm terminal oturumlarını da durdurur. Çık komutu bunları çalışır durumda tutar; böylece Orca bir sonraki açılışta yeniden bağlanır.",
-    "about": "Orca hakkında",
+    "about": "Matrix hakkında",
     "cut": "Kes",
-    "hide": "Orca’yı gizle",
+    "hide": "Matrix’yı gizle",
     "hideOthers": "Diğerlerini gizle",
     "minimize": "Simge durumuna küçült",
     "redo": "Yinele",
@@ -3029,7 +3029,7 @@
     "openOrca": "Orca'yı Aç",
     "quit": "Çıkış",
     "minimizeNotice": {
-      "body": "Orca sistem tepsisinde çalışmaya devam ediyor"
+      "body": "Matrix sistem tepsisinde çalışmaya devam ediyor"
     },
     "activityWaiting": "Orca - etkinlik bekleniyor",
     "activityWaitingSuffix": "etkinlik bekleniyor"
@@ -3116,7 +3116,7 @@
       "df1d56bf87": "Çalışma alanı kabuğu bir hatayla karşılaştı.",
       "9e0b441a91": "Sağ kenar çubuğunu aç/kapat",
       "e81217c1b7": "Uygulama Adını Gizle",
-      "5096cbbc86": "Orca",
+      "5096cbbc86": "Matrix",
       "8b0b8eb54f": "Uygulama menüsü",
       "caea5b51b9": "Şimdi yeniden başlat",
       "0a9e810705": "Değişiklikler yeniden başlatana kadar kaydedilmeyecek. Önceki sekmeleriniz diskte güvende.",
@@ -3142,9 +3142,9 @@
         "27393856e4": "orca://pair?code=...",
         "7a566540de": "Eşleştirme URL'si veya kodu",
         "cb4d287238": "Sunucu adı",
-        "3affe7de3a": "Bu tarayıcının ulaşabildiği bir Orca sunucusundan eşleştirme URL'si yapıştırın.",
-        "e3bcd082ac": "Orca'ya Bağlan",
-        "mobileScopeRejected": "Bu QR kodu sınırlı (mobil) erişim sağlar. Tam web uygulamasını kullanmak için Ayarlar → Çalışma Zamanı Ortamları → Bu Orca Sunucusunu Paylaş → Yeni Bağlantı üzerinden tarayıcı erişim bağlantısını açın.",
+        "3affe7de3a": "Bu tarayıcının ulaşabildiği bir Matrix sunucusundan eşleştirme URL'si yapıştırın.",
+        "e3bcd082ac": "Matrix'ya Bağlan",
+        "mobileScopeRejected": "Bu QR kodu sınırlı (mobil) erişim sağlar. Tam web uygulamasını kullanmak için Ayarlar → Çalışma Zamanı Ortamları → Bu Matrix Sunucusunu Paylaş → Yeni Bağlantı üzerinden tarayıcı erişim bağlantısını açın.",
         "replaceSavedServer": "Bu bağlantı \"{{name}}\" ({{endpoint}}) dışında farklı bir sunucuya bağlanır. Yalnızca aşağıdaki uç noktaya güveniyorsanız bağlanın.",
         "keepSavedServer": "Kayıtlı sunucuyu koru"
       },
@@ -4660,8 +4660,8 @@
       },
       "Landing": {
         "f9eaa9e12d": "Proje ekle",
-        "6ca6ff404e": "ORCA",
-        "520304a067": "Orca logosu",
+        "6ca6ff404e": "MATRIX",
+        "520304a067": "Matrix logosu",
         "c1cf168479": "Gizle",
         "00cee697c1": "GitHub hesabınızı bağlamak için bir terminalde \"gh auth login\" komutunu çalıştırın.",
         "9f96d018b7": "GitHub CLI kimlik doğrulaması yapılmamış",
@@ -5086,9 +5086,9 @@
         "activityMonitorCount_one": "{{count}} arka plan görevi izleniyor"
       },
       "StarNagCard": {
-        "30c36231c1": "Orca açık kaynaktır. Bugün işinize yaradıysa, bir GitHub yıldızı diğer geliştiricilerin onu bulmasına yardımcı olur.",
+        "30c36231c1": "Matrix açık kaynaktır. Bugün işinize yaradıysa, bir GitHub yıldızı diğer geliştiricilerin onu bulmasına yardımcı olur.",
         "b5e685e4d9": "Kapat",
-        "5f6df21046": "Orca'yı beğendiniz mi?",
+        "5f6df21046": "Matrix'yı beğendiniz mi?",
         "2d67b6c849": "GitHub'da yıldızla",
         "af3c9bbb37": "Yıldızlanıyor…",
         "d32015fec7": "Açılıyor...",
@@ -6778,7 +6778,7 @@
             "bbcd9b7b85": "Çalışma alanını daralt",
             "c4a8968bdd": "Çalışma alanını genişlet",
             "b10695d6ce": "Oturumu sonlandır",
-            "288a4dd177": "Orca",
+            "288a4dd177": "Matrix",
             "53dd5560ae": "Orca'yı daralt",
             "e419d27083": "Orca'yı genişlet",
             "41ae4fa725": "Sonlandırılıyor…",
@@ -7845,7 +7845,7 @@
           "89e2601162": "Sil ve değiştir",
           "a5675fb371": "içerik buldu ve bu içeriğe dokunmadı. Bu içeriği koruyun veya açıkça silip bu sürümle değiştirin.",
           "37d990b94c": "değiştirilmiş",
-          "2a31912f14": "Orca",
+          "2a31912f14": "Matrix",
           "651b7d8a57": "Yerel kopya için karar gerekiyor",
           "66270286ac": "· Güvenle yeniden deneyebilirsiniz.",
           "157de228b4": "Beceriyi incele",
@@ -8684,7 +8684,7 @@
           "selectedProjects_other": "{{count}} proje"
         },
         "SidebarSettingsHelpMenu": {
-          "ad3d3ed7f1": "Orca'yı Yeniden Başlat",
+          "ad3d3ed7f1": "Matrix'yı Yeniden Başlat",
           "29c56f30ee": "Güncellemeleri Kontrol Et",
           "eb9884e55b": "Discord",
           "5687ab246a": "GitHub",
@@ -10531,7 +10531,7 @@
           "5cb5475664": "Sabitlenmiş sekmeleri kapatmadan önce onayla"
         },
         "GeneralSupportSection": {
-          "6922c1fa2b": "Orca'yı GitHub'da Yıldızlayın",
+          "6922c1fa2b": "Matrix'yı GitHub'da Yıldızlayın",
           "964acc6bb4": "Yıldızla"
         },
         "GeneralUpdateSettingsSection": {
@@ -12687,7 +12687,7 @@
             "06ea5a69a6": "github",
             "e4fb4516d0": "yıldız",
             "e0b8c8bc25": "gh CLI üzerinden projeye GitHub yıldızı vererek destek olun.",
-            "36a72f0d9e": "Orca'yı GitHub'da Yıldızlayın",
+            "36a72f0d9e": "Matrix'yı GitHub'da Yıldızlayın",
             "95b63edde7": "claude",
             "3462308bd3": "token'lar",
             "660528b048": "maliyet",
@@ -13086,7 +13086,7 @@
               "6cf5f54ce1": "düğme",
               "648eeada79": "gizle",
               "ac79fe4a04": "göster",
-              "b305668a18": "Orca Mobil Düğmesini Göster"
+              "b305668a18": "Matrix Mobil Düğmesini Göster"
             }
           }
         },
@@ -17862,7 +17862,7 @@
           "yoloPermissionsDescription": "Ajanlar sormadan komut çalıştırır ve dosyaları düzenler; bazıları da korumalı alanlarını atlar. Yalnızca güvendiğiniz projelerde kullanın.",
           "showMoreAgents_other": "{{count}} ajan daha göster →",
           "showMoreAgents_one": "{{count}} ajan daha göster →",
-          "agentNotOnPath": "<agent>{{agent}}</agent> henüz PATH'inizde yok. Orca bunu varsayılan olarak ayarlayacak; istediğiniz zaman kurabilirsiniz.",
+          "agentNotOnPath": "<agent>{{agent}}</agent> henüz PATH'inizde yok. Matrix bunu varsayılan olarak ayarlayacak; istediğiniz zaman kurabilirsiniz.",
           "showMoreAgents": "{{value0}} ajan daha göster →"
         },
         "IntegrationsStep": {
@@ -17891,7 +17891,7 @@
         "NotificationStep": {
           "3bede04483": "Test Bildirimi Gönder",
           "dc897423e1": "Bildirim sesi seç",
-          "0fe570690c": "Orca'nın masaüstü bildirimi gönderildikten sonra çalacağı sesi seçin.",
+          "0fe570690c": "Matrix'nın masaüstü bildirimi gönderildikten sonra çalacağı sesi seçin.",
           "0af746e41f": "Bir ses seçin",
           "e52aacf380": "Bildirim ayarları yükleniyor…",
           "3cd5374e22": "Bildirim ayarları hâlâ yükleniyor",
@@ -17906,10 +17906,10 @@
           "90b5d2e363": "macOS, Orca bildirimlerini iletmiyor"
         },
         "OnboardingFlow": {
-          "1b5e182e9f": "Orca'ya Hoş Geldiniz",
+          "1b5e182e9f": "Matrix'ya Hoş Geldiniz",
           "adaa0aa627": "Onboarding adımı {{value0}}'a git: {{value1}}",
-          "a249f81538": "Orca",
-          "277ba45540": "Orca onboarding",
+          "a249f81538": "Matrix",
+          "277ba45540": "Matrix onboarding",
           "97c42cda00": "Şunlar için GitHub CLI'yi kurun:",
           "ae3b00ca82": "GitHub görevlerini ayarla",
           "ff92d15436": "Orca, ajanlar işlerini bitirdiğinde veya yardıma ihtiyaç duyduğunda size bildirim gönderecek.",
@@ -17979,7 +17979,7 @@
           "rightClickMenuDescription": "Sağ tık, terminal menüsünü açar. Menüden veya klavyeden yapıştırın.",
           "loading": "Terminal ayarları yükleniyor...",
           "defaultShell": "Varsayılan kabuk",
-          "defaultShellDescription": "Orca'nın yeni Windows terminal bölmeleri için açacağı kabuğu seçin.",
+          "defaultShellDescription": "Matrix'nın yeni Windows terminal bölmeleri için açacağı kabuğu seçin.",
           "wslDistribution": "WSL Dağıtımı",
           "wslDistributionDescription": "Windows varsayılan dağıtımını kullanın veya belirli bir kurulu dağıtımı seçin.",
           "loadingDistros": "Dağıtımlar yükleniyor",
@@ -18189,14 +18189,6 @@
           "93217b41c1": "Worktree listesi",
           "89c7713645": "Orca Mobile ana ekranı"
         },
-        "mobile": {
-          "platform": {
-            "copy": {
-              "downloadApk": "APK indir",
-              "openAppStore": "App Store'u aç"
-            }
-          }
-        },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "Görevler",
@@ -18204,7 +18196,7 @@
             "19c212e25e": "MacBook Pro",
             "2f1a1d10c4": "Masaüstleri",
             "af761a0c0d": "Ayarlar",
-            "5d94e8ddcc": "Orca",
+            "5d94e8ddcc": "Matrix",
             "dc1f3f5535": "Kaldığınız yerden devam edin",
             "c2a0215163": "Girdi bekleniyor",
             "0c14dac908": "2 dk",
@@ -19883,7 +19875,7 @@
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca",
+            "835037edc9": "Matrix",
             "8e24fe4f75": "Çökme raporu gönderildi.",
             "8b8473c544": "Çökme raporu kopyalandı.",
             "765591798d": "Çökme raporları kontrol ediliyor...",
@@ -21317,7 +21309,7 @@
             "openGithub": "GitHub'ı aç",
             "starOnGithub": "GitHub'da yıldızla",
             "onboardingCompleted": "Kurulum tamamlandı!",
-            "body": "Orca'yı şu ana kadar beğendiyseniz bir GitHub yıldızı, diğer geliştiricilerin onu keşfetmesine yardımcı olur.",
+            "body": "Matrix'yı şu ana kadar beğendiyseniz bir GitHub yıldızı, diğer geliştiricilerin onu keşfetmesine yardımcı olur.",
             "dismiss": "Kapat",
             "later": "Daha sonra"
           }
@@ -22122,7 +22114,7 @@
         "dashboard": {
           "popout": {
             "window": {
-              "title": "Orca Ajan Panosu"
+              "title": "Matrix Ajan Panosu"
             }
           }
         }
@@ -22199,8 +22191,8 @@
           "lightLooks": "Açık görünümler",
           "moreThemes": "Daha fazla tema",
           "next": "Daha fazla görünüm",
-          "orcaDark": "Orca Koyu",
-          "orcaLight": "Orca Açık",
+          "orcaDark": "Matrix Koyu",
+          "orcaLight": "Matrix Açık",
           "pluginsHint": "Daha fazla tema eklenti olarak sunulur.",
           "previous": "Önceki görünümler",
           "showsWhenDark": "Sisteminiz koyu olduğunda gösterilir",
@@ -26136,7 +26128,7 @@
   },
   "dashboardPopout": {
     "recoverableError": {
-      "title": "Orca panosunda bir hata oluştu.",
+      "title": "Matrix panosunda bir hata oluştu.",
       "description": "Pano işlenmeyi tamamlayamadı. Yeniden yüklemek için tekrar deneyin veya yeniden açın."
     },
     "bucket": {
@@ -27951,7 +27943,7 @@
     "installOnQuit": {
       "title": "Güncelleme yüklenmeye hazır",
       "summary": "Orca'dan çıkın. Yüklemeden sonra yeniden açın.",
-      "quit": "Orca'dan çık",
+      "quit": "Matrix'dan çık",
       "later": "Daha sonra"
     },
     "installBlock": {
@@ -28286,7 +28278,7 @@
     "refresh": "Yenile",
     "killFailed": "Terminal sonlandırılamadı. Son gözlemlenen oturumlar korunur.",
     "owner": {
-      "orca": "Orca",
+      "orca": "Matrix",
       "browser": "Tarayıcı",
       "agents": "Ajanlar",
       "otherTerminals": "Diğer terminaller",
@@ -28672,7 +28664,7 @@
       "allFiles": "Tüm Dosyalar",
       "audio": "Ses",
       "cookieFiles": "Çerez Dosyaları",
-      "dashboardTitle": "Orca Ajan Panosu",
+      "dashboardTitle": "Matrix Ajan Panosu",
       "images": "Görseller",
       "importCookies": "Çerezleri İçe Aktar",
       "importPetBundle": "Bir .codex-pet paketi seçin",
@@ -28681,7 +28673,7 @@
       "petImage": "Evcil hayvan görseli",
       "pickPet": "Evcil hayvan seçin",
       "repoIconImages": "Repo simgesi görselleri",
-      "spaceTitle": "Orca Space Beta",
+      "spaceTitle": "Matrix Space Beta",
       "warpThemeYaml": "Warp teması YAML dosyası",
       "importGhosttyConfig": "Ghostty yapılandırmasını içe aktar",
       "importKittyConfig": "Kitty yapılandırmasını içe aktar",
@@ -34042,7 +34034,7 @@
       "resumeAll": "Tümünü sürdür",
       "retry": "Yeniden dene",
       "open": "Aç",
-      "orca": "Orca",
+      "orca": "Matrix",
       "servers": "Sunucular",
       "skills": "Beceriler",
       "resumingProgress": "Sürdürülüyor {{done}}/{{total}}",

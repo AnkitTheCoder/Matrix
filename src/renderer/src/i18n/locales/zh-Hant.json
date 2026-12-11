@@ -2137,14 +2137,14 @@
         "hooks": "鉤子"
       },
       "copyCommand": "複製指令",
-      "quit": "結束 Orca",
+      "quit": "結束 Matrix",
       "next": {
-        "unknown": "結束 Orca，然後刪除應用程式。",
-        "macApp": "結束 Orca，然後將它從「應用程式」資料夾拖到垃圾桶。",
+        "unknown": "結束 Matrix，然後刪除應用程式。",
+        "macApp": "結束 Matrix，然後將它從「應用程式」資料夾拖到垃圾桶。",
         "homebrew": "Orca 是透過 Homebrew 安裝的。執行以下指令來移除應用程式：",
         "linuxPackage": "執行以下指令來移除套件：",
         "windows": "請在 Windows 解除安裝程式中完成。解除安裝程式開啟時，Orca 會結束。",
-        "appImage": "結束 Orca，然後刪除 <path>{{path}}</path>。"
+        "appImage": "結束 Matrix，然後刪除 <path>{{path}}</path>。"
       },
       "openUninstaller": "開啟解除安裝程式",
       "agentStatusOff": "「代理程式狀態鉤子」已關閉。除非你到「設定 → 代理程式」重新開啟，否則 Orca 不會再加入鉤子。",
@@ -3104,8 +3104,8 @@
   "menu": {
     "checkForUpdates": "檢查更新...",
     "settings": "設定",
-    "exploreOrca": "探索 Orca",
-    "gettingStarted": "Orca 入門",
+    "exploreOrca": "探索 Matrix",
+    "gettingStarted": "Matrix 入門",
     "reportCrash": "傳送當機報告...",
     "file": "檔案",
     "exit": "結束",
@@ -3117,7 +3117,7 @@
     "showStatusBar": "顯示狀態列",
     "showTasksButton": "顯示任務按鈕",
     "showAutomationsButton": "顯示自動化按鈕",
-    "showMobileButton": "顯示 Orca Mobile 按鈕",
+    "showMobileButton": "顯示 Matrix Mobile 按鈕",
     "showTitlebarAppName": "顯示標題列應用程式名稱",
     "view": "檢視",
     "reload": "重新載入",
@@ -3134,9 +3134,9 @@
     "selectAll": "全選",
     "quitAndStopAllSessions": "完全結束...",
     "quitAndStopAllSessionsTooltip": "同時停止所有終端機工作階段，包括執行中的代理程式。一般的「結束」會讓這些工作階段繼續執行，以便 Orca 下次啟動時重新連線。",
-    "about": "關於 Orca",
+    "about": "關於 Matrix",
     "cut": "剪下",
-    "hide": "隱藏 Orca",
+    "hide": "隱藏 Matrix",
     "hideOthers": "隱藏其他",
     "minimize": "最小化",
     "redo": "重做",
@@ -3150,7 +3150,7 @@
     "openOrca": "開啟 Orca",
     "quit": "結束",
     "minimizeNotice": {
-      "body": "Orca 仍在系統匣中執行"
+      "body": "Matrix 仍在系統匣中執行"
     },
     "activityWaiting": "Orca - 活動等待中",
     "activityWaitingSuffix": "活動等待中"
@@ -3242,7 +3242,7 @@
       "df1d56bf87": "工作區介面遇到錯誤。",
       "9e0b441a91": "切換右側邊欄",
       "e81217c1b7": "隱藏應用程式名稱",
-      "5096cbbc86": "Orca",
+      "5096cbbc86": "Matrix",
       "8b0b8eb54f": "應用程式選單",
       "caea5b51b9": "立即重新啟動",
       "0a9e810705": "重新啟動前不會儲存變更。先前的分頁已安全儲存在磁碟上。",
@@ -3268,13 +3268,13 @@
         "27393856e4": "orca://pair?code=...",
         "7a566540de": "配對 URL 或配對碼",
         "cb4d287238": "伺服器名稱",
-        "3affe7de3a": "貼上來自該瀏覽器可以存取的 Orca 伺服器的配對 URL。",
-        "e3bcd082ac": "連線到 Orca",
-        "mobileScopeRejected": "此 QR Code 僅授予受限（行動版）存取權限。若要使用完整網頁應用程式，請從設定 → 執行環境 → 分享此 Orca 伺服器 → 新連結開啟瀏覽器存取連結。",
+        "3affe7de3a": "貼上來自該瀏覽器可以存取的 Matrix 伺服器的配對 URL。",
+        "e3bcd082ac": "連線到 Matrix",
+        "mobileScopeRejected": "此 QR Code 僅授予受限（行動版）存取權限。若要使用完整網頁應用程式，請從設定 → 執行環境 → 分享此 Matrix 伺服器 → 新連結開啟瀏覽器存取連結。",
         "replaceSavedServer": "此連結會連線到與「{{name}}」({{endpoint}}) 不同的伺服器。只有在你信任下方端點時才連線。",
         "keepSavedServer": "保留已儲存的伺服器",
-        "invalidPairingInput": "請輸入有效的 Orca 配對 URL 或配對碼。",
-        "mixedContentWebSocket": "此 HTTPS 頁面無法連線到未加密的 ws:// Orca 伺服器。請改以 HTTP 開啟網頁用戶端，或配對使用 wss:// 端點。"
+        "invalidPairingInput": "請輸入有效的 Matrix 配對 URL 或配對碼。",
+        "mixedContentWebSocket": "此 HTTPS 頁面無法連線到未加密的 ws:// Matrix 伺服器。請改以 HTTP 開啟網頁用戶端，或配對使用 wss:// 端點。"
       },
       "webPreloadApi": {
         "aiVaultUnavailableForHost": "此執行主機不支援代理程式工作階段歷史記錄。",
@@ -4837,8 +4837,8 @@
       },
       "Landing": {
         "f9eaa9e12d": "新增專案",
-        "6ca6ff404e": "ORCA",
-        "520304a067": "Orca 標誌",
+        "6ca6ff404e": "MATRIX",
+        "520304a067": "Matrix 標誌",
         "c1cf168479": "隱藏",
         "00cee697c1": "在終端機中執行「gh auth login」以連結你的 GitHub 帳戶。",
         "9f96d018b7": "GitHub CLI 未經過身分驗證",
@@ -5263,9 +5263,9 @@
         "activitySubagentCount_one": "{{count}} 個子代理程式正在執行"
       },
       "StarNagCard": {
-        "30c36231c1": "Orca 是開放原始碼專案。如果它今天幫到了你，在 GitHub 上給顆星能幫助其他開發者找到它。",
+        "30c36231c1": "Matrix 是開放原始碼專案。如果它今天幫到了你，在 GitHub 上給顆星能幫助其他開發者找到它。",
         "b5e685e4d9": "關閉",
-        "5f6df21046": "喜歡 Orca 嗎？",
+        "5f6df21046": "喜歡 Matrix 嗎？",
         "2d67b6c849": "在 GitHub 上給星",
         "af3c9bbb37": "正在給星…",
         "d32015fec7": "正在開啟...",
@@ -7007,7 +7007,7 @@
             "bbcd9b7b85": "收合工作區",
             "c4a8968bdd": "展開工作區",
             "b10695d6ce": "終止工作階段",
-            "288a4dd177": "Orca",
+            "288a4dd177": "Matrix",
             "53dd5560ae": "收合 Orca",
             "e419d27083": "展開 Orca",
             "41ae4fa725": "正在結束…",
@@ -8918,7 +8918,7 @@
           "selectedProjects_one": "{{count}} 個專案"
         },
         "SidebarSettingsHelpMenu": {
-          "ad3d3ed7f1": "重新啟動 Orca",
+          "ad3d3ed7f1": "重新啟動 Matrix",
           "29c56f30ee": "檢查更新",
           "eb9884e55b": "Discord",
           "5687ab246a": "GitHub",
@@ -10334,7 +10334,7 @@
           "3a5d06686d": "狀態列",
           "7be0027489": "顯示自動化按鈕",
           "8063dd3b6b": "標題列應用程式名稱",
-          "d2b4ddbea0": "顯示 Orca Mobile 按鈕",
+          "d2b4ddbea0": "顯示 Matrix Mobile 按鈕",
           "657a7230a2": "IDE 字型",
           "95a5581f66": "關閉時最小化到系統匣",
           "e90c5d745a": "視窗和側邊欄"
@@ -10764,7 +10764,7 @@
           "5cb5475664": "關閉固定分頁前確認"
         },
         "GeneralSupportSection": {
-          "6922c1fa2b": "在 GitHub 上為 Orca 加上星號",
+          "6922c1fa2b": "在 GitHub 上為 Matrix 加上星號",
           "964acc6bb4": "加上星號"
         },
         "GeneralUpdateSettingsSection": {
@@ -11053,7 +11053,7 @@
           "174f4a3c6d": "透過手機控制終端機和代理程式。",
           "682293cadf": "在左側邊欄頂部顯示 Orca Mobile 按鈕。",
           "d4f2b65f30": "在側邊欄中顯示 Orca Mobile 按鈕。",
-          "49089c92b3": "顯示 Orca Mobile 按鈕"
+          "49089c92b3": "顯示 Matrix Mobile 按鈕"
         },
         "NotificationsPane": {
           "2772d2f257": "當觸發工作樹已經可見時跳過通知。",
@@ -12548,7 +12548,7 @@
             },
             "37e6b58b0e": "使用者介面縮放",
             "931c53cd16": "Claude 用量",
-            "1b404ee6ad": "顯示 Orca Mobile 按鈕",
+            "1b404ee6ad": "顯示 Matrix Mobile 按鈕",
             "183e6b8ef9": "ZCode 用量",
             "d408ece868": "關閉時最小化到系統匣",
             "585be839e9": "Gemini 用量",
@@ -12942,7 +12942,7 @@
             "06ea5a69a6": "GitHub",
             "e4fb4516d0": "星星",
             "e0b8c8bc25": "透過 gh CLI 在 GitHub 上為此專案加上星號，以示支援。",
-            "36a72f0d9e": "在 GitHub 上為 Orca 加上星號",
+            "36a72f0d9e": "在 GitHub 上為 Matrix 加上星號",
             "95b63edde7": "claude",
             "3462308bd3": "Token",
             "660528b048": "成本",
@@ -13345,7 +13345,7 @@
               "6cf5f54ce1": "按鈕",
               "648eeada79": "隱藏",
               "ac79fe4a04": "顯示",
-              "b305668a18": "顯示 Orca Mobile 按鈕"
+              "b305668a18": "顯示 Matrix Mobile 按鈕"
             }
           }
         },
@@ -18168,7 +18168,7 @@
           "yoloModeLabel": "Yolo 模式",
           "yoloPermissionsDescription": "代理程式會在不詢問的情況下執行命令和編輯檔案，部分代理程式還會繞過沙箱。僅在你信任的專案中使用。",
           "showMoreAgents_other": "再顯示 {{count}} 個代理程式 →",
-          "agentNotOnPath": "<agent>{{agent}}</agent> 尚未加入 PATH。Orca 會將其設為預設，你可以隨時安裝。",
+          "agentNotOnPath": "<agent>{{agent}}</agent> 尚未加入 PATH。Matrix 會將其設為預設，你可以隨時安裝。",
           "showMoreAgents": "再顯示 {{value0}} 個代理程式 →",
           "showMoreAgents_one": "再顯示 {{count}} 個代理程式 →"
         },
@@ -18198,7 +18198,7 @@
         "NotificationStep": {
           "3bede04483": "傳送測試通知",
           "dc897423e1": "選擇通知聲音",
-          "0fe570690c": "選擇傳送桌面通知後 Orca 播放的警報。",
+          "0fe570690c": "選擇傳送桌面通知後 Matrix 播放的警報。",
           "0af746e41f": "選擇聲音",
           "e52aacf380": "正在載入通知設定…",
           "3cd5374e22": "通知設定仍在載入中",
@@ -18213,10 +18213,10 @@
           "90b5d2e363": "macOS 未送達 Orca 的通知"
         },
         "OnboardingFlow": {
-          "1b5e182e9f": "歡迎使用 Orca",
+          "1b5e182e9f": "歡迎使用 Matrix",
           "adaa0aa627": "前往入門步驟 {{value0}}：{{value1}}",
-          "a249f81538": "Orca",
-          "277ba45540": "Orca 入門引導",
+          "a249f81538": "Matrix",
+          "277ba45540": "Matrix 入門引導",
           "97c42cda00": "安裝 GitHub CLI 以：",
           "ae3b00ca82": "設定 GitHub 任務",
           "ff92d15436": "Orca 會在代理程式完成工作或需要協助時發出通知。",
@@ -18286,7 +18286,7 @@
           "rightClickMenuDescription": "右鍵按一下會開啟終端機選單。可透過選單或鍵盤貼上。",
           "loading": "正在載入終端機設定...",
           "defaultShell": "預設 Shell",
-          "defaultShellDescription": "選擇 Orca 在新的 Windows 終端機窗格中開啟的 shell。",
+          "defaultShellDescription": "選擇 Matrix 在新的 Windows 終端機窗格中開啟的 shell。",
           "wslDistribution": "WSL 發行版",
           "wslDistributionDescription": "使用 Windows 預設發行版，或選擇一個已安裝的特定發行版。",
           "loadingDistros": "正在載入發行版",
@@ -18496,14 +18496,6 @@
           "93217b41c1": "工作樹清單",
           "89c7713645": "Orca Mobile 主螢幕"
         },
-        "mobile": {
-          "platform": {
-            "copy": {
-              "downloadApk": "下載 APK",
-              "openAppStore": "開啟 App Store"
-            }
-          }
-        },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "任務",
@@ -18511,7 +18503,7 @@
             "19c212e25e": "MacBook Pro",
             "2f1a1d10c4": "電腦",
             "af761a0c0d": "設定",
-            "5d94e8ddcc": "Orca",
+            "5d94e8ddcc": "Matrix",
             "dc1f3f5535": "繼續上次的工作",
             "c2a0215163": "等待輸入",
             "0c14dac908": "2 分鐘前",
@@ -20233,7 +20225,7 @@
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca",
+            "835037edc9": "Matrix",
             "8e24fe4f75": "已傳送當機報告。",
             "8b8473c544": "已複製當機報告。",
             "765591798d": "正在檢查當機報告...",
@@ -21668,7 +21660,7 @@
             "openGithub": "開啟 GitHub",
             "starOnGithub": "在 GitHub 上加星",
             "onboardingCompleted": "入門流程已完成！",
-            "body": "如果你目前喜歡 Orca，在 GitHub 上加星可以幫助其他開發者發現它。",
+            "body": "如果你目前喜歡 Matrix，在 GitHub 上加星可以幫助其他開發者發現它。",
             "dismiss": "關閉",
             "later": "稍後"
           }
@@ -22483,7 +22475,7 @@
         "dashboard": {
           "popout": {
             "window": {
-              "title": "Orca 代理程式儀表板"
+              "title": "Matrix 代理程式儀表板"
             }
           }
         }
@@ -22560,8 +22552,8 @@
           "lightLooks": "淺色外觀",
           "moreThemes": "更多主題",
           "next": "更多外觀",
-          "orcaDark": "Orca 深色",
-          "orcaLight": "Orca 淺色",
+          "orcaDark": "Matrix 深色",
+          "orcaLight": "Matrix 淺色",
           "pluginsHint": "更多主題以外掛程式形式提供。",
           "previous": "上一組外觀",
           "showsWhenDark": "系統為深色時顯示",
@@ -26493,7 +26485,7 @@
   },
   "dashboardPopout": {
     "recoverableError": {
-      "title": "Orca 儀表板遇到錯誤。",
+      "title": "Matrix 儀表板遇到錯誤。",
       "description": "儀表板未能完成繪製。請重試以重新掛載，或重新開啟。"
     },
     "bucket": {
@@ -28314,7 +28306,7 @@
     "installOnQuit": {
       "title": "更新已可安裝",
       "summary": "結束 Orca。安裝完成後再重新開啟。",
-      "quit": "結束 Orca",
+      "quit": "結束 Matrix",
       "later": "稍後"
     },
     "installBlock": {
@@ -28652,7 +28644,7 @@
     "refresh": "重新整理",
     "killFailed": "無法結束終端機。將保留上次觀察到的工作階段。",
     "owner": {
-      "orca": "Orca",
+      "orca": "Matrix",
       "browser": "瀏覽器",
       "agents": "代理程式",
       "otherTerminals": "其他終端機",
@@ -29121,7 +29113,7 @@
       "pickAppIcon": "選擇應用程式圖示",
       "appIconImage": "應用程式圖示圖片",
       "cookieFiles": "Cookie 檔案",
-      "dashboardTitle": "Orca 代理程式儀表板",
+      "dashboardTitle": "Matrix 代理程式儀表板",
       "images": "圖片",
       "importCookies": "匯入 Cookie",
       "importPetBundle": "選擇 .codex-pet 套件",
@@ -29130,7 +29122,7 @@
       "petImage": "寵物圖片",
       "pickPet": "選擇寵物",
       "repoIconImages": "存放庫圖示圖片",
-      "spaceTitle": "Orca 空間 Beta",
+      "spaceTitle": "Matrix 空間 Beta",
       "warpThemeYaml": "Warp 主題 YAML"
     }
   },
@@ -34463,7 +34455,7 @@
       "resumeAll": "全部恢復",
       "retry": "重試",
       "open": "開啟",
-      "orca": "Orca",
+      "orca": "Matrix",
       "servers": "伺服器",
       "skills": "技能",
       "wslHosts": "WSL 主機",

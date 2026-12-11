@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Provision stablyai/orca-adhoc for adhoc-mac-build.yml. Keep unlanded branch builds out of main’s hourly feed.
+# Provision AnkitTheCoder/Matrix-adhoc for adhoc-mac-build.yml. Keep unlanded branch builds out of main’s hourly feed.
 # Reuse hourly’s App credentials; this only widens its installation.
 # Run once after setup-hourly-release-token.sh: bash config/scripts/release/operations/setup-adhoc-release-repo.sh
 set -euo pipefail
 
-ORG="stablyai"
-ADHOC_REPO="$ORG/orca-adhoc"
-MAIN_REPO="$ORG/orca"
-APP_SLUG="orca-hourly-release"
+ORG="AnkitTheCoder"
+ADHOC_REPO="$ORG/Matrix-adhoc"
+MAIN_REPO="$ORG/Matrix"
+APP_SLUG="matrix-hourly-release"
 
 fail() {
   echo "error: $*" >&2
@@ -41,7 +41,7 @@ echo
 echo "Granting $APP_SLUG access to $ADHOC_REPO..."
 
 # Org owners can widen the installation via API; other admins get a 403 and manual instructions.
-INSTALL_ID="$(gh api "orgs/$ORG/installations" --paginate \
+INSTALL_ID="$(gh api "user/installations" --paginate \
   --jq ".installations[] | select(.app_slug == \"$APP_SLUG\") | .id" 2>/dev/null || true)"
 REPO_ID="$(gh api "repos/$ADHOC_REPO" --jq '.id' 2>/dev/null || true)"
 

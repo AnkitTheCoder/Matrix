@@ -1020,14 +1020,14 @@
         "hooks": "フック"
       },
       "copyCommand": "コマンドをコピー",
-      "quit": "Orca を終了",
+      "quit": "Matrix を終了",
       "next": {
-        "unknown": "Orca を終了してから、アプリを削除してください。",
-        "macApp": "Orca を終了してから、「アプリケーション」からゴミ箱へドラッグしてください。",
+        "unknown": "Matrix を終了してから、アプリを削除してください。",
+        "macApp": "Matrix を終了してから、「アプリケーション」からゴミ箱へドラッグしてください。",
         "homebrew": "Orca は Homebrew でインストールされています。アプリを削除するには、次を実行してください:",
         "linuxPackage": "パッケージを削除するには、次を実行してください:",
         "windows": "Windows のアンインストーラーで完了してください。アンインストーラーが開くと Orca は終了します。",
-        "appImage": "Orca を終了してから、<path>{{path}}</path> を削除してください。"
+        "appImage": "Matrix を終了してから、<path>{{path}}</path> を削除してください。"
       },
       "openUninstaller": "アンインストーラーを開く",
       "agentStatusOff": "Agent ステータスはオフです。「設定 → Agent」でオンにしない限り、Orca がフックを再び追加することはありません。",
@@ -2129,8 +2129,8 @@
   "menu": {
     "checkForUpdates": "アップデートを確認…",
     "settings": "設定",
-    "exploreOrca": "Orca を探索",
-    "gettingStarted": "Orca を使い始める",
+    "exploreOrca": "Matrix を探索",
+    "gettingStarted": "Matrix を使い始める",
     "reportCrash": "クラッシュを報告…",
     "file": "ファイル",
     "exit": "終了",
@@ -2142,7 +2142,7 @@
     "showStatusBar": "ステータスバーを表示",
     "showTasksButton": "タスクボタンを表示",
     "showAutomationsButton": "オートメーションボタンを表示",
-    "showMobileButton": "Orca Mobile ボタンを表示",
+    "showMobileButton": "Matrix Mobile ボタンを表示",
     "showTitlebarAppName": "タイトルバーのアプリ名を表示",
     "view": "表示",
     "reload": "リロード",
@@ -2159,9 +2159,9 @@
     "selectAll": "すべて選択",
     "quitAndStopAllSessions": "完全に終了…",
     "quitAndStopAllSessionsTooltip": "実行中の Agent を含む、すべてのターミナルセッションも停止します。通常の終了ではセッションは実行されたままになり、次回起動時に Orca が再接続します。",
-    "about": "Orca について",
+    "about": "Matrix について",
     "cut": "切り取り",
-    "hide": "Orca を非表示",
+    "hide": "Matrix を非表示",
     "hideOthers": "ほかを非表示",
     "minimize": "最小化",
     "redo": "やり直す",
@@ -2175,7 +2175,7 @@
     "openOrca": "Orca を開く",
     "quit": "終了",
     "minimizeNotice": {
-      "body": "Orca はシステムトレイで実行中です"
+      "body": "Matrix はシステムトレイで実行中です"
     },
     "activityWaiting": "Orca - アクティビティ待機中",
     "activityWaitingSuffix": "件のアクティビティが待機中"
@@ -2262,7 +2262,7 @@
       "df1d56bf87": "ワークスペースシェルでエラーが発生しました。",
       "9e0b441a91": "右サイドバーを切り替えます",
       "e81217c1b7": "アプリ名を非表示",
-      "5096cbbc86": "Orca",
+      "5096cbbc86": "Matrix",
       "8b0b8eb54f": "アプリケーションメニュー",
       "caea5b51b9": "今すぐ再起動",
       "0a9e810705": "変更は再起動するまで保存されません。以前のタブはディスク上に安全に保存されています。",
@@ -2288,9 +2288,9 @@
         "27393856e4": "orca://pair?code=...",
         "7a566540de": "ペアリング URL またはコード",
         "cb4d287238": "サーバー名",
-        "3affe7de3a": "このブラウザが到達できる Orca サーバーからペアリング URL を貼り付けます。",
-        "e3bcd082ac": "Orca に接続",
-        "mobileScopeRejected": "この QR コードでは、モバイル向けの制限付きアクセスのみ利用できます。完全版の Web アプリを使用するには、[設定] → [リモート Orca サーバー] → [この Orca サーバーを共有する] → [新規リンク] から、ブラウザ用アクセスリンクを開いてください。",
+        "3affe7de3a": "このブラウザが到達できる Matrix サーバーからペアリング URL を貼り付けます。",
+        "e3bcd082ac": "Matrix に接続",
+        "mobileScopeRejected": "この QR コードでは、モバイル向けの制限付きアクセスのみ利用できます。完全版の Web アプリを使用するには、[設定] → [リモート Matrix サーバー] → [この Matrix サーバーを共有する] → [新規リンク] から、ブラウザ用アクセスリンクを開いてください。",
         "replaceSavedServer": "このリンクは「{{name}}」({{endpoint}}) とは別のサーバーに接続します。下のエンドポイントを信頼できる場合にのみ接続してください。",
         "keepSavedServer": "保存済みサーバーを維持"
       },
@@ -3806,8 +3806,8 @@
       },
       "Landing": {
         "f9eaa9e12d": "プロジェクトを追加",
-        "6ca6ff404e": "ORCA",
-        "520304a067": "Orca のロゴ",
+        "6ca6ff404e": "MATRIX",
+        "520304a067": "Matrix のロゴ",
         "c1cf168479": "非表示",
         "00cee697c1": "ターミナルで「gh auth login」を実行して、GitHub アカウントに接続します。",
         "9f96d018b7": "GitHub CLI が認証されていません",
@@ -4217,9 +4217,9 @@
         "9b40d7b018": "コピー"
       },
       "StarNagCard": {
-        "30c36231c1": "Orca はオープンソースです。今日役に立ったなら、GitHub のスターが他の開発者の発見につながります。",
+        "30c36231c1": "Matrix はオープンソースです。今日役に立ったなら、GitHub のスターが他の開発者の発見につながります。",
         "b5e685e4d9": "閉じる",
-        "5f6df21046": "Orca を楽しんでいますか？",
+        "5f6df21046": "Matrix を楽しんでいますか？",
         "2d67b6c849": "GitHub でスターを付ける",
         "af3c9bbb37": "スターを付けています…",
         "d32015fec7": "開いています…",
@@ -5907,7 +5907,7 @@
             "bbcd9b7b85": "ワークスペースを折りたたむ",
             "c4a8968bdd": "ワークスペースを展開する",
             "b10695d6ce": "セッションを強制終了する",
-            "288a4dd177": "Orca",
+            "288a4dd177": "Matrix",
             "53dd5560ae": "Orca を折りたたむ",
             "e419d27083": "Orca を展開する",
             "41ae4fa725": "終了中…",
@@ -7785,7 +7785,7 @@
           "selectedProjects_one": "{{count}} 件のプロジェクト"
         },
         "SidebarSettingsHelpMenu": {
-          "ad3d3ed7f1": "Orca を再起動",
+          "ad3d3ed7f1": "Matrix を再起動",
           "29c56f30ee": "アップデートをチェックする",
           "eb9884e55b": "Discord",
           "5687ab246a": "GitHub",
@@ -9220,7 +9220,7 @@
           "3a5d06686d": "ステータスバー",
           "7be0027489": "オートメーションボタンを表示",
           "8063dd3b6b": "タイトルバーアプリ名",
-          "d2b4ddbea0": "Orca Mobile ボタンを表示",
+          "d2b4ddbea0": "Matrix Mobile ボタンを表示",
           "657a7230a2": "IDE フォント",
           "95a5581f66": "閉じるときにトレイへ最小化",
           "e90c5d745a": "ウィンドウとサイドバー"
@@ -9644,7 +9644,7 @@
           "confirm_running_work_close": "実行中のチャットやターミナルを閉じる前に確認する"
         },
         "GeneralSupportSection": {
-          "6922c1fa2b": "GitHub 上のスター Orca",
+          "6922c1fa2b": "GitHub 上のスター Matrix",
           "964acc6bb4": "スター"
         },
         "GeneralUpdateSettingsSection": {
@@ -9933,7 +9933,7 @@
           "installIntro": "Orca Mobile は",
           "installOutro": "からインストールし、以下でペアリングしてください。",
           "androidApkLabel": "Android APK",
-          "49089c92b3": "Orca Mobile ボタンを表示"
+          "49089c92b3": "Matrix Mobile ボタンを表示"
         },
         "NotificationsPane": {
           "2772d2f257": "トリガー元のワークツリーがすでに表示されている場合は、通知をスキップします。",
@@ -11392,7 +11392,7 @@
             },
             "37e6b58b0e": "UIズーム",
             "931c53cd16": "Claude 使用量",
-            "1b404ee6ad": "Orca Mobile ボタンを表示",
+            "1b404ee6ad": "Matrix Mobile ボタンを表示",
             "183e6b8ef9": "ZCode の使用量",
             "d408ece868": "閉じるときにトレイへ最小化",
             "585be839e9": "Gemini 使用量",
@@ -11786,7 +11786,7 @@
             "06ea5a69a6": "GitHub",
             "e4fb4516d0": "星",
             "e0b8c8bc25": "gh CLI を介して GitHub スターでプロジェクトをサポートします。",
-            "36a72f0d9e": "GitHub 上のスター Orca",
+            "36a72f0d9e": "GitHub 上のスター Matrix",
             "95b63edde7": "claude",
             "3462308bd3": "トークン",
             "660528b048": "料金",
@@ -12189,7 +12189,7 @@
               "6cf5f54ce1": "ボタン",
               "648eeada79": "非表示",
               "ac79fe4a04": "表示",
-              "b305668a18": "Orca Mobile ボタンを表示"
+              "b305668a18": "Matrix Mobile ボタンを表示"
             }
           }
         },
@@ -16992,7 +16992,7 @@
           "yoloModeLabel": "Yolo モード",
           "yoloPermissionsDescription": "Agent は確認なしでコマンドを実行しファイルを編集します。一部はサンドボックスも回避します。信頼できるプロジェクトでのみ使用してください。",
           "showMoreAgents_other": "Agent をさらに {{count}} 件表示 →",
-          "agentNotOnPath": "<agent>{{agent}}</agent> はまだ PATH にありません。Orca がデフォルトに設定します。インストールはいつでも可能です。",
+          "agentNotOnPath": "<agent>{{agent}}</agent> はまだ PATH にありません。Matrix がデフォルトに設定します。インストールはいつでも可能です。",
           "showMoreAgents": "{{value0}} 件の Agent をさらに表示 →",
           "showMoreAgents_one": "さらに {{count}} 個の Agent を表示 →"
         },
@@ -17022,7 +17022,7 @@
         "NotificationStep": {
           "3bede04483": "テスト通知を送信する",
           "dc897423e1": "通知音を選択する",
-          "0fe570690c": "デスクトップ通知が配信された後に Orca が再生するアラートを選択します。",
+          "0fe570690c": "デスクトップ通知が配信された後に Matrix が再生するアラートを選択します。",
           "0af746e41f": "サウンドを選択",
           "e52aacf380": "通知設定を読み込んでいます…",
           "3cd5374e22": "通知設定をまだ読み込み中です",
@@ -17037,10 +17037,10 @@
           "90b5d2e363": "macOS が Orca の通知を配信していません"
         },
         "OnboardingFlow": {
-          "1b5e182e9f": "Orca へようこそ",
+          "1b5e182e9f": "Matrix へようこそ",
           "adaa0aa627": "オンボーディングステップ {{value0}}: {{value1}} に進みます。",
-          "a249f81538": "Orca",
-          "277ba45540": "Orca のオンボーディング",
+          "a249f81538": "Matrix",
+          "277ba45540": "Matrix のオンボーディング",
           "97c42cda00": "GitHub CLI をインストールして以下を実行します。",
           "ae3b00ca82": "GitHub タスクをセットアップする",
           "ff92d15436": "Orca は、Agent の作業が完了したとき、またはサポートが必要になったときに通知します。",
@@ -17110,7 +17110,7 @@
           "rightClickMenuDescription": "右クリックでターミナルメニューを開きます。メニューまたはキーボードから貼り付けます。",
           "loading": "ターミナル設定を読み込み中…",
           "defaultShell": "デフォルトのシェル",
-          "defaultShellDescription": "Orca が Windows ターミナルの新規ペインで開くシェルを選びます。",
+          "defaultShellDescription": "Matrix が Windows ターミナルの新規ペインで開くシェルを選びます。",
           "wslDistribution": "WSL ディストリビューション",
           "wslDistributionDescription": "Windows の既定のディストリビューションを使うか、インストール済みの特定のディストリを選びます。",
           "loadingDistros": "ディストリビューションを読み込んでいます",
@@ -17320,14 +17320,6 @@
           "93217b41c1": "ワークツリーリスト",
           "89c7713645": "Orca モバイルのホーム画面"
         },
-        "mobile": {
-          "platform": {
-            "copy": {
-              "downloadApk": "APK をダウンロード",
-              "openAppStore": "App Store を開く"
-            }
-          }
-        },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "タスク",
@@ -17335,7 +17327,7 @@
             "19c212e25e": "MacBook Pro",
             "2f1a1d10c4": "デスクトップ",
             "af761a0c0d": "設定",
-            "5d94e8ddcc": "Orca",
+            "5d94e8ddcc": "Matrix",
             "dc1f3f5535": "作業を再開",
             "c2a0215163": "入力待ち",
             "0c14dac908": "2分前",
@@ -19014,7 +19006,7 @@
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca",
+            "835037edc9": "Matrix",
             "8e24fe4f75": "クラッシュレポートが送信されました。",
             "8b8473c544": "クラッシュレポートがコピーされました。",
             "765591798d": "クラッシュレポートを確認しています…",
@@ -20448,7 +20440,7 @@
             "openGithub": "GitHub を開く",
             "starOnGithub": "GitHub でスターを付ける",
             "onboardingCompleted": "初期設定が完了しました！",
-            "body": "ここまでの Orca を気に入っていただけたら、GitHub でスターを付けると他の開発者が見つけやすくなります。",
+            "body": "ここまでの Matrix を気に入っていただけたら、GitHub でスターを付けると他の開発者が見つけやすくなります。",
             "dismiss": "閉じる",
             "later": "後で"
           }
@@ -21268,7 +21260,7 @@
         "dashboard": {
           "popout": {
             "window": {
-              "title": "Orca Agent ダッシュボード"
+              "title": "Matrix Agent ダッシュボード"
             }
           }
         }
@@ -21345,8 +21337,8 @@
           "lightLooks": "ライトルック",
           "moreThemes": "その他のテーマ",
           "next": "その他のルック",
-          "orcaDark": "Orca ダーク",
-          "orcaLight": "Orca ライト",
+          "orcaDark": "Matrix ダーク",
+          "orcaLight": "Matrix ライト",
           "pluginsHint": "その他のテーマはプラグインとして入手できます。",
           "previous": "前のルック",
           "showsWhenDark": "システムがダークのときに表示",
@@ -25277,7 +25269,7 @@
   },
   "dashboardPopout": {
     "recoverableError": {
-      "title": "Orca のダッシュボードでエラーが発生しました。",
+      "title": "Matrix のダッシュボードでエラーが発生しました。",
       "description": "ダッシュボードのレンダリングを完了できませんでした。再マウントを試すか、開き直してください。"
     },
     "bucket": {
@@ -28043,7 +28035,7 @@
     "installOnQuit": {
       "title": "アップデートのインストール準備完了",
       "summary": "Orca を終了し、インストール後に再度開いてください。",
-      "quit": "Orca を終了",
+      "quit": "Matrix を終了",
       "later": "後で"
     },
     "installBlock": {
@@ -28218,7 +28210,7 @@
     "refresh": "更新",
     "killFailed": "ターミナルを終了できませんでした。最後に観測されたセッションを保持しています。",
     "owner": {
-      "orca": "Orca",
+      "orca": "Matrix",
       "browser": "ブラウザ",
       "agents": "Agent",
       "otherTerminals": "その他のターミナル",
@@ -28788,8 +28780,8 @@
     },
     "dialog": {
       "importCookies": "Cookie のインポート",
-      "spaceTitle": "Orca スペースベータ",
-      "dashboardTitle": "Orca Agent ダッシュボード",
+      "spaceTitle": "Matrix スペースベータ",
+      "dashboardTitle": "Matrix Agent ダッシュボード",
       "cookieFiles": "Cookie ファイル",
       "allFiles": "すべてのファイル",
       "importPetBundle": ".codex-pet バンドルを選択",
@@ -34039,7 +34031,7 @@
       "resumeAll": "すべて再開",
       "retry": "再試行",
       "open": "開く",
-      "orca": "Orca",
+      "orca": "Matrix",
       "servers": "サーバー",
       "skills": "スキル",
       "wslUpdatesDeferred_one": "{{count}} 件のアップデートを保留中",

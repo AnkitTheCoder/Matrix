@@ -53,7 +53,7 @@ export default function AboutScreen({
     <SettingsScreen title={t('settings.aboutScreen.title', 'About')} onBack={onBack}>
       <View style={styles.brand}>
         <OrcaLogo size={28} />
-        <Text style={styles.brandName}>Orca</Text>
+        <Text style={styles.brandName}>Matrix</Text>
         <Text style={styles.brandSub}>
           {t('settings.aboutScreen.tagline', 'Open-source agent IDE for 100x builders')}
         </Text>
@@ -69,10 +69,10 @@ export default function AboutScreen({
         />
         <ListRow
           key="source"
-          title="stablyai/orca"
+          title="AnkitTheCoder/Matrix"
           leading={<GithubIcon size={18} />}
-          accessibilityLabel={t('settings.aboutScreen.sourceCode', 'Orca source code')}
-          onPress={() => openLink('https://github.com/stablyai/orca')}
+          accessibilityLabel={t('settings.aboutScreen.sourceCode', 'Matrix source code')}
+          onPress={() => openLink('https://github.com/AnkitTheCoder/Matrix')}
         />
         <ListRow
           key="social"

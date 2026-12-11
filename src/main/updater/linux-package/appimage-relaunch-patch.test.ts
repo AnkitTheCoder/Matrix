@@ -68,7 +68,7 @@ function runAfterInstall(root: string): void {
     'utf8'
   )
     .replaceAll('/opt/', `${root}/opt/`)
-    .replaceAll('/usr/bin/orca-ide', `${root}/usr/bin/orca-ide`)
+    .replaceAll('/usr/bin/matrix-ide', `${root}/usr/bin/matrix-ide`)
   execFileSync('bash', ['-c', script], { encoding: 'utf8', stdio: 'pipe' })
 }
 
@@ -93,24 +93,24 @@ describe.skipIf(process.platform === 'win32')('Linux after-install.sh packaging 
     const root = scratchRoot()
     const outside = join(root, 'outside')
     installTree(outside)
-    symlinkSync(outside, join(root, 'opt', 'Orca'))
+    symlinkSync(outside, join(root, 'opt', 'Matrix'))
 
     runAfterInstall(root)
 
     expect(statSync(join(outside, 'chrome-sandbox')).mode & 0o7777).toBe(0o755)
-    expect(existsSync(join(root, 'usr', 'bin', 'orca-ide'))).toBe(false)
+    expect(existsSync(join(root, 'usr', 'bin', 'matrix-ide'))).toBe(false)
   })
 
   it('never registers the CLI through a symlinked resources directory', () => {
     const root = scratchRoot()
     const outside = join(root, 'outside')
     installTree(outside)
-    const install = join(root, 'opt', 'Orca')
+    const install = join(root, 'opt', 'Matrix')
     mkdirSync(install)
     symlinkSync(join(outside, 'resources'), join(install, 'resources'))
 
     runAfterInstall(root)
 
-    expect(existsSync(join(root, 'usr', 'bin', 'orca-ide'))).toBe(false)
+    expect(existsSync(join(root, 'usr', 'bin', 'matrix-ide'))).toBe(false)
   })
 })

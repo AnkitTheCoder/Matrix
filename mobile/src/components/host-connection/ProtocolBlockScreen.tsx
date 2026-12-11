@@ -12,9 +12,9 @@ import type { MobileWebBundleCompatVerdict } from '../../transport/web-bundle/mo
 import type { PageRouteRefusalVerdict } from '../../mobile-web-shell/routing/page-route-policy'
 import { HostUpdateNotice } from '../../host-update-notice/HostUpdateNotice'
 
-const RELEASES_URL = 'https://github.com/stablyai/orca/releases'
-const IOS_APP_STORE_URL = 'itms-apps://apps.apple.com/app/orca-ide/id6766130217'
-const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=dev.orca.app'
+const RELEASES_URL = 'https://github.com/AnkitTheCoder/Matrix/releases'
+const GOOGLE_PLAY_URL =
+  'https://play.google.com/store/apps/details?id=com.ankitthecoder.matrix.mobile'
 
 // Protocol/bundle/page-route walls are terminal: no native workspace fallback; update the relevant app or bundle.
 export type BlockedVerdict =
@@ -56,8 +56,8 @@ function mobileUpdateChannelTarget(t: Translate): { label: string; url: string }
   switch (mobileUpdateChannel()) {
     case 'app-store':
       return {
-        label: t('components.protocolBlockScreen.openAppStore', 'Open App Store'),
-        url: IOS_APP_STORE_URL
+        label: t('components.protocolBlockScreen.openGitHubReleases', 'Open GitHub Releases'),
+        url: RELEASES_URL
       }
     case 'google-play':
       return {

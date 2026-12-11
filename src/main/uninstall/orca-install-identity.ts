@@ -24,12 +24,12 @@ export type OrcaInstallIdentityInput = {
 }
 
 // Every channel (stable, RC, dev builds) ships this bundle id; see config/electron-builder.config.cjs.
-const ORCA_BUNDLE_ID = 'com.stablyai.orca'
+const ORCA_BUNDLE_ID = 'com.ankitthecoder.matrix'
 // Cask tokens from Casks/orca.rb and Casks/orca@rc.rb.
-const ORCA_CASKS = ['orca', 'orca@rc']
+const ORCA_CASKS = ['matrix-ide', 'matrix-ide@rc']
 const CASKROOMS = ['/opt/homebrew/Caskroom', '/usr/local/Caskroom']
-const LINUX_PACKAGE_NAME = 'orca-ide'
-const LINUX_PACKAGE_EXECUTABLE = '/opt/Orca/orca-ide'
+const LINUX_PACKAGE_NAME = 'matrix-ide'
+const LINUX_PACKAGE_EXECUTABLE = '/opt/Matrix/orca-ide'
 
 function pathExists(path: string): Promise<boolean> {
   return access(path).then(
@@ -72,8 +72,8 @@ async function otherMacBuild(
 
 function windowsInstallDirs(env: NodeJS.ProcessEnv): string[] {
   return [
-    env.LOCALAPPDATA ? win32.join(env.LOCALAPPDATA, 'Programs', 'Orca') : null,
-    env.ProgramFiles ? win32.join(env.ProgramFiles, 'Orca') : null
+    env.LOCALAPPDATA ? win32.join(env.LOCALAPPDATA, 'Programs', 'Matrix') : null,
+    env.ProgramFiles ? win32.join(env.ProgramFiles, 'Matrix') : null
   ].filter((dir): dir is string => dir !== null)
 }
 

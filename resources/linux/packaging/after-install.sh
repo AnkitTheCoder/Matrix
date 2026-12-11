@@ -4,13 +4,13 @@
 # because electron-builder sanitizes productName.
 set -e
 
-link="/usr/bin/orca-ide"
+link="/usr/bin/matrix-ide"
 
 is_owned_link() {
   [ -L "$link" ] || return 1
   local link_target candidate candidate_target
   link_target="$(readlink -f -- "$link" 2>/dev/null || true)"
-  for candidate in /opt/Orca/resources/bin/orca-ide /opt/orca-ide/resources/bin/orca-ide /opt/orca/resources/bin/orca-ide; do
+  for candidate in /opt/Matrix/resources/bin/orca-ide /opt/matrix-ide/resources/bin/orca-ide /opt/matrix/resources/bin/orca-ide; do
     candidate_target="$(readlink -f -- "$candidate" 2>/dev/null || true)"
     if [ -n "$candidate_target" ] && [ "$link_target" = "$candidate_target" ]; then
       return 0
@@ -19,7 +19,7 @@ is_owned_link() {
   return 1
 }
 
-for dir in /opt/Orca /opt/orca-ide /opt/orca; do
+for dir in /opt/Matrix /opt/matrix-ide /opt/matrix; do
   # Never harden through a symlinked install root: chmod would dereference it and
   # strip permissions on whatever the link points at, outside the package tree.
   if [ -d "$dir" ] && [ ! -L "$dir" ]; then
@@ -46,7 +46,7 @@ for dir in /opt/Orca /opt/orca-ide /opt/orca; do
     if [ -d "$dir/resources" ] && [ ! -L "$dir/resources" ] &&
       [ -d "$dir/resources/bin" ] && [ ! -L "$dir/resources/bin" ] &&
       [ -f "$shim" ] && [ ! -L "$shim" ] && [ -x "$shim" ]; then
-      # Only manage our own symlink; never clobber an unrelated /usr/bin/orca-ide.
+      # Only manage our own symlink; never clobber an unrelated /usr/bin/matrix-ide.
       if { [ ! -e "$link" ] && [ ! -L "$link" ]; } || is_owned_link; then
         ln -sfn -- "$shim" "$link"
       fi
