@@ -156,6 +156,9 @@ async function launchSetupHelper(
   return 'launched'
 }
 
+const setupCancelledMessage =
+  'Computer Use setup was cancelled because permissions were reset or Matrix is quitting'
+
 async function openComputerUsePermissionsAsync(
   permissionId: ComputerUsePermissionId | undefined,
   { locale, skipGranted }: { locale?: string; skipGranted?: boolean },
@@ -180,7 +183,7 @@ async function openComputerUsePermissionsAsync(
 
   const helperAppPath = resolveMacOSComputerUseAppPath()
   if (!helperAppPath) {
-    throw new RuntimeClientError('accessibility_error', 'Orca Computer Use.app was not found')
+    throw new RuntimeClientError('accessibility_error', 'Matrix Computer Use is missing')
   }
   // Wait out a reset before reading status, so this Open never sees pre-reset grants.
   while (resetInProgress) {
@@ -199,10 +202,7 @@ async function openComputerUsePermissionsAsync(
   const nextStep = nextPermissionStep(status.permissions)
   if (generation !== setupGeneration || isHostShuttingDown()) {
     // An error rather than launchedHelper: false, which clients render as "setup complete".
-    throw new RuntimeClientError(
-      'accessibility_error',
-      'Computer Use setup was cancelled because permissions were reset or Orca is quitting'
-    )
+    throw new RuntimeClientError('accessibility_error', setupCancelledMessage)
   }
 
   const alreadyGranted = permissionId
@@ -229,10 +229,7 @@ async function openComputerUsePermissionsAsync(
   }
   const launch = await requestSetupHelperLaunch({ seq, helperAppPath, helperArgs })
   if (launch === 'cancelled') {
-    throw new RuntimeClientError(
-      'accessibility_error',
-      'Computer Use setup was cancelled because permissions were reset or Orca is quitting'
-    )
+    throw new RuntimeClientError('accessibility_error', setupCancelledMessage)
   }
 
   return {
@@ -279,7 +276,7 @@ async function resetComputerUsePermissionsAsync(): Promise<ComputerUsePermission
 
   const helperAppPath = resolveMacOSComputerUseAppPath()
   if (!helperAppPath) {
-    throw new RuntimeClientError('accessibility_error', 'Orca Computer Use.app was not found')
+    throw new RuntimeClientError('accessibility_error', 'Matrix Computer Use is missing')
   }
 
   const unavailableReason = resolveComputerUseHelperUnavailableReason()
@@ -339,5 +336,5 @@ function nextPermissionStep(
   if (!missing) {
     return null
   }
-  return `Grant ${missing.id === 'accessibility' ? 'Accessibility' : 'Screen Recording'} to Orca Computer Use, then retry get-app-state.`
+  return `Grant ${missing.id === 'accessibility' ? 'Accessibility' : 'Screen Recording'} to Matrix Computer Use, then retry get-app-state.`
 }
