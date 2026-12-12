@@ -3,6 +3,8 @@ title: Privacy & Telemetry
 description: What product-usage telemetry Orca collects, how it differs from hosted features, what is never sent, and how to opt out via Settings or env vars.
 ---
 
+Matrix builds omit the upstream analytics write key. The [Matrix outbound services inventory](/docs/matrix-outbound-services) covers network behavior in this fork. The upstream Orca telemetry design is documented below.
+
 import { ImagePlaceholder } from '@/components/docs/prose'
 
 This page describes optional product-usage telemetry in packaged Orca desktop builds, what it excludes, and how to opt out. Accounts, mobile connections, notifications, and other online features have separate data flows, described below and in our [Privacy Policy](https://orca.dev/privacy).

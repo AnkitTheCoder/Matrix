@@ -1244,8 +1244,6 @@ jobs:
     with:
       ref: ${{ needs.cut.outputs.release_sha }}
       runner: ubuntu-latest
-    secrets:
-      ORCA_POSTHOG_WRITE_KEY: ${{ secrets.ORCA_POSTHOG_WRITE_KEY }}
 
   build:
     needs:
@@ -1532,8 +1530,6 @@ jobs:
           ORCA_BUILD_IDENTITY: ${{ steps.tag-classify.outputs.identity }}
           SHARED_JAVASCRIPT: ${{ needs.release-javascript.outputs.supported }}
           ORCA_RELEASE_JAVASCRIPT_SOURCE_SHA: ${{ needs.release-javascript.outputs.source_sha }}
-          ORCA_DIAGNOSTICS_TOKEN_URL: https://orca.dev/diagnostics/token
-          ORCA_POSTHOG_WRITE_KEY: ${{ secrets.ORCA_POSTHOG_WRITE_KEY }}
 
       # Overlap checkout/install/build with release-preflight and orcad-template; gate here before packaging/signing.
       - name: Wait for release preflight and orcad template

@@ -1,3 +1,4 @@
+import { cleanCloudServiceOrigin } from '../../../shared/network/cloud-service-url'
 import { net } from 'electron'
 import type { ChangelogData } from '../../../shared/updater/update-status-types'
 import { compareVersions } from './updater-fallback'
@@ -10,7 +11,7 @@ type ChangelogEntry = {
   releaseNotesUrl: string
 }
 
-const CHANGELOG_URL = 'https://orca.dev/changelog'
+const CHANGELOG_URL = 'https://github.com/AnkitTheCoder/Matrix/releases'
 
 function isValidEntry(entry: ChangelogEntry): boolean {
   return (
@@ -29,7 +30,11 @@ export async function fetchChangelog(
   incomingVersion: string,
   localVersion: string
 ): Promise<ChangelogData | null> {
-  const res = await net.fetch('https://orca.dev/whats-new/changelog.json', {
+  const origin = cleanCloudServiceOrigin(process.env.MATRIX_RELEASE_CONTENT_ORIGIN, false)
+  if (!origin) {
+    return null
+  }
+  const res = await net.fetch(`${origin}/whats-new/changelog.json`, {
     signal: AbortSignal.timeout(5000)
   })
   if (!res.ok) {

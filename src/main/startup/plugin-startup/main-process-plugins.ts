@@ -65,10 +65,10 @@ export async function initializeMainProcessPlugins(core: DesktopCore, store: Sto
     core.pluginKillListService?.find(key) ?? findTeamPluginBlock(key)
   core.pluginInstallStatsService = new PluginInstallStatsService({
     pluginsDataDir,
-    // Why packaged only (like the safety list): dev and e2e runs must not reach the network unasked.
+    // Fetch public install counts only when the operator requests them.
     isFetchAllowed: () =>
       store.getSettings().pluginSystemEnabled === true &&
-      (app.isPackaged || process.env.ORCA_PLUGIN_INSTALL_STATS === '1')
+      process.env.ORCA_PLUGIN_INSTALL_STATS === '1'
   })
   core.pluginInstallStatsService.onChanged(() => {
     for (const window of BrowserWindow.getAllWindows()) {

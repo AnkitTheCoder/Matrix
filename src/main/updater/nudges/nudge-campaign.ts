@@ -1,3 +1,4 @@
+import { cleanCloudServiceOrigin } from '../../../shared/network/cloud-service-url'
 import { net } from 'electron'
 import { compareVersions, isValidVersion } from '../releases/updater-fallback'
 import { recordRolloutPayload } from '../rollout/rollout-flags'
@@ -10,7 +11,11 @@ export type NudgeConfig = {
 
 export async function fetchNudge(): Promise<NudgeConfig | null> {
   try {
-    const res = await net.fetch('https://orca.dev/whats-new/nudge.json', {
+    const origin = cleanCloudServiceOrigin(process.env.MATRIX_RELEASE_CONTENT_ORIGIN, false)
+    if (!origin) {
+      return null
+    }
+    const res = await net.fetch(`${origin}/whats-new/nudge.json`, {
       signal: AbortSignal.timeout(5000)
     })
     if (!res.ok) {
