@@ -2236,6 +2236,7 @@
   },
   "diagnostics": {
     "connectionDiagnosticsView": {
+      "submissionDisabled": "보고서 전송이 비활성화되어 있습니다.",
       "copyReport": "보고서 복사",
       "noEvents": "아직 연결 이벤트가 없습니다. 앱이 이 호스트에 연결을 시도하면 이벤트가 표시됩니다.",
       "noHosts": "페어링된 호스트가 없습니다.",
@@ -2247,14 +2248,9 @@
         "reconnecting": "다시 연결 중",
         "authFailed": "다시 페어링 필요"
       },
-      "sendReport": "Matrix에 보고서 보내기",
-      "sendHint": "민감 정보가 제거되며, 터미널 내용과 자격 증명은 절대 포함되지 않습니다.",
       "connectionLog": "연결 로그",
       "pickComputer": "{{name}}의 연결 로그, 컴퓨터 선택",
       "more": "추가 작업",
-      "retrySending": "다시 보내기",
-      "sending": "전송 중…",
-      "sent": "진단 정보를 보냈습니다",
       "stateWithAttempt": "{{state}} · {{attempts}}번째 시도"
     },
     "mobileWebBundleProbeRow": {

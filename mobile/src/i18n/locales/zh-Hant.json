@@ -2278,6 +2278,7 @@
   },
   "diagnostics": {
     "connectionDiagnosticsView": {
+      "submissionDisabled": "報告傳送已停用。",
       "copyReport": "複製報告",
       "noEvents": "尚無連線事件。App 嘗試連線至此主機時，就會顯示事件。",
       "noHosts": "沒有已配對的主機。",
@@ -2289,14 +2290,9 @@
         "reconnecting": "重新連線中",
         "authFailed": "需要重新配對"
       },
-      "sendReport": "傳送報告給 Matrix",
-      "sendHint": "已遮蔽敏感資訊：絕不包含終端機內容或憑證。",
       "connectionLog": "連線記錄",
       "pickComputer": "{{name}} 的連線記錄，選擇電腦",
       "more": "更多操作",
-      "retrySending": "重新傳送",
-      "sending": "正在傳送…",
-      "sent": "診斷資訊已傳送",
       "stateWithAttempt": "{{state}} · 第 {{attempts}} 次嘗試"
     },
     "mobileWebBundleProbeRow": {

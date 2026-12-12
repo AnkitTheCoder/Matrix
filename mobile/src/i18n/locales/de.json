@@ -2240,6 +2240,7 @@
   },
   "diagnostics": {
     "connectionDiagnosticsView": {
+      "submissionDisabled": "Das Senden von Berichten ist deaktiviert.",
       "copyReport": "Bericht kopieren",
       "noEvents": "Noch keine Verbindungsereignisse. Sie erscheinen, wenn die App versucht, diesen Host zu erreichen.",
       "noHosts": "Keine gekoppelten Hosts.",
@@ -2251,14 +2252,9 @@
         "reconnecting": "Wird erneut verbunden",
         "authFailed": "Erneute Kopplung erforderlich"
       },
-      "sendReport": "Bericht a Matrix senden",
-      "sendHint": "Bereinigt: niemals Terminalinhalte oder Zugangsdaten.",
       "connectionLog": "Verbindungsprotokoll",
       "pickComputer": "Verbindungsprotokoll für {{name}}, Computer auswählen",
       "more": "Weitere Aktionen",
-      "retrySending": "Erneut senden",
-      "sending": "Wird gesendet…",
-      "sent": "Diagnosedaten gesendet",
       "stateWithAttempt": "{{state}} · Versuch {{attempts}}"
     },
     "mobileWebBundleProbeRow": {

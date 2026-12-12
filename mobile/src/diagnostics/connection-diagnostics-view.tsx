@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { View, Text, type HostInstance } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { Check, Copy, Ellipsis, Send } from 'lucide-react-native'
+import { Check, Copy, Ellipsis } from 'lucide-react-native'
 import { spacing } from '../theme/mobile-theme'
 import { useThemedStyles } from '../theme/themed-styles'
 import { ConnectionLog } from '../components/host-connection/ConnectionLog'
@@ -14,7 +14,6 @@ import { connectionDiagnosticsScreenStylesSheet } from './connection-diagnostics
 import type { ConnectionLogEntry } from './connection/connection-log-types'
 import type { ConnectionState } from '../transport/connection/connection-state'
 import type { ConnectionDiagnosis } from './connection-diagnostics-analysis'
-import type { DiagnosticsSubmissionState } from './connection-diagnostics-screen-data'
 import type { Translate } from '../i18n/mobile-i18n'
 import { useMobileTranslation } from '../i18n/use-mobile-translation'
 import {
@@ -43,19 +42,6 @@ function stateLabel(t: Translate, state: ConnectionState): string {
   }
 }
 
-function sendLabel(t: Translate, state: DiagnosticsSubmissionState | 'idle'): string {
-  switch (state) {
-    case 'sending':
-      return t('diagnostics.connectionDiagnosticsView.sending', 'Sending…')
-    case 'sent':
-      return t('diagnostics.connectionDiagnosticsView.sent', 'Diagnostics sent')
-    case 'failed':
-      return t('diagnostics.connectionDiagnosticsView.retrySending', 'Retry sending')
-    case 'idle':
-      return t('diagnostics.connectionDiagnosticsView.sendReport', 'Send report to Matrix')
-  }
-}
-
 export function ConnectionDiagnosticsView({
   hosts,
   selectedHostId,
@@ -67,8 +53,6 @@ export function ConnectionDiagnosticsView({
   copied,
   copyDiagnostics,
   diagnosis,
-  submissionState,
-  sendDiagnostics,
   entries,
   onBack
 }: {
@@ -83,8 +67,6 @@ export function ConnectionDiagnosticsView({
   copied: boolean
   copyDiagnostics: () => Promise<void>
   diagnosis: ConnectionDiagnosis | null
-  submissionState: DiagnosticsSubmissionState | 'idle'
-  sendDiagnostics: () => Promise<void>
   entries: readonly ConnectionLogEntry[]
   onBack: () => void
 }) {
@@ -105,7 +87,6 @@ export function ConnectionDiagnosticsView({
           { state: stateLabel(t, state), attempts: reconnectAttempts }
         )
       : stateLabel(t, state)
-  const canSend = diagnosis?.reportability === 'orca-relay'
   return (
     <View style={[settingsScreenStyles.container, { paddingTop: insets.top }]}>
       <SettingsNavBar
@@ -202,22 +183,7 @@ export function ConnectionDiagnosticsView({
                 : t('diagnostics.connectionDiagnosticsView.copyReport', 'Copy report'),
               icon: copied ? Check : Copy,
               onPress: () => void copyDiagnostics()
-            },
-            ...(canSend
-              ? [
-                  {
-                    id: 'send',
-                    label: sendLabel(t, submissionState),
-                    icon: submissionState === 'sent' ? Check : Send,
-                    hint: t(
-                      'diagnostics.connectionDiagnosticsView.sendHint',
-                      'Redacted: never terminal contents or credentials.'
-                    ),
-                    disabled: submissionState === 'sending' || submissionState === 'sent',
-                    onPress: () => void sendDiagnostics()
-                  }
-                ]
-              : [])
+            }
           ]
         ]}
       />

@@ -2300,6 +2300,7 @@
   },
   "diagnostics": {
     "connectionDiagnosticsView": {
+      "submissionDisabled": "O envio de relatórios está desativado.",
       "copyReport": "Copiar relatório",
       "noEvents": "Ainda não há eventos de conexão. Os eventos aparecem à medida que o app tenta se conectar a este host.",
       "noHosts": "Nenhum host pareado.",
@@ -2311,14 +2312,9 @@
         "reconnecting": "Reconectando",
         "authFailed": "Precisa parear novamente"
       },
-      "sendReport": "Enviar relatório ao Matrix",
-      "sendHint": "Dados sensíveis ocultados: sem conteúdo do terminal nem credenciais.",
       "connectionLog": "Log de conexão",
       "pickComputer": "Log de conexão de {{name}}, escolher computador",
       "more": "Mais ações",
-      "retrySending": "Tentar enviar novamente",
-      "sending": "Enviando…",
-      "sent": "Diagnóstico enviado",
       "stateWithAttempt": "{{state}} · tentativa {{attempts}}"
     },
     "mobileWebBundleProbeRow": {

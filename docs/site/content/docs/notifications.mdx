@@ -45,22 +45,9 @@ When you use a custom sound, set its playback volume from the same settings pane
 
 ## Disable mobile push from a host
 
-Set `ORCA_MOBILE_PUSH_MODE` in the environment of each desktop or remote runtime
-that sends mobile push, then restart that host:
+Packaged Matrix hosts do not start the Orca push gateway client. Mobile push is also
+disabled by default on headless hosts. Direct mobile sessions continue to receive
+events while connected. The host keeps existing pairing records.
 
-- `full`: existing notification titles, bodies and navigation identifiers.
-- `redacted`: generic alert text and opaque notification IDs.
-- `disabled` (Matrix default): no alert or test sends and no new push registration from that host.
-  Existing registration deletion and queued cleanup still run. This does not
-  itself erase historical gateway/provider records or disable live in-app events.
-
-An unrecognized nonempty value disables push delivery. This is a host configuration,
-not a centrally enforced organization policy. Users who control the host environment
-can change it. It applies to that host's push gateway traffic, not local desktop
-notifications or direct/Relay application content. Every sending host needs the
-setting; older Orca versions do not implement it. OS notification permissions and
-lock-screen preview settings are separate controls.
-
-In full mode, push may include project/agent text and
-identifiers. Disabling phone lock-screen previews does not stop that content from
-reaching the push gateway and APNs/FCM.
+For local development, an unpackaged host can explicitly configure a loopback
+`ORCA_PUSH_GATEWAY_URL` and set `ORCA_MOBILE_PUSH_MODE` to `full` or `redacted`.

@@ -2300,6 +2300,7 @@
   },
   "diagnostics": {
     "connectionDiagnosticsView": {
+      "submissionDisabled": "El envío de informes está desactivado.",
       "copyReport": "Copiar informe",
       "noEvents": "Aún no hay eventos de conexión. Aparecerán a medida que la aplicación intente conectarse a este host.",
       "noHosts": "No hay hosts emparejados.",
@@ -2311,14 +2312,9 @@
         "reconnecting": "Reconectando",
         "authFailed": "Requiere volver a emparejar"
       },
-      "sendReport": "Enviar informe a Matrix",
-      "sendHint": "Datos ocultos: sin contenido de terminal ni credenciales.",
       "connectionLog": "Registro de conexión",
       "pickComputer": "Registro de conexión de {{name}}, elegir equipo",
       "more": "Más acciones",
-      "retrySending": "Reintentar envío",
-      "sending": "Enviando…",
-      "sent": "Diagnósticos enviados",
       "stateWithAttempt": "{{state}} · intento {{attempts}}"
     },
     "mobileWebBundleProbeRow": {

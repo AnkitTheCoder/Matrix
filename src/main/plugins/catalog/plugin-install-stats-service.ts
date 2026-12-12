@@ -1,3 +1,4 @@
+import { cleanCloudServiceOrigin } from '../../../shared/network/cloud-service-url'
 import { readFile, stat, mkdir } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import {
@@ -7,7 +8,10 @@ import {
 import { writePluginFileAtomically } from '../installation/plugin-atomic-file-write'
 import { fetchBoundedJson } from './plugin-bounded-json-fetch'
 
-export const PLUGIN_INSTALL_STATS_URL = 'https://orca.dev/plugins/stats.json'
+export function pluginInstallStatsUrl(): string | null {
+  const origin = cleanCloudServiceOrigin(process.env.MATRIX_RELEASE_CONTENT_ORIGIN, false)
+  return origin ? `${origin}/plugins/stats.json` : null
+}
 const PLUGIN_INSTALL_STATS_MAX_BYTES = 2 * 1024 * 1024
 const PLUGIN_INSTALL_STATS_FETCH_TIMEOUT_MS = 30_000
 // Why 6h: the file is rebuilt daily; counts are display-only, so staleness costs nothing.
@@ -153,8 +157,11 @@ function isOlderSnapshot(fetched: PluginInstallStats, current: PluginInstallStat
 
 export async function fetchPluginInstallStats(
   fetcher: typeof fetch = fetch,
-  url = PLUGIN_INSTALL_STATS_URL
+  url = pluginInstallStatsUrl()
 ): Promise<PluginInstallStats> {
+  if (!url) {
+    throw new Error('Plugin install counts are not configured.')
+  }
   const json = await fetchBoundedJson(fetcher, url, {
     label: 'plugin install-stats',
     maxBytes: PLUGIN_INSTALL_STATS_MAX_BYTES,

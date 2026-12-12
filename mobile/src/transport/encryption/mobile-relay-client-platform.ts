@@ -1,3 +1,4 @@
+import { requireLocalRelayEndpoint } from '../../../../src/shared/network/cloud-service-url'
 import type { RelayClientPlatform } from '../../../../src/shared/remote-runtime/relay/client/relay-client-platform'
 import { inflateMobileCompressedFrame } from './compressed-frame-inflate'
 import { latchHostToE2EEV2 } from './e2ee-v2-host-latch'
@@ -31,6 +32,7 @@ export function createMobileRelayClientPlatform(
 export const MOBILE_RELAY_CLIENT_PLATFORM: RelayClientPlatform = createMobileRelayClientPlatform()
 
 function createNativeRelayWebSocket(url: string, headers?: Record<string, string>): WebSocket {
+  requireLocalRelayEndpoint(url)
   if (!headers || typeof navigator === 'undefined' || navigator.product !== 'ReactNative') {
     return new WebSocket(url)
   }

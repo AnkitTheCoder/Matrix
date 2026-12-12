@@ -1,3 +1,4 @@
+import { requireLocalRelayEndpoint } from '../../../network/cloud-service-url'
 import * as z from 'zod'
 import { parseRetryAfterHeaderMs } from '../../../network/retry-after-header'
 import type { MobileRelayEndpoint } from '../mobile-relay-credential-contract'
@@ -68,7 +69,12 @@ export async function resolveRelayEndpoint(args: {
   fetchImpl?: (url: string, init: RequestInit) => Promise<Response>
   timeoutMs?: number
 }): Promise<MobileRelayEndpoint> {
-  const fetchImpl = args.fetchImpl ?? fetch
+  const fetchImpl =
+    args.fetchImpl ??
+    ((url, init) => {
+      requireLocalRelayEndpoint(url)
+      return fetch(url, { ...init, redirect: 'error' })
+    })
   let answered = false
   const directorFetch = async (url: string, init: RequestInit): Promise<Response> => {
     const response = await fetchImpl(url, init)

@@ -1,3 +1,4 @@
+import { requireLocalRelayEndpoint } from '../../../src/shared/network/cloud-service-url'
 import type { PairingRelay } from '../../../src/shared/remote-runtime/pairing/mobile-relay-pairing-offer'
 import { relayConnectWebSocketUrl } from '../../../src/shared/remote-runtime/relay/client/relay-connect-url'
 import { RelayMovedSchema } from '../../../src/shared/remote-runtime/relay/mobile-relay-phone-protocol'
@@ -28,6 +29,9 @@ export function resolvePairingInviteThroughDirector(args: {
   timeoutMs?: number
   createSocket?: (url: string) => WebSocket
 }): Promise<PairingRelay> {
+  if (!args.createSocket) {
+    requireLocalRelayEndpoint(args.relay.directorUrl)
+  }
   const socket = (args.createSocket ?? ((url) => new WebSocket(url)))(
     relayConnectWebSocketUrl(args.relay.directorUrl, args.relay.relayHostId)
   )

@@ -1,5 +1,5 @@
 import {
-  cleanCloudServiceUrl as cleanUrl,
+  localCloudServiceUrl,
   cleanCloudServiceOrigin as cleanOrigin
 } from '../../../shared/network/cloud-service-url'
 import { resolvePushGatewayOrigin } from '../../runtime/push/push-gateway-origin'
@@ -23,10 +23,6 @@ export type OrcaCloudAuthConfig = {
 }
 
 const DEFAULT_SCOPE = 'openid profile email offline_access'
-const PRODUCTION_API_BASE_URL = 'https://login.onorca.dev'
-const PRODUCTION_CLIENT_ID = 'orca-desktop'
-const PRODUCTION_RELAY_DIRECTOR_URL = 'https://relay.onorca.dev'
-
 // Packaged main omits NODE_ENV; use packaged status to gate development auth overrides.
 // No installed environment (a bare Node import) reads as unpackaged, as Electron's absent `app` did.
 export function isPackagedOrcaBuild(): boolean {
@@ -42,21 +38,10 @@ export function getOrcaCloudAuthConfig(
   packaged: boolean = isPackagedOrcaBuild(),
   managed: boolean = isDeviceManaged()
 ): { configured: true; config: OrcaCloudAuthConfig } | { configured: false; setupMessage: string } {
-  // Packaged managed builds pin first-party endpoints so local env vars cannot spoof orca-cloud.
-  const effectiveEnv: NodeJS.ProcessEnv = packaged && managed ? {} : env
-  // Plain HTTP token endpoints are development-only.
-  const allowLoopbackHttp = !packaged
-  const cleanEndpointUrl = (value: string | undefined): string | null =>
-    cleanUrl(value, allowLoopbackHttp)
-  const configuredApiBaseUrl = effectiveEnv.ORCA_CLOUD_API_URL?.trim()
-  // Packaged builds need defaults; first-party endpoints and public client IDs are not secrets.
-  const apiBaseUrl = configuredApiBaseUrl
-    ? cleanEndpointUrl(configuredApiBaseUrl)
-    : packaged
-      ? PRODUCTION_API_BASE_URL
-      : null
-  const clientId =
-    effectiveEnv.ORCA_CLOUD_CLIENT_ID?.trim() || (packaged ? PRODUCTION_CLIENT_ID : undefined)
+  const effectiveEnv = packaged || managed ? {} : env
+  const cleanEndpointUrl = localCloudServiceUrl
+  const apiBaseUrl = cleanEndpointUrl(effectiveEnv.ORCA_CLOUD_API_URL)
+  const clientId = effectiveEnv.ORCA_CLOUD_CLIENT_ID?.trim()
   if (!apiBaseUrl || !clientId) {
     return {
       configured: false,
@@ -97,8 +82,8 @@ export function getOrcaCloudAuthConfig(
         cleanEndpointUrl(effectiveEnv.ORCA_CLOUD_CONNECTOR_TOKEN_URL) ??
         endpoint(apiBaseUrl, '/v1/desktop/auth/connector-token'),
       relayDirectorUrl:
-        cleanOrigin(effectiveEnv.ORCA_RELAY_URL, allowLoopbackHttp) ??
-        PRODUCTION_RELAY_DIRECTOR_URL,
+        cleanOrigin(localCloudServiceUrl(effectiveEnv.ORCA_RELAY_URL) ?? undefined, true) ??
+        apiBaseUrl,
       clientId,
       scope: effectiveEnv.ORCA_CLOUD_AUTH_SCOPE?.trim() || DEFAULT_SCOPE
     }
@@ -109,7 +94,7 @@ export function getOrcaCloudAuthConfig(
 export function getOrcaPushGatewayUrl(
   env: NodeJS.ProcessEnv = process.env,
   packaged: boolean = isPackagedOrcaBuild()
-): string {
+): string | null {
   return resolvePushGatewayOrigin(env, packaged)
 }
 

@@ -8,7 +8,10 @@ import { app, BrowserWindow, net, protocol } from 'electron'
 import { performance } from 'node:perf_hooks'
 import { PluginService } from '../../plugins/plugin-service'
 import { PluginKillListService } from '../../plugins/catalog/plugin-kill-list-service'
-import { PluginInstallStatsService } from '../../plugins/catalog/plugin-install-stats-service'
+import {
+  PluginInstallStatsService,
+  pluginInstallStatsUrl
+} from '../../plugins/catalog/plugin-install-stats-service'
 import { getCatalogManagingTeams } from '../../plugins/catalog/plugin-marketplace-team-policy'
 import { createLazyPluginMarketplaceServicesLoader } from './lazy-plugin-marketplace-services'
 import { LazyPluginAutoUpdater } from './lazy-plugin-auto-updater'
@@ -68,7 +71,8 @@ export async function initializeMainProcessPlugins(core: DesktopCore, store: Sto
     // Fetch public install counts only when the operator requests them.
     isFetchAllowed: () =>
       store.getSettings().pluginSystemEnabled === true &&
-      process.env.ORCA_PLUGIN_INSTALL_STATS === '1'
+      process.env.ORCA_PLUGIN_INSTALL_STATS === '1' &&
+      pluginInstallStatsUrl() !== null
   })
   core.pluginInstallStatsService.onChanged(() => {
     for (const window of BrowserWindow.getAllWindows()) {
